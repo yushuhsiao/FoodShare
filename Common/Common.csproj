@@ -2,11 +2,16 @@
 
 	<PropertyGroup>
 		<TargetFramework>net9.0</TargetFramework>
-		<Nullable>enable</Nullable>
+		<RootNamespace>FoodShare</RootNamespace>
 	</PropertyGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="..\Tools\Tools.csproj" />
+	  <Compile Remove="AppSettings.razor.cs" />
+	  <Compile Remove="ComponentBaseEx.cs" />
+	  <Compile Remove="Program.cs" />
+	</ItemGroup>
+
+	<ItemGroup>
 		<PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.1" />
 		<PackageReference Include="Serilog.AspNetCore" Version="9.0.0" />
 		<PackageReference Include="Swashbuckle.AspNetCore" Version="9.0.4" />
@@ -14,6 +19,10 @@
 		<PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="9.0.8" />
 		<PackageReference Include="Blazor.Bootstrap" Version="3.4.0" />
 		<PackageReference Include="Radzen.Blazor" Version="7.3.2" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\SqliteAppSettings\SqliteAppSettings.csproj" />
 	</ItemGroup>
 
 </Project>

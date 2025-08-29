@@ -2,17 +2,26 @@
 
 	<PropertyGroup>
 		<TargetFramework>net9.0-windows</TargetFramework>
-		<RootNamespace>Yushu</RootNamespace>
+		<RootNamespace>FoodShare</RootNamespace>
 		<UseWindowsForms>true</UseWindowsForms>
 		<DefineConstants>$(DefineConstants);VISION</DefineConstants>
 	</PropertyGroup>
+
+	<ItemGroup>
+	  <Compile Remove="logs\**" />
+	  <Content Remove="logs\**" />
+	  <EmbeddedResource Remove="logs\**" />
+	  <None Remove="logs\**" />
+	</ItemGroup>
 
 	<ItemGroup>
 	  <Content Remove="compilerconfig.json" />
 	</ItemGroup>
 
 	<ItemGroup>
-		<Compile Include="..\Program.cs" Link="Program.cs" />
+	  <Compile Include="..\Common\AppSettings.razor.cs" Link="Components\Pages\AppSettings.razor.cs" />
+	  <Compile Include="..\Common\ComponentBaseEx.cs" Link="Components\ComponentBaseEx.cs" />
+	  <Compile Include="..\Common\Program.cs" Link="Program.cs" />
 	</ItemGroup>
 
 	<ItemGroup>

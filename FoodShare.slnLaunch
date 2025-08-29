@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "All",
+    "Projects": [
+      {
+        "Path": "Manager\\Manager.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Member\\Member.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Vision\\Vision.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

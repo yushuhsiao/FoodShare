@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Hosting.Server;
+﻿using Microsoft.AspNetCore.Builder;
+using Microsoft.AspNetCore.Hosting.Server;
 using Microsoft.AspNetCore.Hosting.Server.Features;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -7,7 +8,7 @@ using System;
 using System.ComponentModel;
 using System.Windows.Forms;
 
-namespace Yushu
+namespace FoodShare
 {
     public partial class frmMain : Form
     {
@@ -35,6 +36,10 @@ namespace Yushu
             get => _config.GetValue<string>();
             set => _config.SetValue(value);
         }
+
+        public static void Initialize() => ApplicationConfiguration.Initialize();
+
+        public void Run(WebApplication app) => Application.Run(this);
 
         public frmMain(IServiceProvider service)
         {

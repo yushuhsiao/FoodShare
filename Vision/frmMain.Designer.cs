@@ -1,4 +1,4 @@
-﻿namespace Yushu
+﻿namespace FoodShare
 {
     partial class frmMain
     {
