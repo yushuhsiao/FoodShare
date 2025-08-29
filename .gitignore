@@ -8,3 +8,6 @@ Manager/wwwroot/lib
 Member/wwwroot/lib
 nupkg/.vs
 Vision/wwwroot/lib
+Manager/logs
+Member/logs
+Vision/logs

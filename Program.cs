@@ -1,7 +1,9 @@
+using Common;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
+using Microsoft.Extensions.Logging;
 using Radzen;
 using Yushu.Components;
 
@@ -18,6 +20,7 @@ namespace Yushu
             ApplicationConfiguration.Initialize();
 #endif
             var builder = WebApplication.CreateBuilder(args);
+            builder.InitSerilog().AddConsole();
 
             // Add services to the container.
 #if VISION
