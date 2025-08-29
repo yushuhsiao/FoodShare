@@ -24,11 +24,12 @@ namespace FoodShare
             _config = service.GetService<IConfiguration<DataService>>();
             _logger = service.GetService<ILogger<DataService>>();
             _env = service.GetService<IWebHostEnvironment>();
-            //using (var db = OpenMainDb())
-            //{
-            //    var t = db.ExecuteScalar<DateTime>("select getdate();");
-            //    ;
-            //}
+            SqlMapper.AddTypeHandler(DateTimeHandler.Instance);
+            using (var db = OpenMainDb())
+            {
+                var t = db.ExecuteScalar<DateTime>("select getdate();");
+                ;
+            }
         }
 
         [AppSetting(SectionName = AppSettingAttribute.ConnectionStrings, Key = "MainDb")]
@@ -73,5 +74,37 @@ namespace FoodShare
 
         [DebuggerStepThrough]
         object IServiceProvider.GetService(Type serviceType) => Service.GetService(serviceType);
+
+        // 資料庫取得的時間一律轉換為本地時間
+        private class DateTimeHandler : SqlMapper.TypeHandler<DateTime>
+        {
+            public static readonly DateTimeHandler Instance = new DateTimeHandler();
+
+            public override DateTime Parse(object value)
+            {
+                //var httpContext = _service.GetService<IHttpContextAccessor>();
+                //var cul = _service.GetService<RequestCulture>();
+                if (value is DateTime t)
+                {
+                    return t.Kind switch
+                    {
+                        DateTimeKind.Unspecified => DateTime.SpecifyKind(t, DateTimeKind.Utc).ToLocalTime(),
+                        DateTimeKind.Utc => t.ToLocalTime(),
+                        _ => t
+                    };
+                }
+                return DateTime.MinValue;
+            }
+
+            public override void SetValue(IDbDataParameter parameter, DateTime value)
+            {
+                parameter.Value = value.Kind switch
+                {
+                    DateTimeKind.Unspecified => DateTime.SpecifyKind(value, DateTimeKind.Local).ToUniversalTime(),
+                    DateTimeKind.Local => value.ToUniversalTime(),
+                    _ => value
+                };
+            }
+        }
     }
 }
