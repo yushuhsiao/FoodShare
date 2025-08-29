@@ -1,0 +1,10 @@
+﻿/.vs
+bin/
+obj/
+*.pubxml.user
+*.csproj.user
+*.slnLaunch.user
+Manager/wwwroot/lib
+Member/wwwroot/lib
+nupkg/.vs
+Vision/wwwroot/lib

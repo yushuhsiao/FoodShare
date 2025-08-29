@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".git", ".git", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+		.git\config = .git\config
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Manager", "Manager\Manager.csproj", "{3B4262B5-E2A3-4F97-827C-6CA1E34A9203}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Member", "Member\Member.csproj", "{9B387DA8-D26D-462B-9047-38238015BB78}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vision", "Vision\Vision.csproj", "{F03FFA97-4C60-4C31-BA6F-4018B905D213}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tools", "Tools\Tools.csproj", "{5D4A677C-FEED-93AC-CD67-9EF0FCEFC24C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SqliteAppSettings", "SqliteAppSettings\SqliteAppSettings.csproj", "{73023A26-89E7-C269-372B-794BF26FBED4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common", "Common\Common.csproj", "{E56BFEF5-1F87-4273-BE1F-60445CBE5972}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3B4262B5-E2A3-4F97-827C-6CA1E34A9203}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B4262B5-E2A3-4F97-827C-6CA1E34A9203}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B4262B5-E2A3-4F97-827C-6CA1E34A9203}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3B4262B5-E2A3-4F97-827C-6CA1E34A9203}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B387DA8-D26D-462B-9047-38238015BB78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B387DA8-D26D-462B-9047-38238015BB78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B387DA8-D26D-462B-9047-38238015BB78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B387DA8-D26D-462B-9047-38238015BB78}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F03FFA97-4C60-4C31-BA6F-4018B905D213}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F03FFA97-4C60-4C31-BA6F-4018B905D213}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F03FFA97-4C60-4C31-BA6F-4018B905D213}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F03FFA97-4C60-4C31-BA6F-4018B905D213}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D4A677C-FEED-93AC-CD67-9EF0FCEFC24C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D4A677C-FEED-93AC-CD67-9EF0FCEFC24C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D4A677C-FEED-93AC-CD67-9EF0FCEFC24C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D4A677C-FEED-93AC-CD67-9EF0FCEFC24C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{73023A26-89E7-C269-372B-794BF26FBED4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73023A26-89E7-C269-372B-794BF26FBED4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73023A26-89E7-C269-372B-794BF26FBED4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73023A26-89E7-C269-372B-794BF26FBED4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E56BFEF5-1F87-4273-BE1F-60445CBE5972}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E56BFEF5-1F87-4273-BE1F-60445CBE5972}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E56BFEF5-1F87-4273-BE1F-60445CBE5972}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E56BFEF5-1F87-4273-BE1F-60445CBE5972}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F796C70B-209F-4754-A823-35A60C305526}
+	EndGlobalSection
+EndGlobal

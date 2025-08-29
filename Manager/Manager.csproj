@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<RootNamespace>Yushu</RootNamespace>
+
+		<DefineConstants>$(DefineConstants);MANAGER</DefineConstants>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Compile Include="..\Program.cs" Link="Program.cs" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Common\Common.csproj" />
+		<PackageReference Include="Blazor.Bootstrap" Version="3.4.0" />
+		<PackageReference Include="Radzen.Blazor" Version="6.6.4" />
+		<PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="8.0.19" />
+	</ItemGroup>
+
+</Project>
