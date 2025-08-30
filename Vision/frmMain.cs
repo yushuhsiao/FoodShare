@@ -16,7 +16,7 @@ namespace FoodShare
         private IConfiguration _config;
         private const string ConfigSection = "System";
 
-        [AppSetting(SectionName = ConfigSection), DefaultValue(true)]
+        [AppSetting(SectionName = ConfigSection), DefaultValue(false)]
         public bool FullScreenOnStart
         {
             get => _config.GetValue<bool>();

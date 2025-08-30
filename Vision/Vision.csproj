@@ -4,21 +4,15 @@
 		<TargetFramework>net9.0-windows</TargetFramework>
 		<RootNamespace>FoodShare</RootNamespace>
 		<UseWindowsForms>true</UseWindowsForms>
-        <EnableWindowsTargeting>true</EnableWindowsTargeting>
+		<EnableWindowsTargeting>true</EnableWindowsTargeting>
 		<DefineConstants>$(DefineConstants);VISION</DefineConstants>
 	</PropertyGroup>
-    <Import Project="..\Common.props" />
-    
+	<Import Project="..\Common.props" />
+
 	<ItemGroup>
 		<ProjectReference Include="..\Common\Common.csproj" />
 
 		<PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3405.78" />
-	</ItemGroup>
-    
-	<ItemGroup>
-	  <None Update="Data\data.db">
-	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-	  </None>
 	</ItemGroup>
 
 </Project>
