@@ -1,0 +1,2 @@
+rm -rf ../publish/Member
+dotnet publish --os linux --arch x64 -c Release -o ../publish/Member

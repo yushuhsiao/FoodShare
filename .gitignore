@@ -12,3 +12,5 @@ Manager/logs
 Member/logs
 Vision/logs
 .idea
+.DS_Store
+/publish

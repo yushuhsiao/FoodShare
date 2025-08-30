@@ -4,6 +4,15 @@
       "Member": {
         "commandName": "Project",
         "dotnetRunMessages": true,
+        "launchBrowser": false,
+        "applicationUrl": "http://localhost:5151",
+        "environmentVariables": {
+          "ASPNETCORE_ENVIRONMENT": "Development"
+        }
+      },
+      "Member - Blazor": {
+        "commandName": "Project",
+        "dotnetRunMessages": true,
         "launchBrowser": true,
         "applicationUrl": "http://localhost:5151",
         "environmentVariables": {

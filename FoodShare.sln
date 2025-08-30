@@ -19,8 +19,6 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vision", "Vision\Vision.csp
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tools", "Tools\Tools.csproj", "{5D4A677C-FEED-93AC-CD67-9EF0FCEFC24C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SqliteAppSettings", "SqliteAppSettings\SqliteAppSettings.csproj", "{73023A26-89E7-C269-372B-794BF26FBED4}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common", "Common\Common.csproj", "{E56BFEF5-1F87-4273-BE1F-60445CBE5972}"
 EndProject
 Global
@@ -45,10 +43,6 @@ Global
 		{5D4A677C-FEED-93AC-CD67-9EF0FCEFC24C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5D4A677C-FEED-93AC-CD67-9EF0FCEFC24C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5D4A677C-FEED-93AC-CD67-9EF0FCEFC24C}.Release|Any CPU.Build.0 = Release|Any CPU
-		{73023A26-89E7-C269-372B-794BF26FBED4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{73023A26-89E7-C269-372B-794BF26FBED4}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{73023A26-89E7-C269-372B-794BF26FBED4}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{73023A26-89E7-C269-372B-794BF26FBED4}.Release|Any CPU.Build.0 = Release|Any CPU
 		{E56BFEF5-1F87-4273-BE1F-60445CBE5972}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{E56BFEF5-1F87-4273-BE1F-60445CBE5972}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E56BFEF5-1F87-4273-BE1F-60445CBE5972}.Release|Any CPU.ActiveCfg = Release|Any CPU

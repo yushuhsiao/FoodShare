@@ -11,16 +11,16 @@ using System.Threading.Tasks;
 
 namespace FoodShare
 {
-    public partial class DataService : IServiceProvider
+    public partial class DataService 
     {
-        public IServiceProvider Service { get; }
+        private IServiceProvider _service;
         private IConfiguration _config;
         private ILogger _logger;
         private IWebHostEnvironment _env;
 
         public DataService(IServiceProvider service)
         {
-            Service = service;
+            _service = service;
             _config = service.GetService<IConfiguration<DataService>>();
             _logger = service.GetService<ILogger<DataService>>();
             _env = service.GetService<IWebHostEnvironment>();
@@ -32,6 +32,7 @@ namespace FoodShare
                     using (var db = await OpenMainDbAsync())
                     {
                         var t = db.ExecuteScalar<DateTime>("select getdate();");
+                        t = DateTime.SpecifyKind(t, DateTimeKind.Utc).ToLocalTime();
                         ;
                     }
                 }
@@ -65,8 +66,8 @@ namespace FoodShare
         public Task<IDbConnection> /*  */ OpenMainDbAsync /* */ () => this.OpenDbAsync(MainDb);
         public IDbConnection /*        */ OpenLogDb /*       */ () => this.OpenDb(LogDb);
         public Task<IDbConnection> /*  */ OpenLogDbAsync /*  */ () => this.OpenDbAsync(LogDb);
-        public RedisConnection /*      */ OpenRedis /*       */ () => Service.GetRedisConnection(Redis);
-        public Task<RedisConnection> /**/ OpenRedisAsync /*  */ () => Service.GetRedisConnectionAsync(Redis);
+        public RedisConnection /*      */ OpenRedis /*       */ () => this.GetRedisConnection(Redis);
+        public Task<RedisConnection> /**/ OpenRedisAsync /*  */ () => this.GetRedisConnectionAsync(Redis);
 
         private IDbConnection OpenDb(string connectionString)
         {
@@ -82,8 +83,12 @@ namespace FoodShare
             return db;
         }
 
+    }
+
+    partial class DataService : IServiceProvider
+    {
         [DebuggerStepThrough]
-        object IServiceProvider.GetService(Type serviceType) => Service.GetService(serviceType);
+        object IServiceProvider.GetService(Type serviceType) => _service.GetService(serviceType);
 
         // 資料庫取得的時間一律轉換為本地時間
         private class DateTimeHandler : SqlMapper.TypeHandler<DateTime>
