@@ -25,11 +25,21 @@ namespace FoodShare
             _logger = service.GetService<ILogger<DataService>>();
             _env = service.GetService<IWebHostEnvironment>();
             SqlMapper.AddTypeHandler(DateTimeHandler.Instance);
-            using (var db = OpenMainDb())
+            Task.Run(async () =>
             {
-                var t = db.ExecuteScalar<DateTime>("select getdate();");
-                ;
-            }
+                try
+                {
+                    using (var db = await OpenMainDbAsync())
+                    {
+                        var t = db.ExecuteScalar<DateTime>("select getdate();");
+                        ;
+                    }
+                }
+                catch (Exception ex)
+                {
+                    _logger.LogError(ex, ex.Message);
+                }
+            });
         }
 
         [AppSetting(SectionName = AppSettingAttribute.ConnectionStrings, Key = "MainDb")]

@@ -22,7 +22,14 @@
 	</ItemGroup>
 
 	<ItemGroup>
-	  <ProjectReference Include="..\SqliteAppSettings\SqliteAppSettings.csproj" />
+        <PackageReference Include="System.Data.SQLite.Core" Version="1.0.119" />
+        <ProjectReference Include="..\Tools\Tools.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <EmbeddedResource Include="SqliteAppSettings\Config.sql" />
+	  <EmbeddedResource Include="SqliteAppSettings\UserRole.sql" />
+	  <EmbeddedResource Include="SqliteAppSettings\Users.sql" />
 	</ItemGroup>
 
 </Project>
