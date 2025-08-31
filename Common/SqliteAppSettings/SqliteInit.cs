@@ -54,9 +54,9 @@ namespace System.Data.SQLite
             if (basedir == null)
             {
                 if (string.IsNullOrEmpty(DataPath))
-                    path = Path.Combine(Environment.CurrentDirectory, filename);
+                    path = Path.Combine(AppContext.BaseDirectory, filename);
                 else
-                    path = Path.Combine(Environment.CurrentDirectory, DataPath, filename);
+                    path = Path.Combine(AppContext.BaseDirectory, DataPath, filename);
             }
             else
                 path = Path.Combine(basedir, filename);
@@ -65,6 +65,15 @@ namespace System.Data.SQLite
             if (!Directory.Exists(dir))
                 Directory.CreateDirectory(dir);
             SQLiteConnection conn = new SQLiteConnection(cn, parseViaFramework: true);
+            try
+            {
+                conn.Open();
+                return conn;
+            }
+            catch
+            {
+            }
+            conn.ConnectionString = $"{conn.ConnectionString};Mode=ReadOnly;";
             conn.Open();
             return conn;
         }
