@@ -10,11 +10,8 @@ namespace FoodShare
 {
     public partial class AvaloniaApp : Application
     {
-        private IServiceProvider _service;
-
-        public AvaloniaApp(IServiceProvider service)
+        public AvaloniaApp() 
         {
-            _service = service;
         }
 
         public override void Initialize()
@@ -32,7 +29,7 @@ namespace FoodShare
         {
             if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
             {
-                desktop.MainWindow = _service.GetService<MainWindow>();
+                desktop.MainWindow = Util.WebApp.Services.GetService<MainWindow>();
             }
 
             base.OnFrameworkInitializationCompleted();

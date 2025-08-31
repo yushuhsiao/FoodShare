@@ -1,4 +1,5 @@
 using FoodShare.Components;
+using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.Logging;
 using System;
 
@@ -10,7 +11,7 @@ namespace FoodShare
         {
             try
             {
-                var builder = Util.Init(args);
+                var builder = WebApplication.CreateBuilder(args).Init();
 
                 var app = builder.Init<App>();
 

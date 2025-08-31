@@ -15,15 +15,13 @@ namespace FoodShare
         public const string TimeFormat2 = "yyyy-MM-dd HH:mm:ss";
         public const string TimeFormat3 = "HH:mm:ss";
 
-        public static WebApplicationBuilder Init(string[] args)
+        public static WebApplicationBuilder Init(this WebApplicationBuilder builder, bool sqlite = true)
         {
-            var builder = WebApplication.CreateBuilder(args);
-
             builder.Logging.AddSerilog(new LoggerConfiguration()
                 .ReadFrom.Configuration(builder.Configuration)
                 .CreateLogger());
 
-            builder.Configuration.AddSqliteAppSettings();
+            if (sqlite) builder.Configuration.AddSqliteAppSettings();
 
             builder.Services.AddRazorComponents()
                 .AddInteractiveServerComponents()
