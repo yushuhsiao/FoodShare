@@ -1,0 +1,3 @@
+cd $(dirname $0)
+rm -rf ../publish/Vision.app/Contents/MacOS
+dotnet publish -c Release -r osx-x64 --self-contained true -o ../publish/Vision.app/Contents/MacOS

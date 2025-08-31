@@ -1,4 +1,8 @@
 <Project>
+	<PropertyGroup>
+		<Nullable>disable</Nullable>
+		<RootNamespace>FoodShare</RootNamespace>
+	</PropertyGroup>
 	<ItemGroup>
 		<Compile Remove="logs\**" />
 		<Content Remove="logs\**" />
@@ -19,7 +23,6 @@
 	<ItemGroup>
 		<Compile Include="..\Common\AppSettings.razor.cs" Link="Components\Pages\AppSettings.razor.cs" />
 		<Compile Include="..\Common\ComponentBaseEx.cs" Link="Components\ComponentBaseEx.cs" />
-		<Compile Include="..\Common\Program.cs" Link="Program.cs" />
 	</ItemGroup>
 	
 	<ItemGroup>

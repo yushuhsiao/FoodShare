@@ -13,4 +13,7 @@ Member/logs
 Vision/logs
 .idea
 .DS_Store
-/publish
+publish/Manager
+publish/Member
+publish/Vision
+publish/Vision.app/Contents/MacOS

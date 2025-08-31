@@ -3,12 +3,12 @@
 	<PropertyGroup>
 		<TargetFramework>net9.0</TargetFramework>
 		<RootNamespace>FoodShare</RootNamespace>
+		<Nullable>disable</Nullable>
 	</PropertyGroup>
 
 	<ItemGroup>
 	  <Compile Remove="AppSettings.razor.cs" />
 	  <Compile Remove="ComponentBaseEx.cs" />
-	  <Compile Remove="Program.cs" />
 	</ItemGroup>
 
 	<ItemGroup>

@@ -1,79 +1,66 @@
-using Microsoft.AspNetCore.Builder;
+﻿using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
-using Microsoft.Extensions.Logging;
 using Radzen;
-using System;
-using FoodShare.Components;
-#if VISION
-using _STAThreadAttribute = System.STAThreadAttribute;
-#else
-class _STAThreadAttribute : Attribute { }
-#endif
+using Serilog;
 
 namespace FoodShare
 {
-    public class Program
+    public static class Util
     {
-        private static WebApplication App;
+        public const string DateFormat = "yyyy-MM-dd";
+        public const string TimeFormat = "yyyy-MM-dd HH:mm:ss.ffffff";
+        public const string TimeFormat1 = "HH:mm:ss.ffffff";
+        public const string TimeFormat2 = "yyyy-MM-dd HH:mm:ss";
+        public const string TimeFormat3 = "HH:mm:ss";
 
-        [_STAThread]
-        public static void Main(string[] args)
+        public static WebApplicationBuilder Init(string[] args)
         {
-            frmMain.Initialize();
             var builder = WebApplication.CreateBuilder(args);
-            try
-            {
-                builder.InitSerilog().AddConsole();
-                builder.Configuration.AddSqliteAppSettings();
 
-                // Add services to the container.
-                builder.Services.AddRazorComponents()
-                    .AddInteractiveServerComponents()
-                    .Services
-                    .AddHttpContextAccessor()
-                    .AddConfigurationBinder()
-                    .AddRadzenComponents()
-                    .AddBlazorBootstrap()
-                    .AddSingleton<DataService>()
-                    .AddSingleton<frmMain>()
-                    ;
+            builder.Logging.AddSerilog(new LoggerConfiguration()
+                .ReadFrom.Configuration(builder.Configuration)
+                .CreateLogger());
 
-                var app = App = builder.Build();
+            builder.Configuration.AddSqliteAppSettings();
 
-                // Configure the HTTP request pipeline.
-                if (!app.Environment.IsDevelopment())
-                {
-                    app.UseExceptionHandler("/Error");
-                    // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
-                    app.UseHsts();
-                }
+            builder.Services.AddRazorComponents()
+                .AddInteractiveServerComponents()
+                .Services
+                .AddHttpContextAccessor()
+                .AddConfigurationBinder()
+                .AddRadzenComponents()
+                .AddBlazorBootstrap()
+                .AddSingleton<DataService>()
+                ;
 
-                //app.UseHttpsRedirection();
-
-                app.UseAntiforgery();
-
-                app.MapStaticAssets();
-                app.MapRazorComponents<App>()
-                    .AddInteractiveServerRenderMode();
-
-                app.RunAsync();
-                app.Services.GetService<DataService>();
-                app.Services.GetService<frmMain>().Run(app);
-            }
-            catch (Exception ex)
-            {
-                App?.Logger.LogError(ex, ex.Message);
-            }
+            return builder;
         }
 
-#if !VISION
-        private class frmMain
+        public static WebApplication WebApp { get; private set; }
+
+
+        public static WebApplication Init<App>(this WebApplicationBuilder builder)
         {
-            public static void Initialize() { }
-            public void Run(WebApplication app) => app.WaitForShutdown();
+            var app = WebApp = builder.Build();
+            if (!app.Environment.IsDevelopment())
+            {
+                app.UseExceptionHandler("/Error");
+                // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
+                app.UseHsts();
+            }
+
+            //app.UseHttpsRedirection();
+
+            app.UseAntiforgery();
+
+            app.MapStaticAssets();
+            app.MapRazorComponents<App>()
+                .AddInteractiveServerRenderMode();
+
+            app.Services.GetService<DataService>();
+            return app;
         }
-#endif
     }
 }

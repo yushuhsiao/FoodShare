@@ -2,15 +2,13 @@
 
 	<PropertyGroup>
 		<TargetFramework>net9.0</TargetFramework>
-		<RootNamespace>FoodShare</RootNamespace>
-        
+        <RuntimeIdentifiers>linux-x64</RuntimeIdentifiers>
 
-		<DefineConstants>$(DefineConstants);MANAGER</DefineConstants>
 	</PropertyGroup>
-    <Import Project="..\Common.props" />
-    
+	<Import Project="..\Common.props" />
+
 	<ItemGroup>
 		<ProjectReference Include="..\Common\Common.csproj" />
 	</ItemGroup>
-    
+
 </Project>
