@@ -54,9 +54,9 @@ namespace System.Data.SQLite
             if (basedir == null)
             {
                 if (string.IsNullOrEmpty(DataPath))
-                    path = Path.Combine(AppContext.BaseDirectory, filename);
+                    path = Path.Combine(Environment.CurrentDirectory, filename);
                 else
-                    path = Path.Combine(AppContext.BaseDirectory, DataPath, filename);
+                    path = Path.Combine(Environment.CurrentDirectory, DataPath, filename);
             }
             else
                 path = Path.Combine(basedir, filename);

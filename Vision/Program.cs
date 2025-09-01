@@ -1,12 +1,8 @@
 using Avalonia;
 using Avalonia.WebView.Desktop;
 using FoodShare.Components;
-using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.DependencyInjection;
-using Microsoft.Extensions.Logging;
 using System;
-using System.Reflection;
-using System.Runtime.InteropServices;
 
 namespace FoodShare
 {
@@ -24,40 +20,24 @@ namespace FoodShare
                 })
                 .LogToTrace()  
                 .UseDesktopWebView();
-
         
         [STAThread]
         public static void Main(string[] args)
         {
             try
             {
-                WebApplicationBuilder builder;
-                if (RuntimeInformation.IsOSPlatform(OSPlatform.OSX))
-                {
-                    builder = WebApplication.CreateBuilder(new WebApplicationOptions
-                    {
-                        Args = args,
-                        ContentRootPath = AppContext.BaseDirectory,
-                        WebRootPath = "wwwroot"
-                    });
-                }
-                else
-                {
-                    builder = WebApplication.CreateBuilder(args);
-                }
+                Util.OSX_Path();
 
-                builder.Init().Services.AddSingleton<MainWindow>();
+                var builder = Util.Init(args);
+
+                builder.Services.AddSingleton<MainWindow>();
 
                 var app = builder.Init<App>();
-
                 app.RunAsync();
-
                 BuildAvaloniaApp().StartWithClassicDesktopLifetime(args);
+                //app.Run();
             }
-            catch (Exception ex)
-            {
-                Util.WebApp?.Logger.LogError(ex, ex.Message);
-            }
+            catch (Exception ex) { Util.AppError(ex); }
         }
     }
 }

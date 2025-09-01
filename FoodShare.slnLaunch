@@ -4,15 +4,18 @@
     "Projects": [
       {
         "Path": "Manager\\Manager.csproj",
-        "Action": "Start"
+        "Action": "Start",
+        "DebugTarget": "Manager - Blazor"
       },
       {
         "Path": "Member\\Member.csproj",
-        "Action": "Start"
+        "Action": "Start",
+        "DebugTarget": "Member - Blazor"
       },
       {
         "Path": "Vision\\Vision.csproj",
-        "Action": "Start"
+        "Action": "Start",
+        "DebugTarget": "Vision"
       }
     ]
   }
