@@ -1,4 +1,6 @@
 using FoodShare.Components;
+using Microsoft.AspNetCore.Builder;
+using Microsoft.Extensions.DependencyInjection;
 using System;
 
 namespace FoodShare
@@ -9,11 +11,23 @@ namespace FoodShare
         {
             try
             {
-                var builder = Util.Init(args);
-                var app = builder.Init<App>();
+                var builder = WebApplicationInit.Init(args);
+                builder.Services
+                    .AddCookieAuth<Services.RedisTicketStore>()
+                    ;
+                var app = builder.Init();
+                //app.UseHttpsRedirection();
+                app.UseRequestError();
+                app.UseAntiforgery();
+                app.UseAuth();
+                app.MapControllers();
+                //app.MapRazorPages();
+                app.MapStaticAssets();
+                app.MapRazorComponents<App>()
+                    .AddInteractiveServerRenderMode();
                 app.Run();
             }
-            catch (Exception ex) { Util.AppError(ex); }
+            catch (Exception ex) { WebApplicationInit.AppError(ex); }
         }
     }
 }

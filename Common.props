@@ -23,6 +23,7 @@
 	<ItemGroup>
 		<Compile Include="..\Common\AppSettings.razor.cs" Link="Components\Pages\AppSettings.razor.cs" />
 		<Compile Include="..\Common\ComponentBaseEx.cs" Link="Components\ComponentBaseEx.cs" />
+		<Compile Include="..\Common\Controllers\AuthController.cs" Link="Controllers\AuthController.cs" />
 	</ItemGroup>
 	
 	<ItemGroup>

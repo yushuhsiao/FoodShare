@@ -1,5 +1,6 @@
 ﻿using Dapper;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Threading;
 
@@ -13,11 +14,7 @@ namespace System.Data.SQLite
     {
         private object _sync = new object();
         public static string FileName = "data.db";
-        public static string DataPath
-        {
-            get => SQLiteInit.DataPath;
-            set => SQLiteInit.DataPath = value;
-        }
+        public static string DataPath { get; set; } = "Data";
         private static object init = new object();
         private static ConfigDb instance;
         public static ConfigDb Instance
@@ -36,24 +33,38 @@ namespace System.Data.SQLite
 
         public ConfigDb()
         {
-            Init();
         }
 
-        private void Init()
+        private SQLiteConnection _OpenDb() => OpenDb(FileName);
+        private static SQLiteConnection OpenDb(string filename, string basedir = null)
         {
-            lock (_sync)
+            string path;
+            if (basedir == null)
             {
-                try
-                {
-                    // 自動建立資料庫並且建立需要的資料表
-                    using (var db = _OpenDb())
-                        db.InitSchema<ConfigDb>();
-                }
-                catch { }
+                if (string.IsNullOrEmpty(DataPath))
+                    path = Path.Combine(Environment.CurrentDirectory, filename);
+                else
+                    path = Path.Combine(Environment.CurrentDirectory, DataPath, filename);
             }
+            else
+                path = Path.Combine(basedir, filename);
+            string cn = $"URI=file:{path};";
+            string dir = Path.GetDirectoryName(path);
+            if (!Directory.Exists(dir))
+                Directory.CreateDirectory(dir);
+            SQLiteConnection conn = new SQLiteConnection(cn, parseViaFramework: true);
+            try
+            {
+                conn.Open();
+                return conn;
+            }
+            catch
+            {
+            }
+            conn.ConnectionString = $"{conn.ConnectionString};Mode=ReadOnly;";
+            conn.Open();
+            return conn;
         }
-
-        private SQLiteConnection _OpenDb() => SQLiteInit.OpenDb(FileName);
 
         public SQLiteConnection OpenConfigDb => Instance._OpenDb();
 

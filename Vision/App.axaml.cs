@@ -3,8 +3,6 @@ using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Markup.Xaml;
 using AvaloniaWebView;
 using Microsoft.Extensions.DependencyInjection;
-using System;
-using System.Runtime.InteropServices;
 
 namespace FoodShare
 {
@@ -29,7 +27,7 @@ namespace FoodShare
         {
             if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
             {
-                desktop.MainWindow = Util.WebApp.Services.GetService<MainWindow>();
+                desktop.MainWindow = WebApplicationInit.WebApp.Services.GetService<MainWindow>();
             }
 
             base.OnFrameworkInitializationCompleted();

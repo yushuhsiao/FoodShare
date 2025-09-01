@@ -1,18 +1,21 @@
-﻿using Microsoft.AspNetCore.Builder;
+﻿using FoodShare.Services;
+using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
 using Radzen;
 using Serilog;
+using StackExchange.Redis;
 using System;
 using System.IO;
+using System.Net;
 using System.Reflection;
 using System.Runtime.InteropServices;
 
 namespace FoodShare
 {
-    public static class Util
+    public static class WebApplicationInit
     {
         public const string DateFormat = "yyyy-MM-dd";
         public const string TimeFormat = "yyyy-MM-dd HH:mm:ss.ffffff";
@@ -23,21 +26,27 @@ namespace FoodShare
         public static WebApplicationBuilder Init(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
-          
+
             builder.Logging.AddSerilog(new LoggerConfiguration()
                 .ReadFrom.Configuration(builder.Configuration)
-                .CreateLogger());
+                .CreateLogger())
+                .AddConsole();
 
             builder.Configuration.AddSqliteAppSettings();
 
             builder.Services.AddRazorComponents()
                 .AddInteractiveServerComponents()
+                .Services.AddControllers(opts => opts.Filters.Add(new HttpStatusCodeFilter())).AddNewtonsoftJson().AddRandomId()
+                .Services.AddRazorPages()
                 .Services
+                .AddHttpClient()
                 .AddHttpContextAccessor()
                 .AddConfigurationBinder()
+                .AddRedisConnectionPool()
                 .AddRadzenComponents()
                 .AddBlazorBootstrap()
                 .AddSingleton<DataService>()
+                .AddSingleton<UserManager>()
                 ;
 
             return builder;
@@ -45,9 +54,10 @@ namespace FoodShare
 
         public static WebApplication WebApp { get; private set; }
 
-        public static WebApplication Init<App>(this WebApplicationBuilder builder)
+        public static WebApplication Init(this WebApplicationBuilder builder)
         {
             var app = WebApp = builder.Build();
+            app.Services.GetService<DataService>();
             if (!app.Environment.IsDevelopment())
             {
                 app.UseExceptionHandler("/Error");
@@ -55,15 +65,6 @@ namespace FoodShare
                 app.UseHsts();
             }
 
-            //app.UseHttpsRedirection();
-
-            app.UseAntiforgery();
-
-            app.MapStaticAssets();
-            app.MapRazorComponents<App>()
-                .AddInteractiveServerRenderMode();
-
-            app.Services.GetService<DataService>();
             return app;
         }
 
@@ -100,7 +101,7 @@ namespace FoodShare
                         }
                     }
                 }
-                catch (Exception ex) { Util.AppError(ex); }
+                catch (Exception ex) { WebApplicationInit.AppError(ex); }
                 //if (RuntimeInformation.IsOSPlatform(OSPlatform.OSX) || true)
                 //{
                 //    builder = WebApplication.CreateBuilder(new WebApplicationOptions
@@ -114,5 +115,14 @@ namespace FoodShare
                 //else
             }
         }
+
+        public static IApplicationBuilder UseRequestError(this IApplicationBuilder app) => app.Use((context, next) =>
+        {
+            var result = next();
+            var statusCode = (HttpStatusCode)context.Response.StatusCode;
+            if (statusCode == HttpStatusCode.Unauthorized || statusCode == HttpStatusCode.NotFound)
+                context.Response.Redirect($"/404?code={context.Response.StatusCode}&path={context.Request.Path}");
+            return result;
+        });
     }
 }

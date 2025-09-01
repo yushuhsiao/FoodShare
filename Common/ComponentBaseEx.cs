@@ -137,7 +137,7 @@ namespace FoodShare
                 sql1.AppendLine($" LIMIT {e.Top} OFFSET {e.Skip ?? 0};");
         }
 
-        public string FormatTime(DateTime? t, string format = Util.TimeFormat2) => t?.ToString(format ?? Util.TimeFormat2);
+        public string FormatTime(DateTime? t, string format = WebApplicationInit.TimeFormat2) => t?.ToString(format ?? WebApplicationInit.TimeFormat2);
 
         private TimeCounter Watchdog_Timer = new TimeCounter(false);
         protected async Task ClearWatchdog()
