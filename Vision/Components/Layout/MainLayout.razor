@@ -1,5 +1,67 @@
 ﻿@inherits LayoutComponentBase
+@using System.Security.Claims;
+@using Microsoft.AspNetCore.Authentication;
+@using Microsoft.AspNetCore.Authentication.Cookies;
+@using Microsoft.Extensions.Hosting
+@inject NavigationManager nav
+@inject IHttpContextAccessor httpContext
+@inject IHostEnvironment env
+@inject Services.UserManager userManager
+@inject IJSRuntime js
 
+<PageTitle>Vision</PageTitle>
+
+<Microsoft.AspNetCore.Components.Sections.SectionContent SectionName="head">
+    <link rel="stylesheet" href="@Assets["lib/bootstrap/css/bootstrap.min.css"]" />
+    <link rel="stylesheet" href="@Assets["lib/font-awesome/css/all.min.css"]" />
+    <Radzen.Blazor.RadzenTheme @rendermode="InteractiveServer" Theme="standard-dark" />
+    <link rel="stylesheet" href="@Assets["_content/Blazor.Bootstrap/blazor.bootstrap.css"]" />
+    <link rel="stylesheet" href="@Assets["app.css"]" />
+    <link rel="stylesheet" href="@Assets["Manager.styles.css"]" />
+</Microsoft.AspNetCore.Components.Sections.SectionContent>
+
+<Microsoft.AspNetCore.Components.Sections.SectionContent SectionName="script">
+    <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="_content/Blazor.Bootstrap/blazor.bootstrap.js"></script>
+    <script src="_content/Radzen.Blazor/Radzen.Blazor.js"></script>
+    <script src="app.js"></script>
+</Microsoft.AspNetCore.Components.Sections.SectionContent>
+
+<RadzenLayout id="_main">
+    <RadzenHeader>
+        <div class="d-flex align-items-center h-100">
+            <RadzenSidebarToggle Click="@(() => sidebar1Expanded = !sidebar1Expanded)" />
+            <label class="d-none d-sm-block h-100 align-content-center" style="font-size:1.1rem;">Vision</label>
+            <div class="d-flex justify-content-end align-items-center h-100 w-100 pe-3">
+                <RadzenMenu>
+                    <RadzenMenuItem Path="https://www.google.com/" Icon="info" Text="Google"></RadzenMenuItem>
+                    <RadzenMenuItem Path="https://www.google.com/" Target="_blank" Icon="info" Text="Google"></RadzenMenuItem>
+                </RadzenMenu>
+            </div>
+        </div>
+    </RadzenHeader>
+    <RadzenSidebar @bind-Expanded="@sidebar1Expanded">
+        <RadzenPanelMenu>
+            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="home                    " Path="            " Text="Home"></RadzenPanelMenuItem>
+            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="home                    " Path="counter     " Text="Counter"></RadzenPanelMenuItem>
+            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="home                    " Path="weather     " Text="Weather"></RadzenPanelMenuItem>
+            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                false" Image="images/swagger.png     " Path="_swagger    " Text="Swagger"></RadzenPanelMenuItem>
+            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="httpContext.IsLogin()" Icon="group                   " Path="UserSettings" Text="帳戶" Expanded="true">
+                <RadzenPanelMenuItem Match="NavLinkMatch.All" Visible="                 true" Icon="logout                  " Click="() => userManager.DoLogout(nav, js)" Text="登出"></RadzenPanelMenuItem>
+            </RadzenPanelMenuItem>
+            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="Settings                " Path="appsettings " Text="AppSettings   "></RadzenPanelMenuItem>
+        </RadzenPanelMenu>
+    </RadzenSidebar>
+    <RadzenBody Style="overflow: hidden;">@Body</RadzenBody>
+</RadzenLayout>
+
+<RadzenComponents @rendermode="InteractiveAuto" />
+
+@code {
+    bool sidebar1Expanded = true;
+}
+
+@*
 <div class="page">
     <div class="sidebar">
         <NavMenu />
@@ -14,7 +76,8 @@
             @Body
         </article>
     </main>
-</div>
+</div> 
+*@
 
 <div id="blazor-error-ui" data-nosnippet>
     An unhandled error has occurred.

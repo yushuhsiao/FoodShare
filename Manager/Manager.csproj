@@ -5,7 +5,7 @@
         <RuntimeIdentifiers>linux-x64</RuntimeIdentifiers>
 
 	</PropertyGroup>
-	<Import Project="..\Common.props" />
+	<Import Project="..\Common\Common.props" />
 
 	<ItemGroup>
 		<ProjectReference Include="..\Common\Common.csproj" />

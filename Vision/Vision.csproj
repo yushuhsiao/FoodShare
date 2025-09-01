@@ -4,7 +4,7 @@
 		<TargetFramework>net9.0</TargetFramework>
 		<ApplicationManifest>app.manifest</ApplicationManifest>
 	</PropertyGroup>
-	<Import Project="..\Common.props" />
+	<Import Project="..\Common\Common.props" />
 
 	<ItemGroup>
 		<ProjectReference Include="..\Common\Common.csproj" />
