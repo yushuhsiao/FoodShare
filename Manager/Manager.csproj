@@ -3,7 +3,7 @@
 	<PropertyGroup>
 		<TargetFramework>net9.0</TargetFramework>
         <RuntimeIdentifiers>linux-x64</RuntimeIdentifiers>
-
+		<DefineConstants>$(DefineConstants);Manager</DefineConstants>
 	</PropertyGroup>
 	<Import Project="..\Common\Common.props" />
 

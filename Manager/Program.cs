@@ -27,7 +27,7 @@ namespace FoodShare
                     .AddInteractiveServerRenderMode();
                 app.Run();
             }
-            catch (Exception ex) { WebApplicationInit.AppError(ex); }
+            catch (Exception ex) { WebApplicationInit.WebApp.Logger.LogError(ex); }
         }
     }
 }

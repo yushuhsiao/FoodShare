@@ -27,11 +27,7 @@ namespace FoodShare
         {
             var builder = WebApplication.CreateBuilder(args);
 
-            builder.Logging.AddSerilog(new LoggerConfiguration()
-                .ReadFrom.Configuration(builder.Configuration)
-                .CreateLogger())
-                .AddConsole();
-
+            builder.InitSerilog().AddConsole();
             builder.Configuration.AddSqliteAppSettings();
 
             builder.Services.AddRazorComponents()
@@ -52,7 +48,7 @@ namespace FoodShare
             return builder;
         }
 
-        public static WebApplication WebApp { get; private set; }
+        public static WebApplication WebApp { get; set; }
 
         public static WebApplication Init(this WebApplicationBuilder builder)
         {
@@ -68,12 +64,13 @@ namespace FoodShare
             return app;
         }
 
-        public static void AppError(Exception ex)
+        public static void LogError(this Microsoft.Extensions.Logging.ILogger logger, Exception ex = null)
         {
-            if (WebApp == null)
+            logger = logger ?? WebApp?.Logger;
+            if (logger == null)
                 Console.WriteLine(ex.ToString());
             else
-                WebApp.Logger.LogError(ex, ex.Message);
+                logger.LogError(ex, ex.Message);
         }
 
         public static void OSX_Path()
@@ -101,7 +98,7 @@ namespace FoodShare
                         }
                     }
                 }
-                catch (Exception ex) { WebApplicationInit.AppError(ex); }
+                catch (Exception ex) { WebApp.Logger.LogError(ex); }
                 //if (RuntimeInformation.IsOSPlatform(OSPlatform.OSX) || true)
                 //{
                 //    builder = WebApplication.CreateBuilder(new WebApplicationOptions
@@ -124,5 +121,13 @@ namespace FoodShare
                 context.Response.Redirect($"/404?code={context.Response.StatusCode}&path={context.Request.Path}");
             return result;
         });
+
+        public static ILoggingBuilder InitSerilog(this WebApplicationBuilder builder)
+        {
+            builder.Logging.AddSerilog(new LoggerConfiguration()
+                .ReadFrom.Configuration(builder.Configuration)
+                .CreateLogger());
+            return builder.Logging;
+        }
     }
 }

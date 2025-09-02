@@ -9,13 +9,11 @@
 	<ItemGroup>
 	  <Compile Remove="AppSettings.razor.cs" />
 	  <Compile Remove="ComponentBaseEx.cs" />
+	  <Compile Remove="Controllers\AuthController.cs" />
 	</ItemGroup>
 
 	<ItemGroup>
 		<None Remove="Auth\ILoginModal.cs" />
-		<None Include="AppSettings.razor.cs" />
-		<None Include="ComponentBaseEx.cs" />
-		<None Include="Controllers\AuthController.cs" />
 	</ItemGroup>
 
 	<ItemGroup>
