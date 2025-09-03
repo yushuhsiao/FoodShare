@@ -64,7 +64,7 @@ namespace FoodShare
             return app;
         }
 
-        public static void LogError(this Microsoft.Extensions.Logging.ILogger logger, Exception ex = null)
+        public static void LogError(this Microsoft.Extensions.Logging.ILogger logger, Exception ex)
         {
             logger = logger ?? WebApp?.Logger;
             if (logger == null)

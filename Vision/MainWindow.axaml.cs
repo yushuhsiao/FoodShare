@@ -60,13 +60,32 @@ namespace FoodShare
                 }
             }
             catch { }
+            //try
+            //{
+            //    var webview = new AvaloniaWebView.WebView();
+            //    webview.Url = new Uri(url, UriKind.Absolute);
+            //    base.Content = webview;
+            //}
+            //catch (Exception ex) { _logger.LogError(ex); }
             try
             {
-                var webview = new AvaloniaWebView.WebView();
-                webview.Url = new Uri(url, UriKind.Absolute);
-                base.Content = webview;
+                WebView = new AvaloniaWebView.WebView(service);
+                WebView.WebMessageReceived += WebMessageReceived;
+                WebView.NavigationCompleted += NavigationCompleted;
+                WebView.Url = new Uri(url, UriKind.Absolute);
+                base.Content = WebView;
             }
             catch (Exception ex) { _logger.LogError(ex, ex.Message); }
+        }
+
+        public AvaloniaWebView.WebView WebView { get; set; }
+
+        private void NavigationCompleted(object sender, WebViewCore.Events.WebViewUrlLoadedEventArg e)
+        {
+        }
+
+        private void WebMessageReceived(object sender, WebViewCore.Events.WebViewMessageReceivedEventArgs e)
+        {
         }
     }
 }

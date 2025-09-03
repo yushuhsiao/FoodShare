@@ -1,7 +1,48 @@
 ﻿@page "/"
+@using System.Runtime.InteropServices
+@inject IJSRuntime js
+@inject MainWindow window
 
 <PageTitle>Home</PageTitle>
 
 <h1>Hello, world!</h1>
 
 Welcome to your new app.
+
+<RadzenButton Click="Test1" Text="Test"></RadzenButton>
+<RadzenButton Click="Test2" Text="Test"></RadzenButton>
+
+@code {
+    private async Task Test2()
+    {
+        try
+        {
+            //var n = await window.WebView
+        }
+        catch (Exception ex) { Console.WriteLine(ex.Message); }
+    }
+
+    private async Task Test1()
+    {
+        try
+        {
+            if (RuntimeInformation.IsOSPlatform(OSPlatform.OSX))
+                await js.InvokeVoidAsync("Test_OSX");
+            else
+                await js.InvokeVoidAsync("Test_Windows");
+        }
+        catch (Exception ex) { Console.WriteLine(ex.Message); }
+    }
+}
+
+<script>
+    function Test2() {
+        return "123";
+    }
+    function Test_OSX() {
+        window.chrome.webview.postMessage("123");
+    }
+    function Test_Windows() {
+        window.chrome.webview.postMessage("123");
+    }
+</script>

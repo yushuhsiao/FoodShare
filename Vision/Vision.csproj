@@ -3,10 +3,9 @@
 	<PropertyGroup>
 		<TargetFramework>net9.0</TargetFramework>
 		<ApplicationManifest>app.manifest</ApplicationManifest>
-		<DefineConstants>$(DefineConstants);Vision</DefineConstants>
 	</PropertyGroup>
 	<Import Project="..\Common\Common.props" />
-	
+
 	<ItemGroup>
 		<ProjectReference Include="..\Common\Common.csproj" />
 		<PackageReference Include="Avalonia.Desktop" Version="11.3.4" />
