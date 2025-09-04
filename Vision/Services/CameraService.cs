@@ -2,29 +2,65 @@
 using Microsoft.Extensions.Logging;
 using SixLabors.ImageSharp.PixelFormats;
 using System;
+using System.Collections.Generic;
 using System.Net.WebSockets;
 using System.Threading;
 using System.Threading.Tasks;
+using ZXing.Common;
 
 namespace FoodShare.Services
 {
     public class CameraService
     {
         private ILogger _logger;
-        private ZXing.ImageSharp.BarcodeReader<Rgba32> barcodeReader;
 
         public CameraService(ILogger<CameraService> logger)
         {
             _logger = logger;
-            barcodeReader = new ZXing.ImageSharp.BarcodeReader<Rgba32>();
         }
 
         private const int BufferSize1 = 65536;
         private const int BufferSize2 = 65536;
         public string url = "ws/camera";
 
+        private ZXing.ImageSharp.BarcodeReader<Rgba32> barcodeReader;
         private Interlocked<ZXing.Result> barcodeResult = new Interlocked<ZXing.Result>();
         public ZXing.Result BarcodeResult => barcodeResult.Value;
+        private SyncList<SixLabors.ImageSharp.Image<Rgba32>> img_tmp = new(false);
+
+        private Task Decode(SixLabors.ImageSharp.Image<Rgba32> image)
+        {
+            try
+            {
+                if (barcodeReader == null)
+                {
+                    barcodeReader = new ZXing.ImageSharp.BarcodeReader<Rgba32>()
+                    {
+                        Options = new DecodingOptions
+                        {
+                            TryHarder = true,
+                            PossibleFormats = null // 嘗試所有格式
+                        }
+                    };
+                }
+                using (image)
+                {
+                    var result = barcodeReader.Decode(image);
+                    if (result != null)
+                    {
+                        barcodeResult.Value = result;
+                        //var json = JsonConvert.SerializeObject(result);
+                        //Console.WriteLine(json);
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, ex.Message);
+                barcodeReader = null;
+            }
+            return Task.CompletedTask;
+        }
 
         public Task MapGet(HttpContext httpContext) => Task.Run(async () =>
         {
@@ -51,16 +87,8 @@ namespace FoodShare.Services
                             {
                                 try
                                 {
-                                    using (var image = SixLabors.ImageSharp.Image.Load<Rgba32>(buffer1))
-                                    {
-                                        var result = barcodeReader.Decode(image);
-                                        if (result != null)
-                                        {
-                                            barcodeResult.Value = result;
-                                            //var json = JsonConvert.SerializeObject(result);
-                                            //Console.WriteLine(json);
-                                        }
-                                    }
+                                    var image = SixLabors.ImageSharp.Image.Load<Rgba32>(buffer1);
+                                    img_tmp.Add(image, Decode);
                                 }
                                 catch (Exception ex) { _logger.LogError(ex, ex.Message); }
                                 offset = 0;
