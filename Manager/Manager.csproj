@@ -6,9 +6,9 @@
 		<DefineConstants>$(DefineConstants);Manager</DefineConstants>
 	</PropertyGroup>
 	<Import Project="..\Common\Common.props" />
-
+	
 	<ItemGroup>
-		<ProjectReference Include="..\Common\Common.csproj" />
+	  <ProjectReference Include="..\Common.Razor\Common.Razor.csproj" />
 	</ItemGroup>
 
 </Project>

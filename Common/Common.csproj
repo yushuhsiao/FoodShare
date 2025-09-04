@@ -7,7 +7,6 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-	  <Compile Remove="AppSettings.razor.cs" />
 	  <Compile Remove="ComponentBaseEx.cs" />
 	  <Compile Remove="Controllers\AuthController.cs" />
 	</ItemGroup>

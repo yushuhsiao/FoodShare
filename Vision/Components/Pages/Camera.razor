@@ -1,50 +1,126 @@
-@page "/camera-stream"
+@page "/camera"
+@using Microsoft.Extensions.Logging
 @inject IJSRuntime js
+@inject NavigationManager nav
+@inject Microsoft.Extensions.Logging.ILogger<Camera> logger
 
-<video id="cameraPreview" autoplay playsinline width="320" height="200" class=""></video>
-<canvas id="cameraCanvas" style="transform: scaleX(-1);;"></canvas>
+<PageTitle>Camera</PageTitle>
+
+<style>
+    #cameraCanvas1 {
+        transform: scaleX(-1);
+        border: 1px solid gray;
+    }
+</style>
+
+<div class="w-100 h-100 d-flex flex-column justify-content-between">
+    <div class="input-group">
+        <RadzenButton Click="StartCamera" Text="Start"></RadzenButton>
+        <RadzenButton Click="StopCamera" Text="Stop"></RadzenButton>
+    </div>
+    <div id="cameraWrapper" class="w-100 flex-fill overflow-hidden"><canvas id="cameraCanvas1" class=""></canvas></div>
+    <canvas id="cameraCanvas2" class="d-none"></canvas>
+    <video id="cameraPreview" class="d-none" autoplay playsinline width="800" height="600"></video>
+</div>
 
 <script>
-    window.startCameraStream = function (wsUrl) {
-        console.log('start camera');
-
-        var video = document.getElementById('cameraPreview');
-        var canvas = document.getElementById('cameraCanvas');
-        var ctx = canvas.getContext('2d');
-
-        navigator.mediaDevices.getUserMedia({
-            video: {
-                width:  { exact: 800 },
-                height: { exact: 600 }
-            }
-            })
-            .then(function (stream) {
-                video.srcObject = stream;
-
-                video.onloadedmetadata = function () {
-                    drawVideoToCanvas();
-                };
-            })
-            .catch(function (err) {
-                console.error('無法啟動攝影機：', err);
+    window.stopCamera = function() {
+        if (window.cameraStream)
+        {
+            window.cameraStream.getTracks().forEach(function( track)  {
+                track.stop(); // 停止每個 track（video/audio）
             });
+            window.cameraStream = null;
+        }
+    }
+window.startCamera = function (ws_url) {
+    console.log('start camera');
 
-        var toBlob_flag = true;
+    var video = document.getElementById('cameraPreview');
+    var canvas0 = document.getElementById('cameraWrapper');
+    var canvas1 = document.getElementById('cameraCanvas1'); // 顯示
+    var canvas2 = document.getElementById('cameraCanvas2'); // 抓取畫面
+    var ctx1 = canvas1.getContext('2d');
+    var ctx2 = canvas2.getContext('2d');
 
-        function drawVideoToCanvas() {
-            if (video.readyState === video.HAVE_ENOUGH_DATA) {
-                canvas.width = video.videoWidth;
-                canvas.height = video.videoHeight;
-                ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+    navigator.mediaDevices.getUserMedia({
+        video: {
+            width: { exact: 800 },
+            height: { exact: 600 }
+        }
+    })
+        .then(function (stream) {
+            video.srcObject = stream;
+            window.cameraStream = stream;
 
-                if (toBlob_flag)
-                {
-                    toBlob_flag = false;
+            video.onloadedmetadata = function () {
+                drawVideoToCanvas();
+            };
+        })
+        .catch(function (err) {
+            console.error('無法啟動攝影機：', err);
+        });
+
+    var toBlob_flag = true;
+
+    var ws;
+
+    setInterval(function () {
+        if (ws == null)
+            ws = init_websocket();
+        else if (ws.readyState === WebSocket.CONNECTING)
+            return;
+        else if (ws.readyState === WebSocket.OPEN)
+            return;
+        else
+            ws = init_websocket();
+    }, 3000);
+
+    function init_websocket() {
+        console.log('ws : connecting ' + ws_url + '...');
+        var ws = new WebSocket(ws_url);
+        ws.onopen = function () {
+            console.log('ws : onopen');
+        }
+        ws.onerror = function (ex) {
+            console.log('ws : onerror');
+        }
+        ws.onclose = function () {
+            console.log('ws : onclose');
+        }
+        ws.onmessage = function (msg) {
+            console.log('ws : onmessage');
+        }
+        return ws;
+    }
+
+    function drawVideoToCanvas() {
+        if (video.readyState === video.HAVE_ENOUGH_DATA) {
+            var r2 = video.videoWidth / video.videoHeight;
+            var ww = canvas0.clientWidth - 10;
+            var hh = canvas0.clientHeight - 10;
+            var r = ww / hh;
+            if (r > 1.0) {
+                canvas1.width = hh * r2;
+                canvas1.height = hh;
+            }
+            else {
+                canvas1.width = ww;
+                canvas1.height = ww * r2;
+            }
+            ctx1.drawImage(video, 0, 0, canvas1.width, canvas1.height);
+
+            if (ws != null) {
+                if (toBlob_flag) {
                     var d1 = new Date();
-                    canvas.toBlob(function (blob) {
+                    canvas2.width = video.videoWidth;
+                    canvas2.height = video.videoHeight;
+                    ctx2.drawImage(video, 0, 0, canvas2.width, canvas2.height);
+                    toBlob_flag = false;
+                    canvas2.toBlob(function (blob) {
                         var d2 = new Date();
                         var d3 = d2 - d1;
-                        //console.log(d3);
+                        //console.log('capture : ' + d3 + 'ms');
                         if (blob) {
                             // 可用 blob 做後續處理
                         }
@@ -52,16 +128,38 @@
                     }, 'image/png');
                 }
             }
-
-            requestAnimationFrame(drawVideoToCanvas);
         }
-    };
+
+        requestAnimationFrame(drawVideoToCanvas);
+    }
+};
+
 </script>
 
 @code {
     protected override async Task OnAfterRenderAsync(bool firstRender)
     {
         if (firstRender)
-            await js.InvokeVoidAsync("startCameraStream", "wss://localhost:5001/ws");
+            await StartCamera();
+    }
+
+    private async Task StartCamera()
+    {
+        try
+        {
+            var ws_url = nav.BaseUri.Replace("http://", "ws://").Replace("https://", "wss://");
+            ws_url = $"{ws_url}{Services.CameraService.url.Substring(1)}";
+            await js.InvokeVoidAsync("startCamera", ws_url);
+        }
+        catch (Exception ex) { logger.LogError(ex); }
+    }
+
+    private async Task StopCamera()
+    {
+        try
+        {
+            await js.InvokeVoidAsync("stopCamera");
+        }
+        catch (Exception ex) { logger.LogError(ex); }
     }
 }

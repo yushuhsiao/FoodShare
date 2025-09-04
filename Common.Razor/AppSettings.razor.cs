@@ -1,17 +1,17 @@
-﻿using Radzen.Blazor;
-using Radzen;
+﻿using Radzen;
+using Radzen.Blazor;
+using System;
 using System.Collections.Generic;
 using System.Data;
+using System.Data.SQLite;
+using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using System;
 using Dapper;
-using System.Linq;
-using System.Data.SQLite;
 
-namespace FoodShare.Components.Pages
+namespace FoodShare
 {
-    partial class AppSettings
+    public partial class AppSettings
     {
         private RadzenDataGrid<ConfigRow> dataGrid;
         private List<ConfigRow> rowsData;

@@ -9,6 +9,8 @@ namespace FoodShare
 {
     public class Program
     {
+        public const string Title = "Member";
+
         [STAThread]
         public static void Main(string[] args)
         {
@@ -20,12 +22,15 @@ namespace FoodShare
                 builder.Services
                     .AddCookieAuth<Services.MemoryTicketStore>()
                     .AddSingleton<MainWindow>()
+                    .AddSingleton<Services.CameraService>()
                 ;
 
                 var app = builder.Init();
                 //app.UseHttpsRedirection();
                 app.UseRequestError();
                 app.UseAntiforgery();
+                app.UseWebSockets();
+                app.MapGet(Services.CameraService.url, context => context.RequestServices.GetService<Services.CameraService>().AcceptAsync(context));
                 app.UseAuth();
                 app.MapControllers();
                 //app.MapRazorPages();
@@ -33,22 +38,14 @@ namespace FoodShare
                 app.MapRazorComponents<App>()
                     .AddInteractiveServerRenderMode();
                 app.RunAsync();
-                BuildAvaloniaApp().StartWithClassicDesktopLifetime(args);
+                AppBuilder.Configure<AvaloniaApp>()
+                    .UsePlatformDetect()
+                    .With(new X11PlatformOptions { EnableMultiTouch = true, UseDBusMenu = true, EnableIme = true })
+                    .LogToTrace()
+                    .UseDesktopWebView()
+                    .StartWithClassicDesktopLifetime(args);
             }
             catch (Exception ex) { WebApplicationInit.WebApp.Logger.LogError(ex); }
         }
-
-        // Avalonia configuration, don't remove; also used by visual designer.
-        public static AppBuilder BuildAvaloniaApp()
-            => AppBuilder.Configure<AvaloniaApp>()
-                .UsePlatformDetect() 
-                .With(new X11PlatformOptions
-                {
-                    EnableMultiTouch = true,
-                    UseDBusMenu = true,
-                    EnableIme = true
-                })
-                .LogToTrace()  
-                .UseDesktopWebView();
     }
 }

@@ -110,8 +110,8 @@ namespace FoodShare
         [CascadingParameter]
         public LayoutComponentBase Layout { get; set; }
 
-        [CascadingParameter]
-        public Components.Layout.MainLayout MainLayout { get; set; }
+        //[CascadingParameter]
+        //public Components.Layout.MainLayout MainLayout { get; set; }
 
         public static void Sql_Load(Radzen.LoadDataArgs e, StringBuilder sql1, string defaultField, bool limit = true, Radzen.SortOrder defaultField_order = Radzen.SortOrder.Descending)
         {

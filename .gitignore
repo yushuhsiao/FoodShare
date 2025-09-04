@@ -6,8 +6,9 @@ obj/
 *.slnLaunch.user
 Manager/wwwroot/lib
 Member/wwwroot/lib
-nupkg/.vs
 Vision/wwwroot/lib
+Common.Razor/wwwroot/lib
+nupkg/.vs
 Manager/logs
 Member/logs
 Vision/logs
