@@ -1,9 +1,8 @@
-﻿using HarfBuzzSharp;
-using Microsoft.AspNetCore.Http;
+﻿using Microsoft.AspNetCore.Http;
 using Microsoft.Extensions.Logging;
+using SixLabors.ImageSharp.PixelFormats;
 using System;
 using System.Net.WebSockets;
-using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
 
@@ -12,17 +11,22 @@ namespace FoodShare.Services
     public class CameraService
     {
         private ILogger _logger;
+        private ZXing.ImageSharp.BarcodeReader<Rgba32> barcodeReader;
 
         public CameraService(ILogger<CameraService> logger)
         {
             _logger = logger;
+            barcodeReader = new ZXing.ImageSharp.BarcodeReader<Rgba32>();
         }
 
         private const int BufferSize1 = 65536;
-        private const int BufferSize2 = 1024;
-        public const string url = "/ws/camera";
+        private const int BufferSize2 = 65536;
+        public string url = "ws/camera";
 
-        public Task AcceptAsync(HttpContext httpContext) => Task.Run(async () =>
+        private Interlocked<ZXing.Result> barcodeResult = new Interlocked<ZXing.Result>();
+        public ZXing.Result BarcodeResult => barcodeResult.Value;
+
+        public Task MapGet(HttpContext httpContext) => Task.Run(async () =>
         {
             //var auth = httpContext.Request.Headers.Authorization;
             var buffer1 = new byte[BufferSize1];
@@ -45,9 +49,24 @@ namespace FoodShare.Services
                             offset += r.Count;
                             if (r.EndOfMessage)
                             {
+                                try
+                                {
+                                    using (var image = SixLabors.ImageSharp.Image.Load<Rgba32>(buffer1))
+                                    {
+                                        var result = barcodeReader.Decode(image);
+                                        if (result != null)
+                                        {
+                                            barcodeResult.Value = result;
+                                            //var json = JsonConvert.SerializeObject(result);
+                                            //Console.WriteLine(json);
+                                        }
+                                    }
+                                }
+                                catch (Exception ex) { _logger.LogError(ex, ex.Message); }
                                 offset = 0;
+                                Array.Clear(buffer1);
                             }
-                            else
+                            else if (buffer1.Length <= offset)
                             {
                                 Array.Resize(ref buffer1, buffer1.Length + BufferSize2);
                             }

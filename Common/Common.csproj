@@ -22,8 +22,6 @@
 		<PackageReference Include="Swashbuckle.AspNetCore" Version="9.0.4" />
 		<PackageReference Include="Swashbuckle.AspNetCore.Newtonsoft" Version="9.0.4" />
 		<PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="9.0.8" />
-		<PackageReference Include="Blazor.Bootstrap" Version="3.4.0" />
-		<PackageReference Include="Radzen.Blazor" Version="7.3.2" />
 		<ProjectReference Include="..\Tools\Tools.csproj" />
 	</ItemGroup>
 

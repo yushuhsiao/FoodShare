@@ -1,6 +1,7 @@
 using FoodShare.Components;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.DependencyInjection;
+using Radzen;
 using System;
 
 namespace FoodShare
@@ -14,6 +15,8 @@ namespace FoodShare
                 var builder = WebApplicationInit.Init(args);
                 builder.Services
                     .AddCookieAuth<Services.RedisTicketStore>()
+                    .AddRadzenComponents()
+                    .AddBlazorBootstrap()
                     ;
                 var app = builder.Init();
                 //app.UseHttpsRedirection();
