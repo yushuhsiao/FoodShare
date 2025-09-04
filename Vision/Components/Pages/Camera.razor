@@ -1,0 +1,67 @@
+@page "/camera-stream"
+@inject IJSRuntime js
+
+<video id="cameraPreview" autoplay playsinline width="320" height="200" class=""></video>
+<canvas id="cameraCanvas" style="transform: scaleX(-1);;"></canvas>
+
+<script>
+    window.startCameraStream = function (wsUrl) {
+        console.log('start camera');
+
+        var video = document.getElementById('cameraPreview');
+        var canvas = document.getElementById('cameraCanvas');
+        var ctx = canvas.getContext('2d');
+
+        navigator.mediaDevices.getUserMedia({
+            video: {
+                width:  { exact: 800 },
+                height: { exact: 600 }
+            }
+            })
+            .then(function (stream) {
+                video.srcObject = stream;
+
+                video.onloadedmetadata = function () {
+                    drawVideoToCanvas();
+                };
+            })
+            .catch(function (err) {
+                console.error('無法啟動攝影機：', err);
+            });
+
+        var toBlob_flag = true;
+
+        function drawVideoToCanvas() {
+            if (video.readyState === video.HAVE_ENOUGH_DATA) {
+                canvas.width = video.videoWidth;
+                canvas.height = video.videoHeight;
+                ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+
+                if (toBlob_flag)
+                {
+                    toBlob_flag = false;
+                    var d1 = new Date();
+                    canvas.toBlob(function (blob) {
+                        var d2 = new Date();
+                        var d3 = d2 - d1;
+                        //console.log(d3);
+                        if (blob) {
+                            // 可用 blob 做後續處理
+                        }
+                        toBlob_flag = true;
+                    }, 'image/png');
+                }
+            }
+
+            requestAnimationFrame(drawVideoToCanvas);
+        }
+    };
+</script>
+
+@code {
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+            await js.InvokeVoidAsync("startCameraStream", "wss://localhost:5001/ws");
+    }
+}

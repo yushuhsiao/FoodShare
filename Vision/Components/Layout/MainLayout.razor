@@ -17,7 +17,7 @@
     <Radzen.Blazor.RadzenTheme @rendermode="InteractiveServer" Theme="standard-dark" />
     <link rel="stylesheet" href="@Assets["_content/Blazor.Bootstrap/blazor.bootstrap.css"]" />
     <link rel="stylesheet" href="@Assets["app.css"]" />
-    <link rel="stylesheet" href="@Assets["Manager.styles.css"]" />
+    <link rel="stylesheet" href="@Assets["Vision.styles.css"]" />
 </Microsoft.AspNetCore.Components.Sections.SectionContent>
 
 <Microsoft.AspNetCore.Components.Sections.SectionContent SectionName="script">
@@ -42,11 +42,12 @@
     </RadzenHeader>
     <RadzenSidebar @bind-Expanded="@sidebar1Expanded">
         <RadzenPanelMenu>
-            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="home                    " Path="            " Text="Home"></RadzenPanelMenuItem>
-            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="home                    " Path="counter     " Text="Counter"></RadzenPanelMenuItem>
-            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="home                    " Path="weather     " Text="Weather"></RadzenPanelMenuItem>
-            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                false" Image="images/swagger.png     " Path="_swagger    " Text="Swagger"></RadzenPanelMenuItem>
-            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="httpContext.IsLogin()" Icon="group                   " Path="UserSettings" Text="帳戶" Expanded="true">
+            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="home                    " Path="                " Text="Home"></RadzenPanelMenuItem>
+            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="home                    " Path="camera-stream   " Text="Home"></RadzenPanelMenuItem>
+            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="home                    " Path="counter         " Text="Counter"></RadzenPanelMenuItem>
+            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="home                    " Path="weather         " Text="Weather"></RadzenPanelMenuItem>
+            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                false" Image="images/swagger.png     " Path="_swagger        " Text="Swagger"></RadzenPanelMenuItem>
+            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="httpContext.IsLogin()" Icon="group                   " Path="UserSettings    " Text="帳戶" Expanded="true">
                 <RadzenPanelMenuItem Match="NavLinkMatch.All" Visible="                 true" Icon="logout                  " Click="() => userManager.DoLogout(nav, js)" Text="登出"></RadzenPanelMenuItem>
             </RadzenPanelMenuItem>
             <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="Settings                " Path="appsettings " Text="AppSettings   "></RadzenPanelMenuItem>
