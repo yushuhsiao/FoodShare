@@ -17,49 +17,52 @@ namespace FoodShare.Services
         public CameraService(ILogger<CameraService> logger)
         {
             _logger = logger;
+            Task.Run(Decode);
         }
 
         private const int BufferSize1 = 65536;
         private const int BufferSize2 = 65536;
         public string url = "ws/camera";
 
-        private ZXing.ImageSharp.BarcodeReader<Rgba32> barcodeReader;
         private Interlocked<ZXing.Result> barcodeResult = new Interlocked<ZXing.Result>();
         public ZXing.Result BarcodeResult => barcodeResult.Value;
-        private SyncList<SixLabors.ImageSharp.Image<Rgba32>> img_tmp = new(false);
+        public SyncList<SixLabors.ImageSharp.Image<Rgba32>> images = new(false);
 
-        private Task Decode(SixLabors.ImageSharp.Image<Rgba32> image)
+        private async Task Decode()
         {
+        _begin:
+            var barcodeReader = new ZXing.ImageSharp.BarcodeReader<Rgba32>()
+            {
+                Options = new DecodingOptions
+                {
+                    TryHarder = true,
+                    PossibleFormats = null // 嘗試所有格式
+                }
+            };
+        _decode:
             try
             {
-                if (barcodeReader == null)
+                if (images.TryGetFirst(out var image, true))
                 {
-                    barcodeReader = new ZXing.ImageSharp.BarcodeReader<Rgba32>()
+                    using (image)
                     {
-                        Options = new DecodingOptions
+                        var result = barcodeReader.DecodeMultiple(image);
+                        if (result != null)
                         {
-                            TryHarder = true,
-                            PossibleFormats = null // 嘗試所有格式
+                            barcodeResult.Value = result[0];
                         }
-                    };
-                }
-                using (image)
-                {
-                    var result = barcodeReader.Decode(image);
-                    if (result != null)
-                    {
-                        barcodeResult.Value = result;
-                        //var json = JsonConvert.SerializeObject(result);
-                        //Console.WriteLine(json);
                     }
+                    images.Clear();
                 }
+                else
+                    await Task.Delay(10);
+                goto _decode;
             }
             catch (Exception ex)
             {
                 _logger.LogError(ex, ex.Message);
-                barcodeReader = null;
+                goto _begin;
             }
-            return Task.CompletedTask;
         }
 
         public Task MapGet(HttpContext httpContext) => Task.Run(async () =>
@@ -85,14 +88,9 @@ namespace FoodShare.Services
                             offset += r.Count;
                             if (r.EndOfMessage)
                             {
-                                try
-                                {
-                                    var image = SixLabors.ImageSharp.Image.Load<Rgba32>(buffer1);
-                                    img_tmp.Add(image, Decode);
-                                }
+                                try { images.Add(SixLabors.ImageSharp.Image.Load<Rgba32>(new ReadOnlySpan<byte>(buffer1, 0, offset))); }
                                 catch (Exception ex) { _logger.LogError(ex, ex.Message); }
                                 offset = 0;
-                                Array.Clear(buffer1);
                             }
                             else if (buffer1.Length <= offset)
                             {

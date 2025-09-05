@@ -1,0 +1,6 @@
+cd $(dirname $0)
+./Manager/publish
+cd $(dirname $0)
+./Member/publish
+cd $(dirname $0)
+./Vision/publish

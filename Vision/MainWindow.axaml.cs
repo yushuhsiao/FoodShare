@@ -37,6 +37,8 @@ namespace FoodShare
             _config = _service.GetService<IConfiguration<MainWindow>>();
             _logger = _service.GetService<ILogger<MainWindow>>();
             InitializeComponent();
+            this.Width = 800;
+            this.Height = 600;
             this.WindowStartupLocation = WindowStartupLocation.CenterScreen;
             this.Title = WindowTitle ?? this.Title;
 
@@ -60,13 +62,6 @@ namespace FoodShare
                 }
             }
             catch { }
-            //try
-            //{
-            //    var webview = new AvaloniaWebView.WebView();
-            //    webview.Url = new Uri(url, UriKind.Absolute);
-            //    base.Content = webview;
-            //}
-            //catch (Exception ex) { _logger.LogError(ex); }
             try
             {
                 WebView = new AvaloniaWebView.WebView(service);
