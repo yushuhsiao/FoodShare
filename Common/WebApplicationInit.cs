@@ -28,6 +28,7 @@ namespace FoodShare
 
             builder.InitSerilog().AddConsole();
             builder.Configuration.AddSqliteAppSettings();
+            builder.Configuration.AddSqlServerAppSettings();
 
             builder.Services.AddRazorComponents()
                 .AddInteractiveServerComponents()

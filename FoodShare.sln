@@ -7,6 +7,9 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "sln", "sln", "{02EA681E-C7D
 	ProjectSection(SolutionItems) = preProject
 		.gitignore = .gitignore
 		.git\config = .git\config
+		SQL\FoodShare_Core.scmp = SQL\FoodShare_Core.scmp
+		SQL\FoodShare_Log.scmp = SQL\FoodShare_Log.scmp
+		SQL\FoodShare_User.scmp = SQL\FoodShare_User.scmp
 		NuGet.config = NuGet.config
 	EndProjectSection
 EndProject
@@ -21,6 +24,14 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common", "Common\Common.csproj", "{E56BFEF5-1F87-4273-BE1F-60445CBE5972}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common.Razor", "Common.Razor\Common.Razor.csproj", "{24404C8C-C023-4FB6-AAD2-39753F3E19E9}"
+EndProject
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "FoodShare_Core", "SQL\FoodShare_Core\FoodShare_Core.sqlproj", "{684F61F8-3936-4D81-B0E7-77094B27FA9D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "lib", "lib", "{BA70438F-D13D-4C72-ABF8-6B74989E4153}"
+EndProject
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "FoodShare_User", "SQL\FoodShare_User\FoodShare_User.sqlproj", "{5C468E35-3DA7-4D19-A74D-6CE7845FD8EB}"
+EndProject
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "FoodShare_Log", "SQL\FoodShare_Log\FoodShare_Log.sqlproj", "{872651A2-424D-4689-9349-71E8573856B8}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -52,9 +63,35 @@ Global
 		{24404C8C-C023-4FB6-AAD2-39753F3E19E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{24404C8C-C023-4FB6-AAD2-39753F3E19E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{24404C8C-C023-4FB6-AAD2-39753F3E19E9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{684F61F8-3936-4D81-B0E7-77094B27FA9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{684F61F8-3936-4D81-B0E7-77094B27FA9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{684F61F8-3936-4D81-B0E7-77094B27FA9D}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{684F61F8-3936-4D81-B0E7-77094B27FA9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{684F61F8-3936-4D81-B0E7-77094B27FA9D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{684F61F8-3936-4D81-B0E7-77094B27FA9D}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{5C468E35-3DA7-4D19-A74D-6CE7845FD8EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C468E35-3DA7-4D19-A74D-6CE7845FD8EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C468E35-3DA7-4D19-A74D-6CE7845FD8EB}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{5C468E35-3DA7-4D19-A74D-6CE7845FD8EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C468E35-3DA7-4D19-A74D-6CE7845FD8EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C468E35-3DA7-4D19-A74D-6CE7845FD8EB}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{872651A2-424D-4689-9349-71E8573856B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{872651A2-424D-4689-9349-71E8573856B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{872651A2-424D-4689-9349-71E8573856B8}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{872651A2-424D-4689-9349-71E8573856B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{872651A2-424D-4689-9349-71E8573856B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{872651A2-424D-4689-9349-71E8573856B8}.Release|Any CPU.Deploy.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{5D4A677C-FEED-93AC-CD67-9EF0FCEFC24C} = {BA70438F-D13D-4C72-ABF8-6B74989E4153}
+		{E56BFEF5-1F87-4273-BE1F-60445CBE5972} = {BA70438F-D13D-4C72-ABF8-6B74989E4153}
+		{24404C8C-C023-4FB6-AAD2-39753F3E19E9} = {BA70438F-D13D-4C72-ABF8-6B74989E4153}
+		{684F61F8-3936-4D81-B0E7-77094B27FA9D} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{5C468E35-3DA7-4D19-A74D-6CE7845FD8EB} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{872651A2-424D-4689-9349-71E8573856B8} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {F796C70B-209F-4754-A823-35A60C305526}

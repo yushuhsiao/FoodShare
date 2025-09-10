@@ -12,27 +12,22 @@ namespace FoodShare.Services
 {
     public class RedisTicketStore : ITicketStore
     {
-        private IServiceProvider _service;
+        private DataService _service;
         private ILogger _logger;
-        private IConfiguration _config;
 
         public RedisTicketStore(IServiceProvider service)
         {
-            _service = service;
+            _service = service.GetRequiredService<DataService>();
             _logger = service.GetService<ILogger<RedisTicketStore>>();
-            _config = service.GetService<IConfiguration<RedisTicketStore>>();
         }
 
         private string MakeKey(string sessionId) => $"User:{sessionId}";
-
-        [AppSetting(SectionName = AppSettingAttribute.ConnectionStrings, Key = "RedisTicketStore")]
-        public string Redis => _config.GetValue<string>();
 
         public async Task RemoveAsync(string key)
         {
             try
             {
-                using (var redis = await _service.GetRedisConnectionAsync(Redis))
+                using (var redis = await _service.OpenRedisTicketStoreAsync())
                     await redis.KeyDeleteAsync(MakeKey(key));
             }
             catch (Exception ex)
@@ -55,7 +50,7 @@ namespace FoodShare.Services
                 var t2 = ticket.Properties.ExpiresUtc ?? DateTimeOffset.Now.AddDays(1);
                 var t3 = t2 - t1;
 
-                using (var redis = await _service.GetRedisConnectionAsync(Redis))
+                using (var redis = await _service.OpenRedisTicketStoreAsync())
                     await redis.SetObjectAsync(MakeKey(key), obj, expiry: t3);
             }
             catch (Exception ex)
@@ -68,7 +63,7 @@ namespace FoodShare.Services
         {
             try
             {
-                using (var redis = await _service.GetRedisConnectionAsync(Redis))
+                using (var redis = await _service.OpenRedisTicketStoreAsync())
                 {
                     var obj = await redis.GetObjectAsync<RedisTicketStoreItem>(MakeKey(key));
                     if (obj == null)

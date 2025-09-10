@@ -89,7 +89,7 @@ namespace FoodShare.Services
 
         public async Task CreateUser(Entity.Users data)
         {
-            using (var db = _dataService.OpenMainDb())
+            using (var db = _dataService.OpenCoreDb())
                 await CreateUser(db, data);
         }
 
@@ -136,7 +136,7 @@ values (@UserId, @Role)", new { UserId = result.Id, Role = role });
             username = username.ToLower();
             for (int i = 0; ; i++)
             {
-                using (var db = _dataService.OpenMainDb())
+                using (var db = _dataService.OpenCoreDb())
                 {
                     var user = await db.QueryFirstOrDefaultAsync<Entity.Users>($@"
 select * from  {TableName<Entity.Users>.Value} where UserName = @UserName ;  ", new { UserName = username });
@@ -167,7 +167,7 @@ select * from  {TableName<Entity.Users>.Value} where UserName = @UserName ;  ", 
 
         public async Task<Entity.Users> GetUser(int userId, bool getRoles = false)
         {
-            using (var db = _dataService.OpenMainDb())
+            using (var db = _dataService.OpenCoreDb())
             {
                 var user = await db.QueryFirstOrDefaultAsync<Entity.Users>($@"
 select * from  {TableName<Entity.Users>.Value} where Id = @Id ;  ", new { Id = userId });
@@ -202,7 +202,7 @@ select * from  {TableName<Entity.Users>.Value} where Id = @Id ;  ", new { Id = u
             if (userData != null)
             {
                 userData.Password = this.EncryptPassword(userData.UserName, password);
-                using (var db = _dataService.OpenMainDb())
+                using (var db = _dataService.OpenCoreDb())
                 {
                     db.Execute($@"
 update {TableName<Entity.Users>.Value} set Password = @Password where Id = @Id", userData);

@@ -75,12 +75,12 @@ namespace System.Data.SQLite
                     yield return db;
         }
 
-        public void UpdateRow(string key1, string key2, string value) => UpdateRow(new ConfigRow { Key1 = key1, Key2 = key2, Value = value });
+        public void UpdateRow(string key1, string key2, string value) => UpdateRow(new FoodShare.ConfigRow { Key1 = key1, Key2 = key2, Value = value });
 
-        public void UpdateRow(ConfigRow row)
+        public void UpdateRow(FoodShare.ConfigRow row)
         {
             string sql = $@"
-INSERT INTO {TableName<ConfigRow>.Value} (Key1, Key2, Value)
+INSERT INTO {TableName<FoodShare.ConfigRow>.Value} (Key1, Key2, Value)
 VALUES (@Key1, @Key2, @Value)
 ON CONFLICT(Key1, Key2) DO UPDATE SET Value = @Value";
 
@@ -94,43 +94,31 @@ ON CONFLICT(Key1, Key2) DO UPDATE SET Value = @Value";
             UpdateVersion();
         }
 
-        public ConfigRow UpdateRow(ConfigRow row, ConfigRow old = null)
+        public FoodShare.ConfigRow UpdateRow(FoodShare.ConfigRow row, FoodShare.ConfigRow old = null)
         {
             if (row == null) return row;
             lock (_sync)
                 using (var db = this._OpenDb())
                 using (var tran = db.BeginTransaction())
                 {
-                    ConfigRow r;
+                    FoodShare.ConfigRow r;
                     if (old == null)
                     {
-                        r = tran.QueryFirst<ConfigRow>($@"
-INSERT INTO {TableName<ConfigRow>.Value}
+                        r = tran.QueryFirst<FoodShare.ConfigRow>($@"
+INSERT INTO {TableName<FoodShare.ConfigRow>.Value}
        ( Key1, Key2, Value)
 VALUES (@Key1,@Key2,@Value);
-SELECT * FROM {TableName<ConfigRow>.Value}
-WHERE Key1 = @Key1 AND Key2 = @Key2;", row);
+SELECT * FROM {TableName<FoodShare.ConfigRow>.Value} WHERE Id = LAST_INSERT_ROWID();", row);
                     }
                     else
                     {
-                        r = tran.QueryFirst<ConfigRow>($@"UPDATE {TableName<ConfigRow>.Value} SET
+                        r = tran.QueryFirst<FoodShare.ConfigRow>($@"UPDATE {TableName<FoodShare.ConfigRow>.Value} SET
     Key1 = @Key1,
     key2 = @Key2,
     Value = @Value
-WHERE Key1 = @Key1_ AND Key2 = @Key2_ ;
-SELECT * FROM {TableName<ConfigRow>.Value}
-WHERE Key1 = @Key1 AND Key2 = @Key2 ;", new
-                        {
-                            Key1 = row.Key1,
-                            Key2 = row.Key2,
-                            Index1 = row.Index1,
-                            Index2 = row.Index2,
-                            Value = row.Value,
-                            Key1_ = old.Key1,
-                            Key2_ = old.Key2,
-                            Index1_ = old.Index1,
-                            Index2_ = old.Index2,
-                        });
+WHERE Id = @Id;
+SELECT * FROM {TableName<FoodShare.ConfigRow>.Value}
+WHERE Id = @Id;", row);
                     }
                     tran.Commit();
                     UpdateVersion();
@@ -138,23 +126,23 @@ WHERE Key1 = @Key1 AND Key2 = @Key2 ;", new
                 }
         }
 
-        public void DeleteRow(ConfigRow row)
+        public void DeleteRow(FoodShare.ConfigRow row)
         {
             lock (_sync)
                 using (var db = this._OpenDb())
                 using (var tran = db.BeginTransaction())
                 {
-                    tran.Execute($"delete from {TableName<ConfigRow>.Value} where Key1=@Key1 and Key2=@Key2", row);
+                    tran.Execute($"delete from {TableName<FoodShare.ConfigRow>.Value} where Id=@Id", row);
                     tran.Commit();
                 }
             UpdateVersion();
         }
 
-        public ConfigRow[] ReadConfig()
+        public FoodShare.ConfigRow[] ReadConfig()
         {
             lock (_sync)
                 using (var db = _OpenDb())
-                    return db.Query<ConfigRow>($"select * from {TableName<ConfigRow>.Value} order by Key1 asc, Key2 asc").ToArray();
+                    return db.Query<FoodShare.ConfigRow>($"select * from {TableName<FoodShare.ConfigRow>.Value} order by Key1 asc, Key2 asc").ToArray();
         }
 
         private int _version;

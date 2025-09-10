@@ -29,6 +29,7 @@
                 <RadzenButton Icon="save  " Variant="Variant.Text" Click="e => SaveRow(context)"></RadzenButton>
             </EditTemplate>
         </RadzenDataGridColumn>
+        <RadzenDataGridColumn TItem="ConfigRow" Property="@nameof(ConfigRow.Id)" Title="Id" Width="80px"></RadzenDataGridColumn>
         <RadzenDataGridColumn TItem="ConfigRow" Property="@nameof(ConfigRow.Key1)" Title="Key1" Width="150px" CssClass="p-0">
             <EditTemplate><RadzenTextBox class="w-100" @bind-Value=context.Key1></RadzenTextBox></EditTemplate>
         </RadzenDataGridColumn>
@@ -49,12 +50,3 @@
 </Radzen.Blazor.Rendering.Popup>
 
 <BlazorBootstrap.Toasts Messages="messages" Placement="BlazorBootstrap.ToastsPlacement.BottomRight" AutoHide="true"></BlazorBootstrap.Toasts>
-
-@code {
-    protected override Task OnInitializedAsync()
-    {
-        return base.OnInitializedAsync();
-    }
-
- 
-}

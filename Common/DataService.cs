@@ -29,7 +29,7 @@ namespace FoodShare
             {
                 try
                 {
-                    using (var db = await OpenMainDbAsync())
+                    using (var db = await OpenCoreDbAsync())
                     {
                         var t = db.ExecuteScalar<DateTime>("select getdate();");
                         t = DateTime.SpecifyKind(t, DateTimeKind.Utc).ToLocalTime();
@@ -43,31 +43,47 @@ namespace FoodShare
             });
         }
 
-        [AppSetting(SectionName = AppSettingAttribute.ConnectionStrings, Key = "MainDb")]
-        public string MainDb
+        [AppSetting(SectionName = AppSettingAttribute.ConnectionStrings)]
+        public string CoreDb
         {
             get => _config.GetValue<string>();
             set => _config.SetValue(value);
         }
-        [AppSetting(SectionName = AppSettingAttribute.ConnectionStrings, Key = "LogDb")]
+        [AppSetting(SectionName = AppSettingAttribute.ConnectionStrings)]
+        public string UserDb
+        {
+            get => _config.GetValue<string>();
+            set => _config.SetValue(value);
+        }
+        [AppSetting(SectionName = AppSettingAttribute.ConnectionStrings)]
         public string LogDb
         {
             get => _config.GetValue<string>();
             set => _config.SetValue(value);
         }
-        [AppSetting(SectionName = AppSettingAttribute.ConnectionStrings, Key = "RedisConfig")]
-        public string Redis
+        [AppSetting(SectionName = AppSettingAttribute.ConnectionStrings)]
+        public string RedisConfig
+        {
+            get => _config.GetValue<string>();
+            set => _config.SetValue(value);
+        }
+        [AppSetting(SectionName = AppSettingAttribute.ConnectionStrings)]
+        public string RedisTicketStore
         {
             get => _config.GetValue<string>();
             set => _config.SetValue(value);
         }
 
-        public IDbConnection /*        */ OpenMainDb /*      */ () => this.OpenDb(MainDb);
-        public Task<IDbConnection> /*  */ OpenMainDbAsync /* */ () => this.OpenDbAsync(MainDb);
-        public IDbConnection /*        */ OpenLogDb /*       */ () => this.OpenDb(LogDb);
-        public Task<IDbConnection> /*  */ OpenLogDbAsync /*  */ () => this.OpenDbAsync(LogDb);
-        public RedisConnection /*      */ OpenRedis /*       */ () => this.GetRedisConnection(Redis);
-        public Task<RedisConnection> /**/ OpenRedisAsync /*  */ () => this.GetRedisConnectionAsync(Redis);
+        public IDbConnection /*        */ OpenCoreDb /*               */ () => this.OpenDb(CoreDb);
+        public Task<IDbConnection> /*  */ OpenCoreDbAsync /*          */ () => this.OpenDbAsync(CoreDb);
+        public IDbConnection /*        */ OpenUserDb /*               */ () => this.OpenDb(UserDb);
+        public Task<IDbConnection> /*  */ OpenUserDbAsync /*          */ () => this.OpenDbAsync(UserDb);
+        public IDbConnection /*        */ OpenLogDb /*                */ () => this.OpenDb(LogDb);
+        public Task<IDbConnection> /*  */ OpenLogDbAsync /*           */ () => this.OpenDbAsync(LogDb);
+        public RedisConnection /*      */ OpenRedisConfig /*          */ () => this.GetRedisConnection(RedisConfig);
+        public Task<RedisConnection> /**/ OpenRedisConfigAsync /*     */ () => this.GetRedisConnectionAsync(RedisConfig);
+        public RedisConnection /*      */ OpenRedisTicketStore /*     */ () => this.GetRedisConnection(RedisTicketStore);
+        public Task<RedisConnection> /**/ OpenRedisTicketStoreAsync /**/ () => this.GetRedisConnectionAsync(RedisTicketStore);
 
         private IDbConnection OpenDb(string connectionString)
         {

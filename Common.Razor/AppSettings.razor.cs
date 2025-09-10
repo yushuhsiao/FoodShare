@@ -16,7 +16,7 @@ namespace FoodShare
         private RadzenDataGrid<ConfigRow> dataGrid;
         private List<ConfigRow> rowsData;
         private int rowsCount;
-        private int[] pageSizeOptions = new int[] { 10, 25, 50, 100, 250, 500 };
+        private int[] pageSizeOptions = new int[] { 50, 100, 250, 500 };
         private int pageSize = 100;
 
         private List<BlazorBootstrap.ToastMessage> messages = new List<BlazorBootstrap.ToastMessage>();
@@ -42,7 +42,7 @@ namespace FoodShare
                     var sql1 = new StringBuilder($@"SELECT * FROM {TableName<ConfigRow>.Value}");
                     var sql2 = new StringBuilder($"SELECT COUNT(*) FROM {TableName<ConfigRow>.Value}");
 
-                    ComponentBaseEx.Sql_Load(e, sql1, "Key1");
+                    ComponentBaseEx.Sql_Load(e, sql1, "Id");
 
                     var query = db.Query<ConfigRow>(sql1.ToString());
 
@@ -86,7 +86,7 @@ namespace FoodShare
             return dataGrid.EditRow(row);
         }
 
-        private void SaveRow(ConfigRow row)
+        private async Task SaveRow(ConfigRow row)
         {
             rows_bak.TryGetValue(row, out var row_old);
             try
@@ -96,6 +96,7 @@ namespace FoodShare
                     rowsData.Replace(row, row_new);
                 rows_bak.Remove(row);
                 dataGrid.CancelEditRow(row);
+                await RefreshDataAsync(false);
             }
             catch (Exception ex) { msg_err(ex); }
         }
