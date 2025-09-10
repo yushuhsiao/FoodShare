@@ -44,6 +44,8 @@ namespace FoodShare
         }
 
         [AppSetting(SectionName = AppSettingAttribute.ConnectionStrings)]
+        //[AppSettingProvider(typeof(SqliteAppSettingsConfigurationProvider), Enablewrite = true)]
+        //[AppSettingProvider(typeof(SqlServerAppSettingsConfigurationProvider))]
         public string CoreDb
         {
             get => _config.GetValue<string>();

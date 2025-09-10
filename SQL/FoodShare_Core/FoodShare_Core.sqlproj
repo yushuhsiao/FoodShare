@@ -6,13 +6,13 @@
     <Name>FoodShare_Core</Name>
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectVersion>4.1</ProjectVersion>
-    <ProjectGuid>{684f61f8-3936-4d81-b0e7-77094b27fa9d}</ProjectGuid>
+    <ProjectGuid>{fb9aaf10-fb9b-41fb-8429-a8a9c6eca768}</ProjectGuid>
     <DSP>Microsoft.Data.Tools.Schema.Sql.Sql160DatabaseSchemaProvider</DSP>
     <OutputType>Database</OutputType>
     <RootPath>
     </RootPath>
-    <RootNamespace>SQL_Core</RootNamespace>
-    <AssemblyName>SQL_Core</AssemblyName>
+    <RootNamespace>FoodShare_Core</RootNamespace>
+    <AssemblyName>FoodShare_Core</AssemblyName>
     <ModelCollation>1033, CI</ModelCollation>
     <DefaultFileStructure>BySchemaAndSchemaType</DefaultFileStructure>
     <DeployToDatabase>True</DeployToDatabase>

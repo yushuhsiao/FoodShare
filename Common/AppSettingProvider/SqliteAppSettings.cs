@@ -12,45 +12,36 @@ namespace Microsoft.Extensions.DependencyInjection
 {
     public static partial class ServiceExtensions
     {
-        public static IConfigurationBuilder AddSqliteAppSettings(this IConfigurationBuilder builder)
+        public static IConfigurationBuilder AddSqliteAppSettings(this IConfigurationBuilder builder, bool defaultEnagleWrite = false)
         {
-            builder.Add(new SqliteAppSettingsConfigurationSource());
+            builder.Add(new SqliteAppSettingsConfigurationProvider.ConfigurationSource() { DefaultEnagleWrite = defaultEnagleWrite });
             return builder;
         }
     }
 }
-//namespace System
-//{
-//    public static partial class ServiceExtensions
-//    {
-//        public static TValue GetValue<TValue>(this IConfiguration configuration, [CallerMemberName] string name = null, params object[] index)
-//            => AppSettingBinder.GetValue<TValue>(configuration, name);
-//    }
-//}
 
 namespace Microsoft.Extensions.Configuration
 {
-    public class SqliteAppSettingsConfigurationSource : IConfigurationSource
-    {
-        IConfigurationProvider IConfigurationSource.Build(IConfigurationBuilder builder)
-            => new SqliteAppSettingsConfigurationProvider();
-    }
 
     public class SqliteAppSettingsConfigurationProvider : AppSettingBinder.Provider
     {
-        private IServiceProvider _service;
-        private object _sync = new object();
-
-        public override void OnInit(IServiceProvider service)
+        internal class ConfigurationSource : AppSettingBinder.Source<SqliteAppSettingsConfigurationProvider>
         {
-            Interlocked.CompareExchange(ref _service, service, null);
+            public bool DefaultEnagleWrite { get; set; }
+
+            public override void OnBuild(SqliteAppSettingsConfigurationProvider provider)
+            {
+                provider.EnagleWrite = DefaultEnagleWrite;
+            }
         }
 
-        //private bool GetServiceProvider(out IServiceProvider service)
-        //{
-        //    service = Interlocked.CompareExchange(ref _service, null, null);
-        //    return service != null;
-        //}
+        private object _sync = new object();
+
+        public bool EnagleWrite { get; set; }
+
+        private Interlocked<IServiceProvider> _service = new Interlocked<IServiceProvider>();
+
+        public override void OnInit(IServiceProvider service) => _service.Value = service;
 
         private void ReadData()
         {
@@ -60,11 +51,6 @@ namespace Microsoft.Extensions.Configuration
                 foreach (var row in ConfigDb.Instance.ReadConfig())
                 {
                     string key = AppSettingBinder.BuildKey(row.Key1, row.Key2, 0, 0);
-                    //string key2;
-                    //if (string.IsNullOrEmpty(row.Key1))
-                    //    key2 = row.Key2;
-                    //else
-                    //    key2 = $"{row.Key1}:{row.Key2}";
                     Data[key] = row.Value;
                 }
             }
@@ -72,17 +58,16 @@ namespace Microsoft.Extensions.Configuration
 
         }
 
-        private int version = ConfigDb.Instance.Version;
+        private Interlocked_Int32 Version = new Interlocked_Int32();
 
         public override bool TryGet(string key, out string value)
         {
             lock (_sync)
             {
-                int ver = ConfigDb.Instance.Version;
-                if (Data.Count == 0 || version != ver)
+                if (Data.Count == 0 || Version.Value != ConfigDb.Instance.Version )
                 {
                     ReadData();
-                    version = ver;
+                    Version.Value = ConfigDb.Instance.Version;
                 }
             }
             var result = base.TryGet(key, out value);
@@ -91,6 +76,7 @@ namespace Microsoft.Extensions.Configuration
 
         public override void Set(string key, string value)
         {
+            if (EnagleWrite == false) return;
             int n = key.LastIndexOf(':');
             if (n > 0)
             {

@@ -8,8 +8,8 @@
   </SourceModelProvider>
   <TargetModelProvider>
     <ProjectBasedModelProvider>
-      <ProjectGuid>{684f61f8-3936-4d81-b0e7-77094b27fa9d}</ProjectGuid>
-      <Name>SQL_Core</Name>
+      <ProjectGuid>{fb9aaf10-fb9b-41fb-8429-a8a9c6eca768}</ProjectGuid>
+      <Name>FoodShare_Core</Name>
     </ProjectBasedModelProvider>
   </TargetModelProvider>
   <SchemaCompareSettingsService>
@@ -346,7 +346,7 @@
       </PropertyElementName>
       <PropertyElementName>
         <Name>TargetDatabaseName</Name>
-        <Value>SQL_Core</Value>
+        <Value>FoodShare_Core_1</Value>
       </PropertyElementName>
       <PropertyElementName>
         <Name>TargetConnectionString</Name>

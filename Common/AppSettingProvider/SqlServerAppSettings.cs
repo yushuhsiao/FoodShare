@@ -14,7 +14,7 @@ namespace Microsoft.Extensions.DependencyInjection
     {
         public static IConfigurationBuilder AddSqlServerAppSettings(this IConfigurationBuilder builder)
         {
-            builder.Add(new SqlServerAppSettingsConfigurationSource());
+            builder.Add(new SqlServerAppSettingsConfigurationProvider.ConfigurationSource());
             return builder;
         }
     }
@@ -22,14 +22,12 @@ namespace Microsoft.Extensions.DependencyInjection
 
 namespace Microsoft.Extensions.Configuration
 {
-    public class SqlServerAppSettingsConfigurationSource : IConfigurationSource
-    {
-        IConfigurationProvider IConfigurationSource.Build(IConfigurationBuilder builder)
-            => new SqlServerAppSettingsConfigurationProvider();
-    }
-
     public class SqlServerAppSettingsConfigurationProvider : AppSettingBinder.Provider
     {
+        internal class ConfigurationSource : AppSettingBinder.Source<SqlServerAppSettingsConfigurationProvider>
+        {
+        }
+     
         private Interlocked<IServiceProvider> _service = new Interlocked<IServiceProvider>();
 
         public override void OnInit(IServiceProvider service) => _service.Value = service;
@@ -81,7 +79,7 @@ namespace Microsoft.Extensions.Configuration
                         {
                             redis_timer.Restart();
                             using (var redis = dataService.OpenRedisConfig())
-                                if (redis.KeyExists(REDISKEY_CONFIG) == false)
+                                if (redis.IsAlive && redis.KeyExists(REDISKEY_CONFIG) == false)
                                     ReadData(dataService);
                         }
                     }
