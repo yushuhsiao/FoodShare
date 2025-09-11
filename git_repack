@@ -1,0 +1,4 @@
+cd $(dirname $0)
+git repack -a -d ./
+git repack -a -d ./Tools
+git repack -a -d ./CefGlue
