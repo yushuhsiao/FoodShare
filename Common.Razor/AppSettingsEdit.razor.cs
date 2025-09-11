@@ -115,7 +115,7 @@ namespace FoodShare
             try
             {
                 ConfigRow row_new;
-                if (useSqlite)
+                if (UseSqlite)
                     row_new = ConfigDb.Instance.UpdateRow(row, row_old);
                 else
                     row_new = await Service.GetService<DataService>().UpdateRow(row, row_old);
@@ -149,7 +149,10 @@ namespace FoodShare
             {
                 if (row != null)
                 {
-                    ConfigDb.Instance.DeleteRow(row);
+                    if (UseSqlite)
+                        ConfigDb.Instance.DeleteRow(row);
+                    else
+                        await Service.GetService<DataService>().DeleteRow(row);
                     rowsData.Remove(row);
                     await RefreshDataAsync(false);
                 }
