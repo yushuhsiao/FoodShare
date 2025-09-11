@@ -174,11 +174,17 @@ WHERE Id = @Id;", row);
             }
         }
 
-        public void UpdateVersion()
+        public async Task DeleteRow(ConfigRow row)
         {
-            using (var redis = OpenRedisConfig())
-                redis.KeyDelete(SqlServerAppSettingsConfigurationProvider.REDISKEY_CONFIG);
+            using (var db = await this.OpenCoreDbAsync())
+            using (var tran = db.BeginTransaction())
+            {
+                tran.Execute($"DELETE FROM {TableName<ConfigRow>.Value} WHERE Id=@Id", row);
+                tran.Commit();
+            }
+            await UpdateConfigVersion();
         }
+
         public async Task UpdateConfigVersion()
         {
             using (var redis = await OpenRedisConfigAsync())
