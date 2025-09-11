@@ -1,4 +1,5 @@
 ﻿@using System.Data.SQLite
+@inherits ComponentBaseEx<ConfigRow>
 
 <style>
     .header1 > div > .rz-column-title,
@@ -11,10 +12,11 @@
                 AllowPaging PagerAlwaysVisible="false" ShowPagingSummary PageSize="@pageSize" PagerHorizontalAlign="HorizontalAlign.Center" PagerPosition="PagerPosition.Bottom" PageSizeOptions="@pageSizeOptions"
                 SelectionMode="DataGridSelectionMode.Single" RowSelect="OnRowSelect"
                 AllowFiltering="false" FilterMode="FilterMode.Simple" LogicalFilterOperator="LogicalFilterOperator.Or"
-                IsLoading="@isLoading" Data="@rowsData" Count="@rowsCount" LoadData="OnLoadData">
+                IsLoading="@isLoading" Data="@rowsData" Count="@rowsCount" LoadData="LoadData">
     <HeaderTemplate>
-        <RadzenButton Icon="refresh" Variant="Variant.Text" Text="Reload" Click="e => RefreshDataAsync()"></RadzenButton>
-        <RadzenButton Icon="add    " Variant="Variant.Text" Text="Add   " Click="AddRow"></RadzenButton>
+        <RadzenSwitchButton class="" FalseValue="Variant.Text" Text="Local " @bind-Value="UseSqlite"></RadzenSwitchButton>
+        <RadzenButton Icon="refresh   " Variant="Variant.Text" Text="Reload" Click="e => RefreshDataAsync()"></RadzenButton>
+        <RadzenButton Icon="add       " Variant="Variant.Text" Text="Add   " Click="AddRow"></RadzenButton>
     </HeaderTemplate>
     <Columns>
         <RadzenDataGridColumn Width="100px" Sortable="false" HeaderCssClass="header1" CssClass="p-0" Visible=true>
@@ -29,14 +31,20 @@
                 <RadzenButton Icon="save  " Variant="Variant.Text" Click="e => SaveRow(context)"></RadzenButton>
             </EditTemplate>
         </RadzenDataGridColumn>
-        <RadzenDataGridColumn TItem="ConfigRow" Property="@nameof(ConfigRow.Id)" Title="Id" Width="80px"></RadzenDataGridColumn>
-        <RadzenDataGridColumn TItem="ConfigRow" Property="@nameof(ConfigRow.Key1)" Title="Key1" Width="150px" CssClass="p-0">
+        <RadzenDataGridColumn Property="@nameof(ConfigRow.Id/*      */)" Title="Id      " Width="050px"></RadzenDataGridColumn>
+        <RadzenDataGridColumn Property="@nameof(ConfigRow.Key1/*    */)" Title="Key1    " Width="150px" CssClass="p-0">
             <EditTemplate><RadzenTextBox class="w-100" @bind-Value=context.Key1></RadzenTextBox></EditTemplate>
         </RadzenDataGridColumn>
-        <RadzenDataGridColumn TItem="ConfigRow" Property="@nameof(ConfigRow.Key2)" Title="Key2" Width="150px" CssClass="p-0">
+        <RadzenDataGridColumn Property="@nameof(ConfigRow.Key2/*    */)" Title="Key2    " Width="150px" CssClass="p-0">
             <EditTemplate><RadzenTextBox class="w-100" @bind-Value=context.Key2></RadzenTextBox></EditTemplate>
         </RadzenDataGridColumn>
-        <RadzenDataGridColumn TItem="ConfigRow" Property="@nameof(ConfigRow.Value)" Title="Value" Width="auto" CssClass="p-0">
+        <RadzenDataGridColumn Property="@nameof(ConfigRow.Index1/*  */)" Title="Index1  " Width="080px" CssClass="p-0" Visible=!UseSqlite>
+            <EditTemplate><RadzenNumeric class="w-100" @bind-Value=context.Index1 ShowUpDown=false></RadzenNumeric></EditTemplate>
+        </RadzenDataGridColumn>
+        <RadzenDataGridColumn Property="@nameof(ConfigRow.Index2/*  */)" Title="Index2  " Width="080px" CssClass="p-0" Visible=!UseSqlite>
+            <EditTemplate><RadzenNumeric class="w-100" @bind-Value=context.Index2 ShowUpDown=false></RadzenNumeric></EditTemplate>
+        </RadzenDataGridColumn>
+        <RadzenDataGridColumn Property="@nameof(ConfigRow.Value/*   */)" Title="Value   " Width="auto " CssClass="p-0">
             <EditTemplate><RadzenTextBox class="w-100" @bind-Value=context.Value></RadzenTextBox></EditTemplate>
         </RadzenDataGridColumn>
     </Columns>

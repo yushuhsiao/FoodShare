@@ -380,6 +380,8 @@ namespace System.Globalization
         }
 
         private const string REDIS_KEY_VERSION = "Lang";
+        private double REDIS_CHECK_INTERVAL = 30000;
+        private double REDIS_TIMEOUT = 12 * 60 * 60;
         private Interlocked<string> version = new Interlocked<string>();
         private TimeCounter redis_timer = new TimeCounter();
 
@@ -404,7 +406,7 @@ namespace System.Globalization
                     if (string.IsNullOrEmpty(ver))
                     {
                         ver = RandomValue.GetRandomString(20);
-                        redis.StringSet(REDIS_KEY_VERSION, ver, TimeSpan.FromHours(12));
+                        redis.StringSet(REDIS_KEY_VERSION, ver, TimeSpan.FromSeconds(REDIS_TIMEOUT));
                     }
                     version.Value = ver;
                 }
@@ -417,7 +419,7 @@ namespace System.Globalization
             {
                 if (version.IsNull)
                     Load();
-                else if (redis_timer.IsTimeout(3000, true))
+                else if (redis_timer.IsTimeout(REDIS_CHECK_INTERVAL, true))
                 {
                     using (var redis = _service.OpenRedisConfig())
                     {
@@ -446,6 +448,8 @@ namespace System.Globalization
         public virtual void WriteText(string path, string name, int lcid, string text)
         {
             SetText(path, name, lcid, text);
+            using (var redis = _service.OpenRedisConfig())
+                redis.KeyDelete(REDIS_KEY_VERSION);
         }
 
         private bool GetText(LangPage root, IViewLang viewLang, string name, int? lcid, string defaultText, out string text) => GetText(root, viewLang.Path, viewLang.Culture, name, lcid, defaultText, out text);

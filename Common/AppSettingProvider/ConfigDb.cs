@@ -12,7 +12,7 @@ namespace System.Data.SQLite
 
     public class ConfigDb
     {
-        private object _sync = new object();
+        public object Sync { get; } = new object();
         public static string FileName = "data.db";
         public static string DataPath { get; set; } = "Data";
         private static object init = new object();
@@ -66,14 +66,7 @@ namespace System.Data.SQLite
             return conn;
         }
 
-        public SQLiteConnection OpenConfigDb => Instance._OpenDb();
-
-        public IEnumerable<IDbConnection> OpenDb()
-        {
-            lock (_sync)
-                using (var db = this._OpenDb())
-                    yield return db;
-        }
+        public IDbConnection OpenDb() => this._OpenDb();
 
         public void UpdateRow(string key1, string key2, string value) => UpdateRow(new FoodShare.ConfigRow { Key1 = key1, Key2 = key2, Value = value });
 
@@ -84,7 +77,7 @@ INSERT INTO {TableName<FoodShare.ConfigRow>.Value} (Key1, Key2, Value)
 VALUES (@Key1, @Key2, @Value)
 ON CONFLICT(Key1, Key2) DO UPDATE SET Value = @Value";
 
-            lock (_sync)
+            lock (Sync)
                 using (var db = this._OpenDb())
                 using (var tran = db.BeginTransaction())
                 {
@@ -97,7 +90,7 @@ ON CONFLICT(Key1, Key2) DO UPDATE SET Value = @Value";
         public FoodShare.ConfigRow UpdateRow(FoodShare.ConfigRow row, FoodShare.ConfigRow old = null)
         {
             if (row == null) return row;
-            lock (_sync)
+            lock (Sync)
                 using (var db = this._OpenDb())
                 using (var tran = db.BeginTransaction())
                 {
@@ -128,7 +121,7 @@ WHERE Id = @Id;", row);
 
         public void DeleteRow(FoodShare.ConfigRow row)
         {
-            lock (_sync)
+            lock (Sync)
                 using (var db = this._OpenDb())
                 using (var tran = db.BeginTransaction())
                 {
@@ -140,7 +133,7 @@ WHERE Id = @Id;", row);
 
         public FoodShare.ConfigRow[] ReadConfig()
         {
-            lock (_sync)
+            lock (Sync)
                 using (var db = _OpenDb())
                     return db.Query<FoodShare.ConfigRow>($"select * from {TableName<FoodShare.ConfigRow>.Value} order by Key1 asc, Key2 asc").ToArray();
         }

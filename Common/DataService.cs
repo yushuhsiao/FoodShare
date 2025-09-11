@@ -11,7 +11,7 @@ using System.Threading.Tasks;
 
 namespace FoodShare
 {
-    public partial class DataService 
+    public partial class DataService
     {
         private IServiceProvider _service;
         private IConfiguration _config;
@@ -138,6 +138,51 @@ namespace FoodShare
                     _ => value
                 };
             }
+        }
+    }
+
+    partial class DataService
+    {
+        public async Task<ConfigRow> UpdateRow(ConfigRow row, ConfigRow old = null)
+        {
+            if (row == null) return row;
+            using (var db = await this.OpenCoreDbAsync())
+            using (var tran = db.BeginTransaction())
+            {
+                ConfigRow r;
+                if (old == null)
+                {
+                    r = await tran.QueryFirstAsync<ConfigRow>($@"
+INSERT INTO {TableName<ConfigRow>.Value}
+       ( Key1, Key2, Index1, Index2, Value, Description)
+VALUES (@Key1,@Key2,@Index1,@Index2,@Value,@Description);
+SELECT * FROM {TableName<ConfigRow>.Value} WHERE Id = SCOPE_IDENTITY();", row);
+                }
+                else
+                {
+                    r = await tran.QueryFirstAsync<ConfigRow>($@"UPDATE {TableName<ConfigRow>.Value} SET
+    Key1 = @Key1, Index1 = @Index1,
+    Key2 = @Key2, Index2 = @Index2,
+    Value = @Value, Description = @Description
+WHERE Id = @Id;
+SELECT * FROM {TableName<ConfigRow>.Value}
+WHERE Id = @Id;", row);
+                }
+                tran.Commit();
+                await UpdateConfigVersion();
+                return r;
+            }
+        }
+
+        public void UpdateVersion()
+        {
+            using (var redis = OpenRedisConfig())
+                redis.KeyDelete(SqlServerAppSettingsConfigurationProvider.REDISKEY_CONFIG);
+        }
+        public async Task UpdateConfigVersion()
+        {
+            using (var redis = await OpenRedisConfigAsync())
+                await redis.KeyDeleteAsync(SqlServerAppSettingsConfigurationProvider.REDISKEY_CONFIG);
         }
     }
 }

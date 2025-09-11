@@ -134,7 +134,31 @@ namespace FoodShare
             }
 
             if (limit)
-                sql1.AppendLine($" LIMIT {e.Top} OFFSET {e.Skip ?? 0};");
+                sql1.Append($" OFFSET {e.Skip ?? 0} ROWS FETCH NEXT {e.Top} ROWS ONLY;");
+        }
+
+        public static void Sqlite_Load(Radzen.LoadDataArgs e, StringBuilder sql1, string defaultField, bool limit = true, Radzen.SortOrder defaultField_order = Radzen.SortOrder.Descending)
+        {
+            int sort_cnt = 0;
+            if (e.Sorts != null)
+            {
+                foreach (var s in e.Sorts)
+                {
+                    sql1.Append(sort_cnt == 0 ? " ORDER BY " : ", ")
+                        .Append(s.Property)
+                        .Append(s.SortOrder == Radzen.SortOrder.Ascending ? " ASC" : " DESC");
+                    sort_cnt++;
+                }
+            }
+            if (sort_cnt == 0 && !string.IsNullOrEmpty(defaultField))
+            {
+                sql1.Append(" ORDER BY ");
+                sql1.Append(defaultField);
+                sql1.Append(defaultField_order == Radzen.SortOrder.Ascending ? " ASC " : " DESC ");
+            }
+
+            if (limit)
+                sql1.Append($" LIMIT {e.Top} OFFSET {e.Skip ?? 0};");
         }
 
         public string FormatTime(DateTime? t, string format = WebApplicationInit.TimeFormat2) => t?.ToString(format ?? WebApplicationInit.TimeFormat2);
@@ -157,7 +181,7 @@ namespace FoodShare
         protected virtual int rowsCount { get; set; }
         protected virtual int pageSize { get; set; } = 50;
         protected virtual IEnumerable<int> pageSizeOptions { get; set; } = new int[] { 10, 25, 50, 100, 250, 500 };
-        protected void msg_err(Exception ex) { }
+        protected virtual void msg_err(Exception ex) { }
 
         protected bool isRefreshData;
         public Task RefreshDataAsync() => RefreshDataAsync(true);
@@ -168,18 +192,19 @@ namespace FoodShare
         }
 
         protected bool isLoading;
-        protected void OnLoadData(Radzen.LoadDataArgs e)
+        protected async Task LoadData(Radzen.LoadDataArgs e)
         {
             try
             {
                 if (isRefreshData) return;
                 isLoading = true;
-                _OnLoadData(e);
+                await UpdateAsync();
+                await OnLoadData(e);
             }
             catch (Exception ex) { msg_err(ex); }
             finally { isLoading = isRefreshData = false; }
         }
 
-        protected abstract void _OnLoadData(Radzen.LoadDataArgs e);
+        protected abstract Task OnLoadData(Radzen.LoadDataArgs e);
     }
 }

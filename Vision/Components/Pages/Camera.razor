@@ -15,31 +15,26 @@
 </style>
 
 <div class="w-100 h-100 d-flex flex-column justify-content-between">
-    <div class="input-group">
+    <div class="input-group" >
         <RadzenButton Click="StartCamera" Text="Start"></RadzenButton>
         <RadzenButton Click="StopCamera" Text="Stop"></RadzenButton>
         <RadzenSwitchButton @bind-Value="IsMirror" Text="Mirror"></RadzenSwitchButton>
     </div>
-    <div class="flex-fill d-flex justify-content-between w-100">
+    <div class="flex-fill d-flex justify-content-between w-100 h-100 overflow-hidden" >
         <div id="cameraWrapper" class="w-75 overflow-hidden">
-            <canvas id="cameraCanvas1" class="@(IsMirror ? " mirror" : "")" style="border: 1px solid gray;"></canvas>
+            <canvas id="cameraCanvas1" class="@(IsMirror ? " mirror" : "")"></canvas>
         </div>
         <div class="w-25 overflow-auto">
             <div>
-            @try
-            {
-                if (camera.BarcodeResult != null)
-                {
-                    <pre>@Newtonsoft.Json.JsonConvert.SerializeObject(camera.BarcodeResult, Newtonsoft.Json.Formatting.Indented)</pre>
-                }
-            }
-            catch { }
+                <pre>
+                    @Newtonsoft.Json.JsonConvert.SerializeObject(camera.BarcodeResult, Newtonsoft.Json.Formatting.Indented)
+                </pre>
             </div>
         </div>
     </div>
-    <canvas id="cameraCanvas2" class="d-none"></canvas>
-    <video id="cameraPreview" class="d-none" autoplay playsinline width="800" height="600"></video>
 </div>
+<canvas id="cameraCanvas2" class="d-none"></canvas>
+<video id="cameraPreview" class="d-none" autoplay playsinline width="800" height="600"></video>
 
 <script>
     window.StopCamera = function () {
@@ -101,14 +96,14 @@
                 var r2 = video.videoWidth / video.videoHeight;
                 var ww = canvas0.clientWidth - 10;
                 var hh = canvas0.clientHeight - 10;
-                var r = ww / hh;
-                if (r > 1.0) {
-                    canvas1.width = hh * r2;
-                    canvas1.height = hh;
+                var r1 = ww / hh;
+                if (r1 > r2) {
+                   canvas1.width = hh * r2;
+                   canvas1.height = hh;
                 }
                 else {
-                    canvas1.width = ww;
-                    canvas1.height = ww * r2;
+                   canvas1.width = ww;
+                   canvas1.height = ww / r2;
                 }
                 ctx1.drawImage(video, 0, 0, canvas1.width, canvas1.height);
 
