@@ -23,6 +23,7 @@ namespace FoodShare
                 app.UseRequestError();
                 app.UseAntiforgery();
                 app.UseAuth();
+                app.UseViewLang();
                 app.MapControllers();
                 //app.MapRazorPages();
                 app.MapStaticAssets();

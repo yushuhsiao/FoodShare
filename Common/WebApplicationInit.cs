@@ -38,6 +38,7 @@ namespace FoodShare
                 .AddHttpClient()
                 .AddHttpContextAccessor()
                 .AddConfigurationBinder()
+                .AddViewLang()
                 .AddRedisConnectionPool()
                 .AddSingleton<DataService>()
                 .AddSingleton<UserManager>()

@@ -39,6 +39,7 @@ namespace FoodShare
                 //app.MapGet(camera.url, context => context.RequestServices.GetService<Services.CameraService>().AcceptAsync(context));
                 app.MapGet($"/{camera.url}", camera.MapGet);
                 app.UseAuth();
+                app.UseViewLang();
                 app.MapControllers();
                 //app.MapRazorPages();
                 app.MapStaticAssets();
