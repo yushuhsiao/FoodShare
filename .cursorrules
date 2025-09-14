@@ -6,7 +6,7 @@ FoodShare 是一個基於 .NET 的食物分享應用程式，包含管理端、�
 ## 專案架構
 - Manager: 管理端應用程式 (Blazor Server)
 - Member: 會員端應用程式 (Blazor Server)  
-- Vision: 櫃檯端應用程式 (Avalonia + Blazor)
+- Vision: 櫃檯端應用程式 (Avalonia + Blazor 混合架構)
 - Tools: 工具庫專案
 - Common: 共用功能庫
 - Common.Razor: 共用 Razor 組件庫
@@ -37,6 +37,8 @@ FoodShare 是一個基於 .NET 的食物分享應用程式，包含管理端、�
 - 包含完整的資料庫設計和工具庫
 
 ## 待解決問題
+- Vision 專案使用 WebView.Avalonia 套件，在 macOS 上無法正常運行
+- 考慮採用混合架構：主應用保持 Avalonia + Blazor Server，攝影機功能使用 Blazor WASM
 - Vision 專案需要優化 QRCode 掃描性能
 - 考慮從 ZeroTier 改用 Tailscale 進行網路連線
 - 需要完善 Windows 和 macOS 的相容性測試

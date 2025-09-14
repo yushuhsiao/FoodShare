@@ -12,10 +12,11 @@ FoodShare 是一個食物分享解決方案，採用現代化的 .NET 技術棧�
 - **Manager** - 管理端應用程式 (Blazor Server), 部署在 Docker 容器
 - **Member** - 會員端應用程式 (Blazor Server) , 部署在 Docker 容器
     * 將會公開到外網，需要購買 domain name 和 ssl
-- **Vision** - 櫃檯端應用程式 (Avalonia + Blazor), 部署在店家櫃檯
+- **Vision** - 櫃檯端應用程式 (Avalonia + Blazor 混合架構), 部署在店家櫃檯
     * 需要考慮 Windows 和 macOS 相容性，不考慮 Linux
     * 視覺辨識 QRCode，需要攝影機
     * 結帳前店員輸入金額，掃描會員 QRCode 識別身份，將會累積點數到會員及介紹人
+    * 採用混合架構：主應用使用 Avalonia + Blazor Server，攝影機功能使用 Blazor WASM
 
 ### 核心庫
 - **Tools** - 工具庫專案，提供豐富的延伸方法和實用工具
@@ -169,7 +170,7 @@ dotnet publish -c Release -o publish/Vision Vision
 ## 📝 待解決問題
 
 - Vision 專案使用 WebView.Avalonia 套件，在 macOS 上無法正常運行
-- 預計改用 CefGlue 進行瀏覽器嵌入
+- 考慮採用混合架構：主應用保持 Avalonia + Blazor Server，攝影機功能使用 Blazor WASM
 - Vision 專案需要優化 QRCode 掃描性能
 - 考慮從 ZeroTier 改用 Tailscale 進行網路連線
 - 需要完善 Windows 和 macOS 的相容性測試
