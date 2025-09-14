@@ -23,6 +23,9 @@
         <RadzenDropDown @bind-Value="SelectedCameraId" Data="@AvailableCameras" 
                        TextProperty="label" ValueProperty="deviceId" 
                        Placeholder="選擇攝影機" Change="@OnCameraChanged" />
+        <RadzenDropDown @bind-Value="SelectedResolution" Data="@AvailableResolutions" 
+                       TextProperty="label" ValueProperty="value" 
+                       Placeholder="選擇解析度" Change="@OnResolutionChanged" />
         <RadzenButton Click="RefreshCameras" Text="刷新攝影機" ButtonStyle="ButtonStyle.Light" />
     </div>
     </div>
@@ -62,6 +65,67 @@
             });
     }
 
+    // 獲取攝影機支援的解析度
+    window.GetCameraResolutions = function (deviceId) {
+        return new Promise(function(resolve, reject) {
+            var resolutions = [];
+            var testResolutions = [
+                { width: 1920, height: 1080, label: '1920x1080 (Full HD)' },
+                { width: 1280, height: 720, label: '1280x720 (HD)' },
+                { width: 1024, height: 768, label: '1024x768' },
+                { width: 800, height: 600, label: '800x600' },
+                { width: 640, height: 480, label: '640x480' },
+                { width: 320, height: 240, label: '320x240' }
+            ];
+            
+            var testNext = function(index) {
+                if (index >= testResolutions.length) {
+                    resolve(resolutions);
+                    return;
+                }
+                
+                var res = testResolutions[index];
+                var constraints = {
+                    video: {
+                        deviceId: deviceId ? { exact: deviceId } : undefined,
+                        width: { exact: res.width },
+                        height: { exact: res.height }
+                    }
+                };
+                
+                navigator.mediaDevices.getUserMedia(constraints)
+                    .then(function(stream) {
+                        resolutions.push({
+                            value: res.width + 'x' + res.height,
+                            width: res.width,
+                            height: res.height,
+                            label: res.label
+                        });
+                        stream.getTracks().forEach(function(track) {
+                            track.stop();
+                        });
+                        testNext(index + 1);
+                    })
+                    .catch(function(err) {
+                        testNext(index + 1);
+                    });
+            };
+            
+            testNext(0);
+        });
+    }
+
+    // 獲取攝影機的最高解析度
+    window.GetCameraMaxResolution = function (deviceId) {
+        return window.GetCameraResolutions(deviceId)
+            .then(function(resolutions) {
+                if (resolutions.length === 0) {
+                    return { width: 800, height: 600, label: '800x600' };
+                }
+                return resolutions[0]; // 第一個就是最高解析度
+            });
+    }
+
     window.StopCamera = function () {
         if (window.cameraStream) {
             window.cameraStream.getTracks().forEach(function (track) {
@@ -72,8 +136,8 @@
     }
 
 
-    window.StartCamera = function (ws_url, deviceId) {
-        console.log('start camera with device:', deviceId);
+    window.StartCamera = function (ws_url, deviceId, resolution) {
+        console.log('start camera with device:', deviceId, 'resolution:', resolution);
 
         var video = document.getElementById('cameraPreview');
         var canvas0 = document.getElementById('cameraWrapper');
@@ -82,26 +146,15 @@
         var ctx1 = canvas1.getContext('2d');
         var ctx2 = canvas2.getContext('2d');
 
-        //var constraints = {
-        //    video: {
-        //        width: { exact: 800 },
-        //        height: { exact: 600 }
-        //    }
-        //};
-
-        // 如果指定了攝影機ID，則使用該攝影機
-        //if (deviceId) {
-        //    constraints.video.deviceId = { exact: deviceId };
-        //}
-
-        //navigator.mediaDevices.getUserMedia(constraints)
-        navigator.mediaDevices.getUserMedia({
+        var constraints = {
             video: {
-                deviceId: { exact: deviceId },
-                width: { exact: 800 },
-                height: { exact: 600 }
+                deviceId: deviceId ? { exact: deviceId } : undefined,
+                width: resolution ? { exact: resolution.width } : { ideal: 800 },
+                height: resolution ? { exact: resolution.height } : { ideal: 600 }
             }
-        })
+        };
+
+        navigator.mediaDevices.getUserMedia(constraints)
             .then(function (stream) {
                 video.srcObject = stream;
                 window.cameraStream = stream;
@@ -196,7 +249,9 @@
     public override double FPS { get; set; } = 2;
 
     private List<CameraDevice> AvailableCameras = new List<CameraDevice>();
+    private List<ResolutionOption> AvailableResolutions = new List<ResolutionOption>();
     private string SelectedCameraId = string.Empty;
+    private string SelectedResolution = string.Empty;
     private bool IsMirror = true;
 
     public class CameraDevice
@@ -205,11 +260,20 @@
         public string label { get; set; } = string.Empty;
     }
 
+    public class ResolutionOption
+    {
+        public string value { get; set; } = string.Empty;
+        public string label { get; set; } = string.Empty;
+        public int width { get; set; }
+        public int height { get; set; }
+    }
+
     protected override async Task OnAfterRenderAsync(bool firstRender)
     {
         if (firstRender)
         {
             await LoadAvailableCameras();
+            await LoadCameraResolutions();
             await StartCamera();
         }
     }
@@ -232,7 +296,43 @@
         }
     }
 
+    private async Task LoadCameraResolutions()
+    {
+        try
+        {
+            if (!string.IsNullOrEmpty(SelectedCameraId))
+            {
+                var resolutions = await js.InvokeAsync<List<ResolutionOption>>("GetCameraResolutions", SelectedCameraId);
+                AvailableResolutions = resolutions;
+                if (AvailableResolutions.Any())
+                {
+                    SelectedResolution = AvailableResolutions.First(x => x.width == 800 && x.height == 600).value;
+                }
+                await UpdateAsync();
+            }
+        }
+        catch (Exception ex) 
+        { 
+            logger.LogError(ex, "無法載入解析度列表");
+        }
+    }
+
     private async Task OnCameraChanged()
+    {
+        try
+        {
+            await StopCamera();
+            await Task.Delay(100); // 等待攝影機完全停止
+            await LoadCameraResolutions();
+            await StartCamera();
+        }
+        catch (Exception ex) 
+        { 
+            logger.LogError(ex, "切換攝影機時發生錯誤");
+        }
+    }
+
+    private async Task OnResolutionChanged()
     {
         try
         {
@@ -242,7 +342,7 @@
         }
         catch (Exception ex) 
         { 
-            logger.LogError(ex, "切換攝影機時發生錯誤");
+            logger.LogError(ex, "切換解析度時發生錯誤");
         }
     }
 
@@ -251,6 +351,7 @@
         try
         {
             await LoadAvailableCameras();
+            await LoadCameraResolutions();
         }
         catch (Exception ex) 
         { 
@@ -264,7 +365,14 @@
         {
             var ws_url = nav.BaseUri.Replace("http://", "ws://").Replace("https://", "wss://");
             ws_url = $"{ws_url}{camera.url}";
-            await js.InvokeVoidAsync("StartCamera", ws_url, SelectedCameraId);
+            
+            ResolutionOption selectedRes = null;
+            if (!string.IsNullOrEmpty(SelectedResolution))
+            {
+                selectedRes = AvailableResolutions.FirstOrDefault(r => r.value == SelectedResolution);
+            }
+            
+            await js.InvokeVoidAsync("StartCamera", ws_url, SelectedCameraId, selectedRes);
         }
         catch (Exception ex) { logger.LogError(ex); }
     }
