@@ -1,0 +1,40 @@
+# Cursor 專案規則和上下文
+
+## 專案概述
+FoodShare 是一個基於 .NET 的食物分享應用程式，包含多個子專案和 CefGlue 瀏覽器組件。
+
+## 專案架構
+- Manager: 管理端應用程式 (Blazor Server)
+- Member: 會員端應用程式 (Blazor Server)  
+- Vision: 視覺識別應用程式 (Avalonia + Blazor)
+- Tools: 工具庫專案
+- Common: 共用功能庫
+- Common.Razor: 共用 Razor 組件庫
+
+## 開發偏好
+- 使用 C# 命名慣例
+- 善用 Tools 庫的延伸方法
+- 遵循 .NET 最佳實踐
+- 偏好使用 async/await 模式
+- 重視代碼可讀性和維護性
+
+## 常用模式
+- 使用 Tools 庫的 "string".ToInt32() 等延伸方法
+- 使用 DbConnectionPooling 進行資料庫操作
+- 使用 Redis 進行快取
+
+## 代碼風格
+- 使用有意義的變數名稱
+- 適當的註解和文檔
+- 遵循 SOLID 原則
+- 重視錯誤處理和日誌記錄
+
+## 專案特定上下文
+- 這是一個跨平台應用程式
+- 支援 Windows、macOS、Linux
+- 使用 Avalonia 進行跨平台 UI
+- *預計使用 CefGlue 嵌入 Chromium 瀏覽器
+- 包含完整的資料庫設計和工具庫
+
+## 待解決問題
+- Vision 專案使用 WebView.Avalonia 套件，在 macOS 上無法正常運行，預計改用 cef 進行瀏覽器嵌入，CefGlue 為參考用

@@ -1,0 +1,54 @@
+# Cursor 忽略文件
+# 這些文件不會被 Cursor 分析，有助於提高性能和專注度
+
+# 建置輸出
+**/bin/
+**/obj/
+**/publish/
+**/packages/
+
+# 日誌文件
+**/logs/
+*.log
+
+# 資料庫文件
+*.db
+*.db-shm
+*.db-wal
+
+# 臨時文件
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# 系統文件
+.DS_Store
+Thumbs.db
+
+# IDE 文件
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet 文件
+packages/
+*.nupkg
+
+# 壓縮文件
+*.zip
+*.rar
+*.7z
+
+# 大型二進制文件
+*.dll
+*.exe
+*.dylib
+*.so
+
+# 參考文件
+CefGlue/
