@@ -82,19 +82,26 @@
         var ctx1 = canvas1.getContext('2d');
         var ctx2 = canvas2.getContext('2d');
 
-        var constraints = {
+        //var constraints = {
+        //    video: {
+        //        width: { exact: 800 },
+        //        height: { exact: 600 }
+        //    }
+        //};
+
+        // 如果指定了攝影機ID，則使用該攝影機
+        //if (deviceId) {
+        //    constraints.video.deviceId = { exact: deviceId };
+        //}
+
+        //navigator.mediaDevices.getUserMedia(constraints)
+        navigator.mediaDevices.getUserMedia({
             video: {
+                deviceId: { exact: deviceId },
                 width: { exact: 800 },
                 height: { exact: 600 }
             }
-        };
-
-        // 如果指定了攝影機ID，則使用該攝影機
-        if (deviceId) {
-            constraints.video.deviceId = { exact: deviceId };
-        }
-
-        navigator.mediaDevices.getUserMedia(constraints)
+        })
             .then(function (stream) {
                 video.srcObject = stream;
                 window.cameraStream = stream;
@@ -105,27 +112,6 @@
             })
             .catch(function (err) {
                 console.error('無法啟動攝影機：', err);
-                // 如果指定的攝影機無法使用，嘗試使用預設攝影機
-                if (deviceId) {
-                    console.log('嘗試使用預設攝影機...');
-                    var fallbackConstraints = {
-                        video: {
-                            width: { exact: 800 },
-                            height: { exact: 600 }
-                        }
-                    };
-                    navigator.mediaDevices.getUserMedia(fallbackConstraints)
-                        .then(function (stream) {
-                            video.srcObject = stream;
-                            window.cameraStream = stream;
-                            video.onloadedmetadata = function () {
-                                drawVideoToCanvas();
-                            };
-                        })
-                        .catch(function (fallbackErr) {
-                            console.error('預設攝影機也無法啟動：', fallbackErr);
-                        });
-                }
             });
 
         var toBlob_flag = true;
@@ -238,7 +224,7 @@
             {
                 SelectedCameraId = AvailableCameras.First().deviceId;
             }
-            StateHasChanged();
+            await UpdateAsync();
         }
         catch (Exception ex) 
         { 
