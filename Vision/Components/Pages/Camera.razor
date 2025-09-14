@@ -15,10 +15,16 @@
 </style>
 
 <div class="w-100 h-100 d-flex flex-column justify-content-between">
+    <div>
     <div class="input-group" >
         <RadzenButton Click="StartCamera" Text="Start"></RadzenButton>
         <RadzenButton Click="StopCamera" Text="Stop"></RadzenButton>
         <RadzenSwitchButton @bind-Value="IsMirror" Text="Mirror"></RadzenSwitchButton>
+        <RadzenDropDown @bind-Value="SelectedCameraId" Data="@AvailableCameras" 
+                       TextProperty="label" ValueProperty="deviceId" 
+                       Placeholder="選擇攝影機" Change="@OnCameraChanged" />
+        <RadzenButton Click="RefreshCameras" Text="刷新攝影機" ButtonStyle="ButtonStyle.Light" />
+    </div>
     </div>
     <div class="flex-fill d-flex justify-content-between w-100 h-100 overflow-hidden" >
         <div id="cameraWrapper" class="w-75 overflow-hidden">
@@ -37,6 +43,25 @@
 <video id="cameraPreview" class="d-none" autoplay playsinline width="800" height="600"></video>
 
 <script>
+    // 獲取可用攝影機列表
+    window.GetAvailableCameras = function () {
+        return navigator.mediaDevices.enumerateDevices()
+            .then(function(devices) {
+                return devices.filter(function(device) {
+                    return device.kind === 'videoinput';
+                }).map(function(device) {
+                    return {
+                        deviceId: device.deviceId,
+                        label: device.label || '攝影機 ' + (device.deviceId.substring(0, 8))
+                    };
+                });
+            })
+            .catch(function(err) {
+                console.error('無法獲取攝影機列表：', err);
+                return [];
+            });
+    }
+
     window.StopCamera = function () {
         if (window.cameraStream) {
             window.cameraStream.getTracks().forEach(function (track) {
@@ -47,8 +72,8 @@
     }
 
 
-    window.StartCamera = function (ws_url) {
-        console.log('start camera');
+    window.StartCamera = function (ws_url, deviceId) {
+        console.log('start camera with device:', deviceId);
 
         var video = document.getElementById('cameraPreview');
         var canvas0 = document.getElementById('cameraWrapper');
@@ -57,12 +82,19 @@
         var ctx1 = canvas1.getContext('2d');
         var ctx2 = canvas2.getContext('2d');
 
-        navigator.mediaDevices.getUserMedia({
+        var constraints = {
             video: {
                 width: { exact: 800 },
                 height: { exact: 600 }
             }
-        })
+        };
+
+        // 如果指定了攝影機ID，則使用該攝影機
+        if (deviceId) {
+            constraints.video.deviceId = { exact: deviceId };
+        }
+
+        navigator.mediaDevices.getUserMedia(constraints)
             .then(function (stream) {
                 video.srcObject = stream;
                 window.cameraStream = stream;
@@ -73,6 +105,27 @@
             })
             .catch(function (err) {
                 console.error('無法啟動攝影機：', err);
+                // 如果指定的攝影機無法使用，嘗試使用預設攝影機
+                if (deviceId) {
+                    console.log('嘗試使用預設攝影機...');
+                    var fallbackConstraints = {
+                        video: {
+                            width: { exact: 800 },
+                            height: { exact: 600 }
+                        }
+                    };
+                    navigator.mediaDevices.getUserMedia(fallbackConstraints)
+                        .then(function (stream) {
+                            video.srcObject = stream;
+                            window.cameraStream = stream;
+                            video.onloadedmetadata = function () {
+                                drawVideoToCanvas();
+                            };
+                        })
+                        .catch(function (fallbackErr) {
+                            console.error('預設攝影機也無法啟動：', fallbackErr);
+                        });
+                }
             });
 
         var toBlob_flag = true;
@@ -156,13 +209,68 @@
 @code {
     public override double FPS { get; set; } = 2;
 
+    private List<CameraDevice> AvailableCameras = new List<CameraDevice>();
+    private string SelectedCameraId = string.Empty;
+    private bool IsMirror = true;
+
+    public class CameraDevice
+    {
+        public string deviceId { get; set; } = string.Empty;
+        public string label { get; set; } = string.Empty;
+    }
+
     protected override async Task OnAfterRenderAsync(bool firstRender)
     {
         if (firstRender)
+        {
+            await LoadAvailableCameras();
             await StartCamera();
+        }
     }
 
-    private bool IsMirror = true;
+    private async Task LoadAvailableCameras()
+    {
+        try
+        {
+            var cameras = await js.InvokeAsync<List<CameraDevice>>("GetAvailableCameras");
+            AvailableCameras = cameras;
+            if (AvailableCameras.Any())
+            {
+                SelectedCameraId = AvailableCameras.First().deviceId;
+            }
+            StateHasChanged();
+        }
+        catch (Exception ex) 
+        { 
+            logger.LogError(ex, "無法載入攝影機列表");
+        }
+    }
+
+    private async Task OnCameraChanged()
+    {
+        try
+        {
+            await StopCamera();
+            await Task.Delay(100); // 等待攝影機完全停止
+            await StartCamera();
+        }
+        catch (Exception ex) 
+        { 
+            logger.LogError(ex, "切換攝影機時發生錯誤");
+        }
+    }
+
+    private async Task RefreshCameras()
+    {
+        try
+        {
+            await LoadAvailableCameras();
+        }
+        catch (Exception ex) 
+        { 
+            logger.LogError(ex, "刷新攝影機列表時發生錯誤");
+        }
+    }
 
     private async Task StartCamera()
     {
@@ -170,7 +278,7 @@
         {
             var ws_url = nav.BaseUri.Replace("http://", "ws://").Replace("https://", "wss://");
             ws_url = $"{ws_url}{camera.url}";
-            await js.InvokeVoidAsync("StartCamera", ws_url);
+            await js.InvokeVoidAsync("StartCamera", ws_url, SelectedCameraId);
         }
         catch (Exception ex) { logger.LogError(ex); }
     }
