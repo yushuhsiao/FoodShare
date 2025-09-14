@@ -13,7 +13,7 @@ FoodShare 是一個食物分享解決方案，採用現代化的 .NET 技術棧�
 - **Member** - 會員端應用程式 (Blazor Server) , 部署在 Docker 容器
     * 將會公開到外網，需要購買 domain name 和 ssl
 - **Vision** - 櫃檯端應用程式 (Avalonia + Blazor), 部署在店家櫃檯
-    * 需要考慮 Windows 和 macOS 相容性
+    * 需要考慮 Windows 和 macOS 相容性，不考慮 Linux
     * 視覺辨識 QRCode，需要攝影機
     * 結帳前店員輸入金額，掃描會員 QRCode 識別身份，將會累積點數到會員及介紹人
 
@@ -28,9 +28,8 @@ FoodShare 是一個食物分享解決方案，採用現代化的 .NET 技術棧�
 - **FoodShare_User** - 用戶資料庫
 
 ### 第三方組件
-- **CefGlue** - Chromium Embedded Framework 的 .NET 綁定
-  - 支援 Avalonia 和 WPF
-  - 跨平台支援 (Windows、macOS、Linux)
+- **Avalonia** - 跨平台 UI 框架
+  - 支援 Windows、macOS、Linux
   - 支援 x64 和 ARM64 架構
 
 ## 🚀 快速開始
@@ -93,7 +92,7 @@ using (var reader = command.ExecuteReader())
 FoodShare/
 ├── Manager/              # 管理端應用 (Blazor Server)
 ├── Member/               # 會員端應用 (Blazor Server)
-├── Vision/               # 視覺識別應用 (Avalonia + Blazor)
+├── Vision/               # 櫃檯端應用 (Avalonia + Blazor)
 ├── Tools/                # 工具庫專案
 ├── Common/               # 共用功能庫
 ├── Common.Razor/         # 共用 Razor 組件庫
@@ -101,7 +100,6 @@ FoodShare/
 │   ├── FoodShare_Core/
 │   ├── FoodShare_Log/
 │   └── FoodShare_User/
-├── CefGlue/              # CefGlue 瀏覽器組件
 ├── .cursorrules          # Cursor 編輯器規則
 ├── .cursorignore         # Cursor 忽略文件
 └── README.md
@@ -136,7 +134,7 @@ dotnet publish -c Release -o publish/Vision Vision
 - 使用 Tools 庫的 `"string".ToInt32()` 等延伸方法
 - 使用 `DbConnectionPooling` 進行資料庫操作
 - 使用 Redis 進行快取
-- 使用 CefGlue 進行瀏覽器嵌入
+- 使用 Avalonia 進行跨平台 UI 開發
 
 ### 代碼品質
 - 使用有意義的變數名稱
@@ -150,7 +148,6 @@ dotnet publish -c Release -o publish/Vision Vision
 |------|-----|-------|------|
 | Windows | ✅ | ✅ | 完全支援 |
 | macOS | ✅ | ✅ | 完全支援 |
-| Linux | ✅ | ⚠️ | 基本支援 (ARM64 有問題) |
 
 ## 🐛 常見問題
 
@@ -164,16 +161,18 @@ dotnet publish -c Release -o publish/Vision Vision
 2. 檢查連線字串
 3. 確認資料庫存在
 
-### CefGlue 問題
-1. 檢查平台相容性
-2. 確認套件版本正確
-3. 查看 CefGlue/LINUX.md (Linux 平台)
+### Vision 應用問題
+1. 檢查攝影機權限
+2. 確認 QRCode 掃描功能
+3. 檢查網路連線 (ZeroTier/Tailscale)
 
 ## 📝 待解決問題
 
 - Vision 專案使用 WebView.Avalonia 套件，在 macOS 上無法正常運行
 - 預計改用 CefGlue 進行瀏覽器嵌入
-- CefGlue 在 Linux ARM64 架構上可能有問題
+- Vision 專案需要優化 QRCode 掃描性能
+- 考慮從 ZeroTier 改用 Tailscale 進行網路連線
+- 需要完善 Windows 和 macOS 的相容性測試
 
 ## 🔄 版本控制
 
@@ -189,8 +188,8 @@ dotnet publish -c Release -o publish/Vision Vision
 ## 📚 相關文檔
 
 - [Tools 庫文檔](Tools/README.md)
-- [CefGlue 文檔](CefGlue/README.md)
-- [Linux 平台說明](CefGlue/LINUX.md)
+- [Avalonia 官方文檔](https://docs.avaloniaui.net/)
+- [Blazor Server 文檔](https://docs.microsoft.com/aspnet/core/blazor/hosting-models)
 
 ## 🤝 貢獻指南
 
@@ -206,4 +205,4 @@ dotnet publish -c Release -o publish/Vision Vision
 
 ---
 
-*最後更新: 2024年12月*
+*最後更新: 2025年9月*

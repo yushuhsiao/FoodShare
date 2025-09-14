@@ -51,4 +51,4 @@ packages/
 *.so
 
 # 參考文件
-CefGlue/
+# 已移除 CefGlue 相關文件
