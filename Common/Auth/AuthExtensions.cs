@@ -2,10 +2,10 @@
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Http;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Options;
 using System;
 using System.Net;
 using System.Security.Principal;
-using System.Threading;
 using System.Threading.Tasks;
 
 namespace FoodShare
@@ -35,9 +35,9 @@ namespace FoodShare
                 })
                 .AddCookie(CookieAuthenticationDefaults.AuthenticationScheme, options =>
                 {
-                    var services = Interlocked.CompareExchange(ref _services, null, null);
+                    //var services = Interlocked.CompareExchange(ref _services, null, null);
                     options.Cookie.Name = scheme;
-                    options.SessionStore = services.GetService<ITicketStore>();
+                    //options.SessionStore = services.GetService<ITicketStore>();
                     //options.Events = new _CookieAuthenticationEvents();
                     options.Events.OnRedirectToLogin = context =>
                     {
@@ -51,11 +51,26 @@ namespace FoodShare
             return services;
         }
 
-        static IServiceProvider _services;
+        private class CookiePostConfigure : IPostConfigureOptions<CookieAuthenticationOptions>
+        {
+            private IServiceProvider _service;
+
+            public CookiePostConfigure(IServiceProvider service)
+            {
+                _service = service;
+            }
+
+            public void PostConfigure(string name, CookieAuthenticationOptions options)
+            {
+                options.SessionStore = _service.GetService<ITicketStore>();
+            }
+        }
+
+        //static IServiceProvider _services;
 
         public static IApplicationBuilder UseAuth(this IApplicationBuilder app)
         {
-            Interlocked.Exchange(ref _services, app.ApplicationServices);
+            //Interlocked.Exchange(ref _services, app.ApplicationServices);
             app.UseCookiePolicy();
             app.UseAuthentication();
             app.UseAuthorization();
