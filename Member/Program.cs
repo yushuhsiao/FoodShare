@@ -1,7 +1,11 @@
 using FoodShare.Components;
+using FoodShare.Services;
 using Microsoft.AspNetCore.Builder;
+using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Logging;
 using Radzen;
+using StackExchange.Redis;
 using System;
 
 namespace FoodShare
@@ -12,10 +16,27 @@ namespace FoodShare
         {
             try
             {
-                var builder = WebApplicationInit.Init(args);
-                builder.Services
+                var builder = WebApplication.CreateBuilder(args);
+
+                builder.InitSerilog().AddConsole();
+                builder.Configuration.AddSqliteAppSettings();
+                builder.Configuration.AddSqlServerAppSettings();
+
+                builder.Services.AddRazorComponents()
+                    .AddInteractiveServerComponents()
+
+                    .Services.AddControllers(opts => opts.Filters.Add(new HttpStatusCodeFilter())).AddNewtonsoftJson().AddRandomId()
+                    .Services.AddRazorPages()
+                    .Services
+                    .AddHttpClient()
+                    .AddHttpContextAccessor()
+                    .AddConfigurationBinder()
+                    .AddViewLang()
+                    .AddRedisConnectionPool()
                     .AddRadzenComponents()
                     .AddBlazorBootstrap()
+                    .AddSingleton<DataService>()
+                    .AddSingleton<UserManager>()
                     .AddCookieAuth<Services.RedisTicketStore>()
                     ;
                 var app = builder.Init();

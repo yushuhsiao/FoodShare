@@ -22,30 +22,30 @@ namespace FoodShare
         public const string TimeFormat2 = "yyyy-MM-dd HH:mm:ss";
         public const string TimeFormat3 = "HH:mm:ss";
 
-        public static WebApplicationBuilder Init(string[] args)
-        {
-            var builder = WebApplication.CreateBuilder(args);
+        //public static WebApplicationBuilder Init(string[] args)
+        //{
+        //    var builder = WebApplication.CreateBuilder(args);
 
-            builder.InitSerilog().AddConsole();
-            builder.Configuration.AddSqliteAppSettings();
-            builder.Configuration.AddSqlServerAppSettings();
+        //    builder.InitSerilog().AddConsole();
+        //    builder.Configuration.AddSqliteAppSettings();
+        //    builder.Configuration.AddSqlServerAppSettings();
 
-            builder.Services.AddRazorComponents()
-                .AddInteractiveServerComponents()
-                .Services.AddControllers(opts => opts.Filters.Add(new HttpStatusCodeFilter())).AddNewtonsoftJson().AddRandomId()
-                .Services.AddRazorPages()
-                .Services
-                .AddHttpClient()
-                .AddHttpContextAccessor()
-                .AddConfigurationBinder()
-                .AddViewLang()
-                .AddRedisConnectionPool()
-                .AddSingleton<DataService>()
-                .AddSingleton<UserManager>()
-                ;
+        //    builder.Services.AddRazorComponents()
+        //        .AddInteractiveServerComponents()
+        //        .Services.AddControllers(opts => opts.Filters.Add(new HttpStatusCodeFilter())).AddNewtonsoftJson().AddRandomId()
+        //        .Services.AddRazorPages()
+        //        .Services
+        //        .AddHttpClient()
+        //        .AddHttpContextAccessor()
+        //        .AddConfigurationBinder()
+        //        .AddViewLang()
+        //        .AddRedisConnectionPool()
+        //        .AddSingleton<DataService>()
+        //        .AddSingleton<UserManager>()
+        //        ;
 
-            return builder;
-        }
+        //    return builder;
+        //}
 
         public static WebApplication WebApp { get; set; }
 

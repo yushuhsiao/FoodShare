@@ -31,7 +31,7 @@
 <RadzenLayout id="_main">
     <RadzenHeader>
         <div class="d-flex align-items-center h-100">
-            <RadzenSidebarToggle Click="@(() => sidebar1Expanded = !sidebar1Expanded)" />
+            <RadzenSidebarToggle @rendermode="InteractiveAuto" Click="@(() => sidebar1Expanded = !sidebar1Expanded)" />
             <label class="d-none d-sm-block h-100 align-content-center" style="font-size:1.1rem;">@AppDomain.CurrentDomain.FriendlyName</label>
             <div class="d-flex justify-content-end align-items-center h-100 w-100 pe-3">
                 <RadzenMenu>
@@ -41,7 +41,7 @@
             </div>
         </div>
     </RadzenHeader>
-    <RadzenSidebar @bind-Expanded="@sidebar1Expanded">
+    <RadzenSidebar @rendermode="InteractiveAuto" @bind-Expanded="@sidebar1Expanded">
         <RadzenPanelMenu>
             <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="home                    " Path="            " Text="Home"></RadzenPanelMenuItem>
             <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="camera_video            " Path="camera      " Text="Camera"></RadzenPanelMenuItem>

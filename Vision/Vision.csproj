@@ -8,6 +8,8 @@
 
 	<ItemGroup>
 		<ProjectReference Include="..\Common.Razor\Common.Razor.csproj" />
+		<ProjectReference Include="..\Vision.Client\Vision.Client.csproj" />
+		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="9.0.8" />
 		<PackageReference Include="Avalonia.Desktop" Version="11.3.6" />
         <PackageReference Include="WebView.Avalonia.Cross" Version="11.3.1" />
         <PackageReference Include="WebView.Avalonia.Desktop.Cross" Version="11.3.1" />
