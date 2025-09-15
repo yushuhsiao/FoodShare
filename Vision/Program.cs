@@ -10,6 +10,7 @@ using Radzen;
 using System;
 using System.ComponentModel;
 using StackExchange.Redis;
+using FoodShare.Components.Pages;
 
 namespace FoodShare
 {
@@ -65,7 +66,7 @@ namespace FoodShare
                 app.MapRazorComponents<App>()
                     .AddInteractiveServerRenderMode()
                     .AddInteractiveWebAssemblyRenderMode()
-                    .AddAdditionalAssemblies(typeof(_Client).Assembly);
+                    .AddAdditionalAssemblies(typeof(VisionWebAssembly).Assembly);
 
                 var gui = !app.Configuration.GetValue<bool>("Avalonia_Hide");
                 if (gui)

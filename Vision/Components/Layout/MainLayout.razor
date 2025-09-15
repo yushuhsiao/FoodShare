@@ -15,7 +15,7 @@
 <Microsoft.AspNetCore.Components.Sections.SectionContent SectionName="head">
     <link rel="stylesheet" href="_content/Common.Razor/lib/bootstrap/css/bootstrap.min.css" />
     <link rel="stylesheet" href="_content/Common.Razor/lib/font-awesome/css/all.min.css" />
-    <Radzen.Blazor.RadzenTheme @rendermode="InteractiveServer" Theme="standard-dark" />
+    <Radzen.Blazor.RadzenTheme @rendermode="InteractiveAuto" Theme="standard-dark" />
     <link rel="stylesheet" href="_content/Blazor.Bootstrap/blazor.bootstrap.css" />
     <link rel="stylesheet" href="@Assets["_content/Common.Razor/app.css"]" />
     <link rel="stylesheet" href="@Assets[$"{AppDomain.CurrentDomain.FriendlyName}.styles.css"]" />
@@ -31,7 +31,7 @@
 <RadzenLayout id="_main">
     <RadzenHeader>
         <div class="d-flex align-items-center h-100">
-            <RadzenSidebarToggle @rendermode="InteractiveAuto" Click="@(() => sidebar1Expanded = !sidebar1Expanded)" />
+            <RadzenSidebarToggle Click="@(() => sidebar1Expanded = !sidebar1Expanded)" />
             <label class="d-none d-sm-block h-100 align-content-center" style="font-size:1.1rem;">@AppDomain.CurrentDomain.FriendlyName</label>
             <div class="d-flex justify-content-end align-items-center h-100 w-100 pe-3">
                 <RadzenMenu>
@@ -41,7 +41,7 @@
             </div>
         </div>
     </RadzenHeader>
-    <RadzenSidebar @rendermode="InteractiveAuto" @bind-Expanded="@sidebar1Expanded">
+    <RadzenSidebar @bind-Expanded="@sidebar1Expanded">
         <RadzenPanelMenu>
             <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="home                    " Path="            " Text="Home"></RadzenPanelMenuItem>
             <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="camera_video            " Path="camera      " Text="Camera"></RadzenPanelMenuItem>

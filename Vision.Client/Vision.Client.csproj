@@ -15,7 +15,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-	  <Folder Include="Pages\" />
+	  <ProjectReference Include="..\Tools\Tools.csproj" />
 	</ItemGroup>
 
 </Project>
