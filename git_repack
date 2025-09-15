@@ -2,5 +2,3 @@ cd $(dirname $0)
 git repack -a -d
 cd $(dirname $0)/Tools
 git repack -a -d
-cd $(dirname $0)/CefGlue
-git repack -a -d 
