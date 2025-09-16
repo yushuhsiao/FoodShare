@@ -26,19 +26,15 @@ namespace FoodShare
                 options.MinimumSameSitePolicy = Microsoft.AspNetCore.Http.SameSiteMode.None;
             });
 
-            var _authBuilder = services
+            services
                 .AddAuthentication(options =>
                 {
                     // add cookie authentication (for user)
                     options.DefaultScheme = CookieAuthenticationDefaults.AuthenticationScheme;
-                    //options.RequireAuthenticatedSignIn = true;
                 })
                 .AddCookie(CookieAuthenticationDefaults.AuthenticationScheme, options =>
                 {
-                    //var services = Interlocked.CompareExchange(ref _services, null, null);
                     options.Cookie.Name = scheme;
-                    //options.SessionStore = services.GetService<ITicketStore>();
-                    //options.Events = new _CookieAuthenticationEvents();
                     options.Events.OnRedirectToLogin = context =>
                     {
                         context.Response.StatusCode = (int)HttpStatusCode.Unauthorized;
@@ -46,6 +42,7 @@ namespace FoodShare
                     };
                 });
 
+            services.AddSingleton<IPostConfigureOptions<CookieAuthenticationOptions>, CookiePostConfigure>();
             services.AddSingleton<ITicketStore>(services => services.CreateInstance<TicketStore>());
             services.AddTransient<IPrincipal>(service => service.GetService<IHttpContextAccessor>()?.HttpContext?.User);
             return services;
@@ -66,11 +63,8 @@ namespace FoodShare
             }
         }
 
-        //static IServiceProvider _services;
-
         public static IApplicationBuilder UseAuth(this IApplicationBuilder app)
         {
-            //Interlocked.Exchange(ref _services, app.ApplicationServices);
             app.UseCookiePolicy();
             app.UseAuthentication();
             app.UseAuthorization();
