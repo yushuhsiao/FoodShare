@@ -12,22 +12,6 @@
 
 <PageTitle>@AppDomain.CurrentDomain.FriendlyName</PageTitle>
 
-<Microsoft.AspNetCore.Components.Sections.SectionContent SectionName="head">
-    <link rel="stylesheet" href="_content/Common.Razor/lib/bootstrap/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="_content/Common.Razor/lib/font-awesome/css/all.min.css" />
-    <Radzen.Blazor.RadzenTheme @rendermode="InteractiveServer" Theme="standard-dark" />
-    <link rel="stylesheet" href="_content/Blazor.Bootstrap/blazor.bootstrap.css" />
-    <link rel="stylesheet" href="@Assets["_content/Common.Razor/app.css"]" />
-    <link rel="stylesheet" href="@Assets[$"{AppDomain.CurrentDomain.FriendlyName}.styles.css"]" />
-</Microsoft.AspNetCore.Components.Sections.SectionContent>
-
-<Microsoft.AspNetCore.Components.Sections.SectionContent SectionName="script">
-    <script src="_content/Common.Razor/lib/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="_content/Blazor.Bootstrap/blazor.bootstrap.js"></script>
-    <script src="_content/Radzen.Blazor/Radzen.Blazor.js"></script>
-    <script src="@Assets["_content/Common.Razor/app.js"]"></script>
-</Microsoft.AspNetCore.Components.Sections.SectionContent>
-
 <RadzenLayout id="_main">
     <RadzenHeader>
         <div class="d-flex align-items-center h-100">

@@ -12,26 +12,26 @@
 
 <PageTitle>@AppDomain.CurrentDomain.FriendlyName</PageTitle>
 
-<Microsoft.AspNetCore.Components.Sections.SectionContent SectionName="head">
-    <link rel="stylesheet" href="_content/Common.Razor/lib/bootstrap/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="_content/Common.Razor/lib/font-awesome/css/all.min.css" />
-    <Radzen.Blazor.RadzenTheme @rendermode="InteractiveAuto" Theme="standard-dark" />
-    <link rel="stylesheet" href="_content/Blazor.Bootstrap/blazor.bootstrap.css" />
-    <link rel="stylesheet" href="@Assets["_content/Common.Razor/app.css"]" />
-    <link rel="stylesheet" href="@Assets[$"{AppDomain.CurrentDomain.FriendlyName}.styles.css"]" />
-</Microsoft.AspNetCore.Components.Sections.SectionContent>
-
-<Microsoft.AspNetCore.Components.Sections.SectionContent SectionName="script">
-    <script src="_content/Common.Razor/lib/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="_content/Blazor.Bootstrap/blazor.bootstrap.js"></script>
-    <script src="_content/Radzen.Blazor/Radzen.Blazor.js"></script>
-    <script src="@Assets["_content/Common.Razor/app.js"]"></script>
-</Microsoft.AspNetCore.Components.Sections.SectionContent>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        // initToggle
+        document.getElementById('_main_toggle').onclick = function toggleSidebar() {
+            var _sidebar = document.getElementById('_main_sidebar');
+            if (_sidebar.classList.contains('rz-sidebar-collapsed')) {
+                _sidebar.classList.remove('rz-sidebar-collapsed');
+                _sidebar.classList.add('rz-sidebar-expanded');
+            } else {
+                _sidebar.classList.remove('rz-sidebar-expanded');
+                _sidebar.classList.add('rz-sidebar-collapsed');
+            }
+        };
+    });
+</script>
 
 <RadzenLayout id="_main">
     <RadzenHeader>
         <div class="d-flex align-items-center h-100">
-            <RadzenSidebarToggle Click="@(() => sidebar1Expanded = !sidebar1Expanded)" />
+            <RadzenSidebarToggle id="_main_toggle" Click="@(() => sidebar1Expanded = !sidebar1Expanded)" />
             <label class="d-none d-sm-block h-100 align-content-center" style="font-size:1.1rem;">@AppDomain.CurrentDomain.FriendlyName</label>
             <div class="d-flex justify-content-end align-items-center h-100 w-100 pe-3">
                 <RadzenMenu>
@@ -41,7 +41,7 @@
             </div>
         </div>
     </RadzenHeader>
-    <RadzenSidebar @bind-Expanded="@sidebar1Expanded">
+    <RadzenSidebar id="_main_sidebar" @bind-Expanded="@sidebar1Expanded">
         <RadzenPanelMenu>
             <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="home                    " Path="            " Text="Home"></RadzenPanelMenuItem>
             <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="camera_video            " Path="camera      " Text="Camera"></RadzenPanelMenuItem>
