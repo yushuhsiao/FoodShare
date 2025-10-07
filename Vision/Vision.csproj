@@ -14,6 +14,17 @@
         <PackageReference Include="WebView.Avalonia.Cross" Version="11.3.1" />
         <PackageReference Include="WebView.Avalonia.Desktop.Cross" Version="11.3.1" />
         <PackageReference Include="ZXing.Net.Bindings.ImageSharp.V2" Version="0.16.17" />
+        <PackageReference Include="OpenCvSharp4" Version="4.10.0.20240616" />
+	</ItemGroup>
+
+	<!-- Windows 專用 -->
+	<ItemGroup Condition="$([MSBuild]::IsOSPlatform('Windows'))">
+		<PackageReference Include="OpenCvSharp4.runtime.win" Version="4.10.0.20240616" />
+	</ItemGroup>
+
+	<!-- macOS 專用 -->
+	<ItemGroup Condition="$([MSBuild]::IsOSPlatform('OSX'))">
+		<PackageReference Include="OpenCvSharp4.runtime.osx.10.15-universal" Version="4.7.0.20230224" />
 	</ItemGroup>
 
 </Project>
