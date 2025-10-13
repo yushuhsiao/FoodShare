@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Http;
 using Microsoft.Extensions.Logging;
-using OpenCvSharp;
+using SkiaSharp;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -22,20 +22,16 @@ namespace FoodShare.Services
         }
 
         private const int BufferSize1 = 65536;
-        private const int BufferSize2 = 65536;
         public string url = "ws/camera";
 
         private Interlocked<ZXing.Result> barcodeResult = new Interlocked<ZXing.Result>();
         public ZXing.Result BarcodeResult => barcodeResult.Value;
-        // 選項A: 儲存 Mat（可以做更多影像處理）
-        public SyncList<Mat> images = new(false);
-        // 選項B: 直接儲存 byte[]（更輕量）
-        // public SyncList<byte[]> images = new(false);
+        public SyncList<MemoryStream> frames = new(false);
 
         private async Task Decode()
         {
         _begin:
-            var barcodeReader = new ZXing.OpenCV.BarcodeReader()
+            var barcodeReader = new ZXing.SkiaSharp.BarcodeReader()
             {
                 Options = new DecodingOptions
                 {
@@ -46,9 +42,10 @@ namespace FoodShare.Services
         _decode:
             try
             {
-                if (images.TryGetFirst(out var image, true))
+                if (frames.TryGetFirst(out var frame, true))
                 {
-                    using (image)
+                    using (frame)
+                    using (var image = SKBitmap.Decode(frame))
                     {
                         var result = barcodeReader.DecodeMultiple(image);
                         if (result != null && result.Length > 0)
@@ -56,7 +53,9 @@ namespace FoodShare.Services
                             barcodeResult.Value = result[0];
                         }
                     }
-                    images.Clear();
+                    while (frames.TryGetFirst(out frame, true))
+                        using (frame)
+                            continue;
                 }
                 else
                     await Task.Delay(10);
@@ -95,9 +94,7 @@ namespace FoodShare.Services
                             if (r.EndOfMessage)
                             {
                                 buffer2.Position = 0;
-                                using (buffer2)
-                                    try { images.Add(Mat.FromStream(buffer2, ImreadModes.Color)); }
-                                    catch (Exception ex) { _logger.LogError(ex, ex.Message); }
+                                frames.Add(buffer2);
                                 buffer2 = null;
                             }
                         }
