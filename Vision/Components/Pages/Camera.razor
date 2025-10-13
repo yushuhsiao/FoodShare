@@ -4,7 +4,7 @@
 @inject IJSRuntime js
 @inject NavigationManager nav
 @inject Microsoft.Extensions.Logging.ILogger<Camera> logger
-@inject Services.CameraService camera;
+@inject Services.BarcodeService barcode;
 @rendermode InteractiveServer
 
 <PageTitle>Camera</PageTitle>
@@ -37,7 +37,7 @@
         <div class="w-25 overflow-auto">
             <div>
                 <pre>
-                    @Newtonsoft.Json.JsonConvert.SerializeObject(camera.BarcodeResult, Newtonsoft.Json.Formatting.Indented)
+                    @Newtonsoft.Json.JsonConvert.SerializeObject(barcode.BarcodeResult, Newtonsoft.Json.Formatting.Indented)
                 </pre>
             </div>
         </div>
@@ -365,7 +365,7 @@
         try
         {
             var ws_url = nav.BaseUri.Replace("http://", "ws://").Replace("https://", "wss://");
-            ws_url = $"{ws_url}{camera.url}";
+            ws_url = $"{ws_url}{barcode.url}";
             
             ResolutionOption selectedRes = null;
             if (!string.IsNullOrEmpty(SelectedResolution))

@@ -19,3 +19,9 @@ publish/Member
 publish/Vision
 publish/Vision.app/Contents/MacOS
 cef_binary
+SQL/FoodShare_User/FoodShare_User.jfm
+SQL/FoodShare_User/FoodShare_User.dbmdl
+SQL/FoodShare_Log/FoodShare_Log.jfm
+SQL/FoodShare_Log/FoodShare_Log.dbmdl
+SQL/FoodShare_Core/FoodShare_Core.jfm
+SQL/FoodShare_Core/FoodShare_Core.dbmdl

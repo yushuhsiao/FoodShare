@@ -11,11 +11,11 @@ using ZXing.Common;
 
 namespace FoodShare.Services
 {
-    public class CameraService
+    public class BarcodeService
     {
         private ILogger _logger;
 
-        public CameraService(ILogger<CameraService> logger)
+        public BarcodeService(ILogger<BarcodeService> logger)
         {
             _logger = logger;
             Task.Run(Decode);

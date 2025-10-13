@@ -48,11 +48,11 @@ namespace FoodShare
                     .AddSingleton<UserManager>()
                     .AddCookieAuth<Services.MemoryTicketStore>()
                     .AddSingleton<MainWindow>()
-                    .AddSingleton<Services.CameraService>()
+                    .AddSingleton<Services.BarcodeService>()
                 ;
 
                 var app = builder.Init();
-                var camera = app.Services.GetService<Services.CameraService>();
+                var camera = app.Services.GetService<Services.BarcodeService>();
                 app.UseHttpsRedirection();
                 app.UseRequestError();
                 app.UseAntiforgery();
