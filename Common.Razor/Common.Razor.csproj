@@ -10,7 +10,7 @@
 		<FrameworkReference Include="Microsoft.AspNetCore.App" />
 		<ProjectReference Include="..\Common\Common.csproj" />
 		<PackageReference Include="Blazor.Bootstrap" Version="3.4.0" />
-		<PackageReference Include="Radzen.Blazor" Version="7.3.4" />
+		<PackageReference Include="Radzen.Blazor" Version="8.0.4" />
 	</ItemGroup>
 
 	<ItemGroup>

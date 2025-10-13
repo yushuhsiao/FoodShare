@@ -9,17 +9,18 @@
 	<ItemGroup>
 		<ProjectReference Include="..\Common.Razor\Common.Razor.csproj" />
 		<ProjectReference Include="..\Vision.Client\Vision.Client.csproj" />
-		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="9.0.8" />
-		<PackageReference Include="Avalonia.Desktop" Version="11.3.6" />
+		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="9.0.9" />
+		<PackageReference Include="Avalonia.Desktop" Version="11.3.7" />
         <PackageReference Include="WebView.Avalonia.Cross" Version="11.3.1" />
         <PackageReference Include="WebView.Avalonia.Desktop.Cross" Version="11.3.1" />
-        <PackageReference Include="ZXing.Net.Bindings.ImageSharp.V2" Version="0.16.17" />
-        <PackageReference Include="OpenCvSharp4" Version="4.10.0.20240616" />
+        <PackageReference Include="ZXing.Net" Version="0.16.10" />
+        <PackageReference Include="OpenCvSharp4" Version="4.11.0.20250507" />
+        <PackageReference Include="ZXing.Net.Bindings.OpenCV.V4" Version="0.16.10" />
 	</ItemGroup>
 
 	<!-- Windows 專用 -->
 	<ItemGroup Condition="$([MSBuild]::IsOSPlatform('Windows'))">
-		<PackageReference Include="OpenCvSharp4.runtime.win" Version="4.10.0.20240616" />
+		<PackageReference Include="OpenCvSharp4.runtime.win" Version="4.11.0.20250507" />
 	</ItemGroup>
 
 	<!-- macOS 專用 -->

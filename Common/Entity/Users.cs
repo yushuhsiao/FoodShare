@@ -68,6 +68,8 @@ namespace FoodShare.Entity
         /// 修改者 UserId
         /// </summary>
         public int ModifiedBy { get; set; }
+        public string Password { get; internal set; }
+        public List<string> Roles { get; internal set; }
     }
 
     public enum UserStatus
