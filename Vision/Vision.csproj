@@ -17,11 +17,7 @@
         <PackageReference Include="WebView.Avalonia.Cross" Version="11.3.1" />
         <PackageReference Include="WebView.Avalonia.Desktop.Cross" Version="11.3.1" />
         <PackageReference Include="ZXing.Net" Version="0.16.10" />
-        <PackageReference Include="OpenCvSharp4" Version="4.11.0.20250507" />
-        <PackageReference Include="ZXing.Net.Bindings.OpenCV.V4" Version="0.16.10" />
         <PackageReference Include="ZXing.Net.Bindings.SkiaSharp.V2" Version="0.16.16" />
-		<PackageReference Include="OpenCvSharp4.runtime.win" Version="4.11.0.20250507" />
-		<PackageReference Include="OpenCvSharp4.runtime.osx.10.15-universal" Version="4.7.0.20230224" />
 	</ItemGroup>
 
 </Project>
