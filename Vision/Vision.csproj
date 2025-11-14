@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
 	<PropertyGroup>
-		<TargetFramework>net9.0</TargetFramework>
+		<TargetFramework>net10.0</TargetFramework>
 		<ApplicationManifest>app.manifest</ApplicationManifest>
 	</PropertyGroup>
 	<Import Project="..\Common\Common.props" />
@@ -9,15 +9,15 @@
 	<ItemGroup>
 		<ProjectReference Include="..\Common.Razor\Common.Razor.csproj" />
 		<ProjectReference Include="..\Vision.Client\Vision.Client.csproj" />
-		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="9.0.9" />
-		<PackageReference Include="Avalonia.Desktop" Version="11.3.7" />
+		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="10.0.0" />
+		<PackageReference Include="Avalonia.Desktop" Version="11.3.8" />
 		<PackageReference Include="SkiaSharp" Version="3.119.1" />
 		<PackageReference Include="SkiaSharp.NativeAssets.macOS" Version="3.119.1" />
 		<PackageReference Include="SkiaSharp.NativeAssets.Win32" Version="3.119.1" />
         <PackageReference Include="WebView.Avalonia.Cross" Version="11.3.1" />
         <PackageReference Include="WebView.Avalonia.Desktop.Cross" Version="11.3.1" />
-        <PackageReference Include="ZXing.Net" Version="0.16.10" />
-        <PackageReference Include="ZXing.Net.Bindings.SkiaSharp.V2" Version="0.16.16" />
+        <PackageReference Include="ZXing.Net" Version="0.16.11" />
+        <PackageReference Include="ZXing.Net.Bindings.SkiaSharp.V2" Version="0.16.17" />
 	</ItemGroup>
 
 </Project>

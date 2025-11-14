@@ -54,7 +54,8 @@ namespace FoodShare
                 var app = builder.Init();
                 var camera = app.Services.GetService<Services.BarcodeService>();
                 app.UseHttpsRedirection();
-                app.UseRequestError();
+                //app.UseRequestError();
+                app.UseStatusCodePagesWithReExecute("/404", createScopeForStatusCodePages: true);
                 app.UseAntiforgery();
                 app.UseWebSockets();
                 app.MapGet($"/{camera.url}", camera.MapGet);

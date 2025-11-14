@@ -41,7 +41,8 @@ namespace FoodShare
                     ;
                 var app = builder.Init();
                 //app.UseHttpsRedirection();
-                app.UseRequestError();
+                //app.UseRequestError();
+                app.UseStatusCodePagesWithReExecute("/404", createScopeForStatusCodePages: true);
                 app.UseAntiforgery();
                 app.UseAuth();
                 app.UseViewLang();

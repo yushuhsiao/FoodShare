@@ -1,0 +1,30 @@
+<Solution>
+  <Folder Name="/.vs/">
+    <File Path=".git/config" />
+    <File Path=".gitignore" />
+    <File Path="NuGet.config" />
+  </Folder>
+  <Folder Name="/lib/">
+    <Project Path="Common.Razor/Common.Razor.csproj" />
+    <Project Path="Common/Common.csproj" />
+    <Project Path="Tools/Tools.csproj" />
+  </Folder>
+  <Folder Name="/sql/">
+    <File Path="SQL/FoodShare_Core.scmp" />
+    <File Path="SQL/FoodShare_Log.scmp" />
+    <File Path="SQL/FoodShare_User.scmp" />
+    <Project Path="SQL/FoodShare_Core/FoodShare_Core.sqlproj" Id="fb9aaf10-fb9b-41fb-8429-a8a9c6eca768">
+      <Deploy />
+    </Project>
+    <Project Path="SQL/FoodShare_Log/FoodShare_Log.sqlproj" Id="872651a2-424d-4689-9349-71e8573856b8">
+      <Deploy />
+    </Project>
+    <Project Path="SQL/FoodShare_User/FoodShare_User.sqlproj" Id="5c468e35-3da7-4d19-a74d-6ce7845fd8eb">
+      <Deploy />
+    </Project>
+  </Folder>
+  <Project Path="Manager/Manager.csproj" />
+  <Project Path="Member/Member.csproj" />
+  <Project Path="Vision.Client/Vision.Client.csproj" />
+  <Project Path="Vision/Vision.csproj" />
+</Solution>

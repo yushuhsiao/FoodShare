@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
 
 	<PropertyGroup>
-		<TargetFramework>net9.0</TargetFramework>
+		<TargetFramework>net10.0</TargetFramework>
 		<RootNamespace>FoodShare</RootNamespace>
 		<Nullable>disable</Nullable>
 	</PropertyGroup>
@@ -10,7 +10,7 @@
 		<FrameworkReference Include="Microsoft.AspNetCore.App" />
 		<ProjectReference Include="..\Common\Common.csproj" />
 		<PackageReference Include="Blazor.Bootstrap" Version="3.4.0" />
-		<PackageReference Include="Radzen.Blazor" Version="8.0.4" />
+		<PackageReference Include="Radzen.Blazor" Version="8.3.1" />
 	</ItemGroup>
 
 	<ItemGroup>
