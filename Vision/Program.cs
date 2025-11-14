@@ -7,10 +7,9 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 using Radzen;
+using StackExchange.Redis;
 using System;
 using System.ComponentModel;
-using StackExchange.Redis;
-using FoodShare.Components.Pages;
 
 namespace FoodShare
 {
