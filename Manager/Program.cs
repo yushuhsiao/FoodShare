@@ -1,8 +1,8 @@
 using FoodShare.Components;
-using FoodShare.Services;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
 using Radzen;
 using StackExchange.Redis;
@@ -16,16 +16,18 @@ namespace FoodShare
         {
             try
             {
+
                 var builder = WebApplication.CreateBuilder(args);
 
                 builder.InitSerilog().AddConsole();
                 builder.Configuration.AddSqliteAppSettings();
-                builder.Configuration.AddSqlServerAppSettings();
+                //builder.Configuration.AddSqlServerAppSettings();
 
+                // Add services to the container.
                 builder.Services.AddRazorComponents()
                     .AddInteractiveServerComponents()
 
-                    .Services.AddControllers(opts => opts.Filters.Add(new HttpStatusCodeFilter())).AddNewtonsoftJson().AddRandomId()
+                    .Services.AddControllers(opts => opts.Filters.Add(new Services.HttpStatusCodeFilter())).AddNewtonsoftJson().AddRandomId()
                     //.Services.AddRazorPages()
                     .Services
                     .AddHttpClient()
@@ -36,13 +38,14 @@ namespace FoodShare
                     .AddRadzenComponents()
                     .AddBlazorBootstrap()
                     .AddSingleton<DataService>()
-                    .AddSingleton<UserManager>()
+                    .AddSingleton<Services.UserManager>()
                     .AddCookieAuth<Services.RedisTicketStore>()
                     ;
+
                 var app = builder.Init();
-                //app.UseHttpsRedirection();
-                //app.UseRequestError();
+
                 app.UseStatusCodePagesWithReExecute("/404", createScopeForStatusCodePages: true);
+                app.UseHttpsRedirection();
                 app.UseAntiforgery();
                 app.UseAuth();
                 app.UseViewLang();
@@ -53,7 +56,7 @@ namespace FoodShare
                     .AddInteractiveServerRenderMode();
                 app.Run();
             }
-            catch (Exception ex) { WebApplicationInit.WebApp.Logger.LogError(ex); }
+            catch (Exception ex) { WebApplicationInit.WebApp?.Logger.LogError(ex); }
         }
     }
 }

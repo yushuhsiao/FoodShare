@@ -112,15 +112,6 @@ namespace FoodShare
             }
         }
 
-        public static IApplicationBuilder UseRequestError(this IApplicationBuilder app) => app.Use((context, next) =>
-        {
-            var result = next();
-            var statusCode = (HttpStatusCode)context.Response.StatusCode;
-            if (statusCode == HttpStatusCode.Unauthorized || statusCode == HttpStatusCode.NotFound)
-                context.Response.Redirect($"/404?code={context.Response.StatusCode}&path={context.Request.Path}");
-            return result;
-        });
-
         public static ILoggingBuilder InitSerilog(this WebApplicationBuilder builder)
         {
             builder.Logging.AddSerilog(new LoggerConfiguration()

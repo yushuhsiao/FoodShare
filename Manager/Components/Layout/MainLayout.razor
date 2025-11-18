@@ -1,14 +1,5 @@
 ﻿@inherits LayoutComponentBase
-@using System.Security.Claims;
-@using Microsoft.AspNetCore.Authentication;
-@using Microsoft.AspNetCore.Authentication.Cookies;
-@using Microsoft.Extensions.Hosting
-@inject NavigationManager nav
 @inject IHttpContextAccessor httpContext
-@inject IHostEnvironment env
-@inject Services.UserManager userManager
-@inject IJSRuntime js
-@inject IViewLang lang
 
 <PageTitle>@AppDomain.CurrentDomain.FriendlyName</PageTitle>
 
@@ -33,16 +24,14 @@
             <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="home                    " Path="weather         " Text="Weather"></RadzenPanelMenuItem>
             <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                false" Image="images/swagger.png     " Path="_swagger        " Text="Swagger"></RadzenPanelMenuItem>
             <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="httpContext.IsLogin()" Icon="group                   " Path="UserSettings    " Text="帳戶" Expanded="true">
-                <RadzenPanelMenuItem Match="NavLinkMatch.All" Visible="                 true" Icon="logout                  " Click="() => userManager.DoLogout(nav, js)" Text="登出"></RadzenPanelMenuItem>
+                <RadzenPanelMenuItem Match="NavLinkMatch.All" Visible="                 true" Icon="logout                  " Text="登出"></RadzenPanelMenuItem>
             </RadzenPanelMenuItem>
-            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="language                " Path="languages       " Text="@lang["Languages    "]"></RadzenPanelMenuItem>
-            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="Settings                " Path="appsettings     " Text="@lang["AppSettings  "]"></RadzenPanelMenuItem>
+            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="language                " Path="languages       " Text="Languages    "></RadzenPanelMenuItem>
+            <RadzenPanelMenuItem Match="    NavLinkMatch.All" Visible="                 true" Icon="Settings                " Path="appsettings     " Text="AppSettings  "></RadzenPanelMenuItem>
         </RadzenPanelMenu>
     </RadzenSidebar>
     <RadzenBody Style="overflow: hidden;">@Body</RadzenBody>
 </RadzenLayout>
-
-<RadzenComponents @rendermode="InteractiveAuto" />
 
 @code {
     bool sidebar1Expanded = true;

@@ -1,6 +1,5 @@
 <Project>
 	<PropertyGroup>
-		<Nullable>disable</Nullable>
 		<RootNamespace>FoodShare</RootNamespace>
 	</PropertyGroup>
 	<ItemGroup>

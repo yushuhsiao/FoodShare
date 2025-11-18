@@ -4,15 +4,18 @@
 		<TargetFramework>net10.0</TargetFramework>
 		<RuntimeIdentifiers>linux-x64</RuntimeIdentifiers>
 		<DefineConstants>$(DefineConstants);Manager</DefineConstants>
+		<BlazorDisableThrowNavigationException>true</BlazorDisableThrowNavigationException>
 	</PropertyGroup>
 	<Import Project="..\Common\Common.props" />
-	
 	<ItemGroup>
-	  <ProjectReference Include="..\Common.Razor\Common.Razor.csproj" />
+	  <Compile Remove="Components\Layout\_\**" />
+	  <Content Remove="Components\Layout\_\**" />
+	  <EmbeddedResource Remove="Components\Layout\_\**" />
+	  <None Remove="Components\Layout\_\**" />
 	</ItemGroup>
-	
+
 	<ItemGroup>
-	  <AdditionalFiles Remove="C:\Users\yushu\AppData\Roaming\SonarLint for Visual Studio\.global\csharp\SonarLint.xml" />
+		<ProjectReference Include="..\Common.Razor\Common.Razor.csproj" />
 	</ItemGroup>
 
 </Project>
