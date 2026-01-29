@@ -25,6 +25,7 @@
   </Folder>
   <Project Path="Manager/Manager.csproj" Id="61bf414d-cdd4-41a5-93c7-96c2fc3cb8f2" />
   <Project Path="Member/Member.csproj" />
+  <Project Path="MSN/MSN.csproj" Id="e7b95810-6427-486f-8bbb-cfb99479cec4" />
   <Project Path="Vision.Client/Vision.Client.csproj" />
   <Project Path="Vision/Vision.csproj" />
 </Solution>

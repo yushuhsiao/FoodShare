@@ -7,6 +7,7 @@ obj/
 Manager/wwwroot/lib
 Member/wwwroot/lib
 Vision/wwwroot/lib
+MSN/wwwroot/lib
 Common.Razor/wwwroot/lib
 nupkg/.vs
 Manager/logs
