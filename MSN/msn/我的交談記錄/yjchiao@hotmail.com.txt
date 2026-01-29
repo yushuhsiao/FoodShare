@@ -1,0 +1,88 @@
+.--------------------------------------------------------------------.
+| Session Start: 13 June 2003                                        |
+| Participants:                                                      |
+|    komo (yushuhsiao@hotmail.com)                                   |
+|    yjchiao (yjchiao@hotmail.com)                                   |
+.--------------------------------------------------------------------.
+[09:51:01] komo: Tracing route to 211.20.39.29 over a maximum of 30
+           hops
+           
+             1   <10 ms   <10 ms   <10 ms  192.168.0.1
+             2   <10 ms    10 ms   <10 ms 
+           211-75-105-17.HINET-IP.hinet.net [211.75.105.17]
+           
+             3   360 ms   281 ms     *     10.75.105.254
+             4     *      481 ms   491 ms  tn-c6r1.router.hinet.net
+           [168.95.38.198]
+             5   421 ms   471 ms   460 ms  tn-c12r1.router.hinet.net
+           [168.95.207.234]
+             6   331 ms   240 ms   250 ms  kh-c12r1.router.hinet.net
+           [211.22.226.126]
+             7   450 ms   451 ms   371 ms  kh-c12r2.router.hinet.net
+           [168.95.19.250]
+             8   441 ms   290 ms   411 ms  210.65.200.18
+             9   551 ms   561 ms   500 ms  tp-s2-c6r6.router.hinet.net
+           [168.95.207.9]
+            10   511 ms   550 ms   501 ms  h201.s81.ts.hinet.net
+           [168.95.81.201]
+            11   180 ms   150 ms   120 ms  211.20.39.25
+            12   610 ms     *      581 ms  211.20.39.29
+           
+           Trace complete.
+[09:51:23] komo: Tracing route to 211.20.39.29 over a maximum of 30
+           hops
+           
+             1   <10 ms   <10 ms   <10 ms  192.168.0.1
+             2   <10 ms    10 ms   <10 ms 
+           211-75-105-17.HINET-IP.hinet.net [211.75.105.17]
+           
+             3   360 ms   281 ms     *     10.75.105.254
+             4     *      481 ms   491 ms  tn-c6r1.router.hinet.net
+           [168.95.38.198]
+             5   421 ms   471 ms   460 ms  tn-c12r1.router.hinet.net
+           [168.95.207.234]
+             6   331 ms   240 ms   250 ms  kh-c12r1.router.hinet.net
+           [211.22.226.126]
+             7   450 ms   451 ms   371 ms  kh-c12r2.router.hinet.net
+           [168.95.19.250]
+             8   441 ms   290 ms   411 ms  210.65.200.18
+             9   551 ms   561 ms   500 ms  tp-s2-c6r6.router.hinet.net
+           [168.95.207.9]
+            10   511 ms   550 ms   501 ms  h201.s81.ts.hinet.net
+           [168.95.81.201]
+            11   180 ms   150 ms   120 ms  211.20.39.25
+            12   610 ms     *      581 ms  211.20.39.29
+           
+           Trace complete.
+[09:53:25] yjchiao: 
+           Tracing route to www.unlimiter.com.tw [211.75.105.18]
+           over a maximum of 30 hops:
+           
+             1     1 ms     1 ms     1 ms  211.20.39.25
+             2    62 ms    60 ms    65 ms  10.20.39.254
+             3    77 ms    80 ms    86 ms  tp-s2-c6r6.router.hinet.net
+           [168.95.81.202]
+             4    59 ms    60 ms    58 ms 
+           tp-s2-c12r2.router.hinet.net [168.95.207.14]
+             5    60 ms    58 ms    59 ms  kh-c12r2.router.hinet.net
+           [210.65.200.9]
+            
+[09:54:09] yjchiao:   6    57 ms    64 ms    63 ms 
+           tn-c12r2.router.hinet.net [168.95.17.161]
+             7    65 ms    60 ms    65 ms  tn-c6r2.router.hinet.net
+           [168.95.207.241]
+             8    56 ms    60 ms    61 ms  h197.s38.ts.hinet.net
+           [168.95.38.197]
+             9     *        *        *     Request timed out.
+            10   711 ms     *      575 ms  211.75.105.18
+
+
+.--------------------------------------------------------------------.
+| Session Start: 13 June 2003                                        |
+| Participants:                                                      |
+|    komo (yushuhsiao@hotmail.com)                                   |
+|    yjchiao (yjchiao@hotmail.com)                                   |
+.--------------------------------------------------------------------.
+[10:14:54] komo: at90s8515
+[10:15:03] komo: Telnet
+[10:17:42] komo: 狀態設為"自動"

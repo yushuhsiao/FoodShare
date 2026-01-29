@@ -1,0 +1,3 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type='text/xsl' href='MessageLog.xsl'?>
+<Log FirstSessionID="1" LastSessionID="1"><Invitation Date="2010/6/25" Time="下午 06:56:58" DateTime="2010-06-25T10:56:58.685Z" SessionID="1"><From><User FriendlyName="糖果(瘋了70:68局天呀)"/></From><File>XDSanguoV66F5$.w3x</File><Text Style="color:#545454; ">糖果(瘋了70:68局天呀) 傳送檔案 XDSanguoV66F5$.w3x</Text></Invitation><InvitationResponse Date="2010/6/25" Time="下午 06:59:07" DateTime="2010-06-25T10:59:07.703Z" SessionID="1"><From><User FriendlyName="糖果(瘋了70:68局天呀)"/></From><File>C:\Game\爭霸3 1.24c\Maps\Download\XDSanguoV66F5$.w3x</File><Text Style="color:#800000; ">您從 糖果(瘋了70:68局天呀) 接收檔案 "XDSanguoV66F5$.w3x" 的作業失敗。</Text></InvitationResponse></Log>

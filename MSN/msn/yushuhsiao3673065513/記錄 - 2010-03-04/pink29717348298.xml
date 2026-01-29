@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type='text/xsl' href='MessageLog.xsl'?>
+<Log FirstSessionID="1" LastSessionID="1"><Invitation Date="2005/6/27" Time="上午 01:58:29" DateTime="2005-06-26T17:58:29.794Z" SessionID="1"><From><User FriendlyName="惠華(Vickie)"/></From><Application>wp_800x600.jpg</Application><Text Style="color:#545454; ">  
+惠華(Vickie) 想要與您共用此背景。
+接受(Alt+C) 拒絕(Alt+D)</Text></Invitation><InvitationResponse Date="2005/6/27" Time="上午 01:58:35" DateTime="2005-06-26T17:58:35.452Z" SessionID="1"><From><User FriendlyName="惠華(Vickie)"/></From><Application>E:\\我已接收的檔案\wp_800x600.jpg</Application><Text Style="color:#800000; ">您從 惠華(Vickie) 接收共用背景的作業失敗。</Text></InvitationResponse></Log>

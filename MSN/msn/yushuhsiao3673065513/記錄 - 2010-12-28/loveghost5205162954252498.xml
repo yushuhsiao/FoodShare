@@ -1,0 +1,3 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type='text/xsl' href='MessageLog.xsl'?>
+<Log FirstSessionID="1" LastSessionID="1"><Message Date="2010/11/10" Time="下午 10:16:22" DateTime="2010-11-10T14:16:22.992Z" SessionID="1"><From><User FriendlyName="Yeoh-iEONG"/></From><To><User FriendlyName="Yushu"/></To><Text Style="font-family:Segoe UI; color:#000000; ">:D</Text></Message><Message Date="2010/11/10" Time="下午 10:16:35" DateTime="2010-11-10T14:16:35.461Z" SessionID="1"><From><User FriendlyName="Yushu"/></From><To><User FriendlyName="Yeoh-iEONG"/></To><Text Style="font-family:Tahoma; color:#008000; ">:)</Text></Message></Log>

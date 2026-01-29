@@ -1,0 +1,4600 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type='text/xsl' href='MessageLog.xsl'?>
+<Log FirstSessionID="1" LastSessionID="61">
+	<Message Date="2003/10/21" Time="上午 10:28:47" DateTime="2003-10-21T02:28:47.093Z" SessionID="1">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">郁書</Text>
+	</Message>
+	<Message Date="2003/10/21" Time="上午 10:28:58" DateTime="2003-10-21T02:28:58.421Z" SessionID="1">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">好好看家</Text>
+	</Message>
+	<Message Date="2003/10/31" Time="上午 11:42:54" DateTime="2003-10-31T03:42:54.390Z" SessionID="2">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">http://chinese.finance.yahoo.com/m3?u
+匯率換算，人民幣 9060 = 新台幣 37097.77
+</Text>
+	</Message>
+	<Message Date="2003/10/31" Time="下午 06:04:16" DateTime="2003-10-31T10:04:16.929Z" SessionID="3">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">威成...</Text>
+	</Message>
+	<Message Date="2003/10/31" Time="下午 06:04:35" DateTime="2003-10-31T10:04:35.039Z" SessionID="3">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公"/>
+		</To>
+		<Text Style="font-family:Courier New; color:#000000; ">(I)</Text>
+	</Message>
+	<Message Date="2003/10/31" Time="下午 06:05:01" DateTime="2003-10-31T10:05:01.648Z" SessionID="3">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">威成...
+威成...
+威成...
+威成...威成...
+
+</Text>
+	</Message>
+	<Join Date="2003/10/31" Time="下午 06:05:23" DateTime="2003-10-31T10:05:23.336Z" SessionID="3">
+		<User FriendlyName="威成"/>
+		<Text Style="color:#008000; ">威成 加入會談。</Text>
+	</Join>
+	<Message Date="2003/10/31" Time="下午 06:05:23" DateTime="2003-10-31T10:05:23.336Z" SessionID="3">
+		<From>
+			<User FriendlyName="威成"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+			<User FriendlyName="施公"/>
+		</To>
+		<Text Style="font-family:Gulim; color:#000000; ">興農牛總教練要來打人了</Text>
+	</Message>
+	<Message Date="2003/10/31" Time="下午 06:05:40" DateTime="2003-10-31T10:05:40.132Z" SessionID="3">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+			<User FriendlyName="威成"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">你沒去打棒球</Text>
+	</Message>
+	<Message Date="2003/11/3" Time="下午 11:22:19" DateTime="2003-11-03T15:22:19.828Z" SessionID="4">
+		<From>
+			<User FriendlyName="BASON"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+			<User FriendlyName="施公"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">施公是那位丫</Text>
+	</Message>
+	<Message Date="2003/11/6" Time="上午 10:35:32" DateTime="2003-11-06T02:35:32.984Z" SessionID="5">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">(I)</Text>
+	</Message>
+	<Message Date="2003/11/6" Time="上午 10:35:42" DateTime="2003-11-06T02:35:42.734Z" SessionID="5">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">1111111</Text>
+	</Message>
+	<Message Date="2003/11/6" Time="上午 10:35:51" DateTime="2003-11-06T02:35:51.828Z" SessionID="5">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">有事麻煩你.....</Text>
+	</Message>
+	<Message Date="2003/11/6" Time="上午 10:36:03" DateTime="2003-11-06T02:36:03.312Z" SessionID="5">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">嗯</Text>
+	</Message>
+	<Message Date="2003/11/6" Time="上午 10:36:51" DateTime="2003-11-06T02:36:51.265Z" SessionID="5">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我的位子旁邊有一個文件夾</Text>
+	</Message>
+	<Message Date="2003/11/6" Time="上午 10:37:08" DateTime="2003-11-06T02:37:08.109Z" SessionID="5">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">嗯</Text>
+	</Message>
+	<Message Date="2003/11/6" Time="上午 10:37:44" DateTime="2003-11-06T02:37:44.671Z" SessionID="5">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">裡面有幾張是關於台北 adsl 的資料</Text>
+	</Message>
+	<Message Date="2003/11/6" Time="上午 10:38:32" DateTime="2003-11-06T02:38:32.687Z" SessionID="5">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我fax過去</Text>
+	</Message>
+	<Message Date="2003/11/6" Time="上午 10:38:35" DateTime="2003-11-06T02:38:35.437Z" SessionID="5">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">想麻煩你將它 fax 到這邊來</Text>
+	</Message>
+	<Message Date="2003/11/6" Time="上午 10:39:11" DateTime="2003-11-06T02:39:11.328Z" SessionID="5">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">thanks</Text>
+	</Message>
+	<Message Date="2003/11/6" Time="上午 10:40:27" DateTime="2003-11-06T02:40:27.000Z" SessionID="5">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">好了</Text>
+	</Message>
+	<Message Date="2003/11/7" Time="下午 01:50:19" DateTime="2003-11-07T05:50:19.609Z" SessionID="6">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">施公.....可以用了......但是BDC目前不可用</Text>
+	</Message>
+	<Message Date="2003/11/7" Time="下午 01:50:36" DateTime="2003-11-07T05:50:36.859Z" SessionID="6">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#808080; ">嗯  Thanks.;)</Text>
+	</Message>
+	<Invitation Date="2003/12/5" Time="下午 08:26:05" DateTime="2003-12-05T12:26:05.062Z" SessionID="7">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<File>E:\Download\MultiMedia\Kuro\KuroM6.exe</File>
+		<Text Style="color:#545454; ">komo 傳送檔案 E:\Download\MultiMedia\Kuro\KuroM6.exe</Text>
+	</Invitation>
+	<Invitation Date="2003/12/23" Time="下午 03:53:45" DateTime="2003-12-23T07:53:45.640Z" SessionID="8">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<File>E:\Download\DRIVER\USB  Serial Adapter\New\PL-2303 Driver.rar</File>
+		<Text Style="color:#545454; ">komo 傳送檔案 E:\Download\DRIVER\USB  Serial Adapter\New\PL-2303 Driver.rar</Text>
+	</Invitation>
+	<InvitationResponse Date="2003/12/23" Time="下午 03:53:59" DateTime="2003-12-23T07:53:59.140Z" SessionID="8">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<File>E:\Download\DRIVER\USB  Serial Adapter\New\PL-2303 Driver.rar</File>
+		<Text Style="color:#545454; ">"PL-2303 Driver.rar" 的傳輸已完成。</Text>
+	</InvitationResponse>
+	<Message Date="2003/12/26" Time="上午 11:34:36" DateTime="2003-12-26T03:34:36.375Z" SessionID="9">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">http://www.chesen.com.tw/Index-chinese.htm</Text>
+	</Message>
+	<Message Date="2004/4/19" Time="下午 02:39:19" DateTime="2004-04-19T06:39:19.640Z" SessionID="10">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">:D</Text>
+	</Message>
+	<Message Date="2004/4/19" Time="下午 02:39:30" DateTime="2004-04-19T06:39:30.531Z" SessionID="10">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">郁書</Text>
+	</Message>
+	<Message Date="2004/4/19" Time="下午 02:40:39" DateTime="2004-04-19T06:40:39.796Z" SessionID="10">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">幫我做win2000 winxp的Virtual Machine 的檔案</Text>
+	</Message>
+	<Message Date="2004/4/19" Time="下午 02:41:10" DateTime="2004-04-19T06:41:10.640Z" SessionID="10">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">不用放開發環境,我只是要用來測試而已</Text>
+	</Message>
+	<Message Date="2004/4/19" Time="下午 02:41:15" DateTime="2004-04-19T06:41:15.687Z" SessionID="10">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">還有98</Text>
+	</Message>
+	<Message Date="2004/4/19" Time="下午 02:41:30" DateTime="2004-04-19T06:41:30.406Z" SessionID="10">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">都是繁體中文版嗎?</Text>
+	</Message>
+	<Message Date="2004/4/19" Time="下午 02:41:49" DateTime="2004-04-19T06:41:49.953Z" SessionID="10">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">yes..</Text>
+	</Message>
+	<Message Date="2004/4/19" Time="下午 02:42:04" DateTime="2004-04-19T06:42:04.953Z" SessionID="10">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">那...要更新系統嗎?</Text>
+	</Message>
+	<Message Date="2004/4/19" Time="下午 02:42:12" DateTime="2004-04-19T06:42:12.953Z" SessionID="10">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">要</Text>
+	</Message>
+	<Message Date="2004/4/19" Time="下午 02:42:22" DateTime="2004-04-19T06:42:22.484Z" SessionID="10">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">我打電話給你</Text>
+	</Message>
+	<Message Date="2004/4/19" Time="下午 02:42:27" DateTime="2004-04-19T06:42:27.781Z" SessionID="10">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">OK,了解了</Text>
+	</Message>
+	<Invitation Date="2004/6/14" Time="下午 03:55:25" DateTime="2004-06-14T07:55:25.818Z" SessionID="11">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<File>F:\Download\File_Tool\Beyond.Compare.v2.2.3.Build.221.rar</File>
+		<Text Style="color:#545454; ">komo 傳送檔案 F:\Download\File_Tool\Beyond.Compare.v2.2.3.Build.221.rar</Text>
+	</Invitation>
+	<InvitationResponse Date="2004/6/14" Time="下午 03:56:08" DateTime="2004-06-14T07:56:08.870Z" SessionID="11">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<File>F:\Download\File_Tool\Beyond.Compare.v2.2.3.Build.221.rar</File>
+		<Text Style="color:#800000; ">傳送 "Beyond.Compare.v2.2.3.Build.221.rar" 至 施公 失敗。</Text>
+	</InvitationResponse>
+	<Invitation Date="2004/7/21" Time="下午 09:06:03" DateTime="2004-07-21T13:06:03.426Z" SessionID="12">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<File>F:\Download\File_Tool\Beyond.Compare.v2.2.3.Build.221.exe</File>
+		<Text Style="color:#545454; ">komo 傳送檔案 F:\Download\File_Tool\Beyond.Compare.v2.2.3.Build.221.exe</Text>
+	</Invitation>
+	<Invitation Date="2004/7/21" Time="下午 09:06:20" DateTime="2004-07-21T13:06:20.861Z" SessionID="12">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<File>F:\Download\File_Tool\Beyond.Compare.v2.2.3.Build.221.rar</File>
+		<Text Style="color:#545454; ">komo 傳送檔案 F:\Download\File_Tool\Beyond.Compare.v2.2.3.Build.221.rar</Text>
+	</Invitation>
+	<Invitation Date="2004/7/21" Time="下午 09:06:43" DateTime="2004-07-21T13:06:43.904Z" SessionID="12">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<File>F:\Download\File_Tool\Beyond.Compare.v2.2.3.Build.221.rar</File>
+		<Text Style="color:#545454; ">komo 傳送檔案 F:\Download\File_Tool\Beyond.Compare.v2.2.3.Build.221.rar</Text>
+	</Invitation>
+	<Invitation Date="2004/7/21" Time="下午 09:07:45" DateTime="2004-07-21T13:07:45.562Z" SessionID="12">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<File>F:\Download\File_Tool\Beyond.Compare.v2.2.3.Build.221.rar</File>
+		<Text Style="color:#545454; ">komo 傳送檔案 F:\Download\File_Tool\Beyond.Compare.v2.2.3.Build.221.rar</Text>
+	</Invitation>
+	<Invitation Date="2004/7/21" Time="下午 09:07:51" DateTime="2004-07-21T13:07:51.591Z" SessionID="12">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<File>F:\Download\File_Tool\Beyond.Compare.v2.2.3.Build.221.rar</File>
+		<Text Style="color:#545454; ">komo 傳送檔案 F:\Download\File_Tool\Beyond.Compare.v2.2.3.Build.221.rar</Text>
+	</Invitation>
+	<InvitationResponse Date="2004/7/21" Time="下午 09:08:22" DateTime="2004-07-21T13:08:22.225Z" SessionID="12">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<File>F:\Download\File_Tool\Beyond.Compare.v2.2.3.Build.221.rar</File>
+		<Text Style="color:#545454; ">"Beyond.Compare.v2.2.3.Build.221.rar" 的傳輸已完成。</Text>
+	</InvitationResponse>
+	<Message Date="2004/8/19" Time="下午 04:30:13" DateTime="2004-08-19T08:30:13.605Z" SessionID="13">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="(8)komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o)</Text>
+	</Message>
+	<Message Date="2004/8/19" Time="下午 04:30:19" DateTime="2004-08-19T08:30:19.574Z" SessionID="13">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="(8)komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">兔子收到了</Text>
+	</Message>
+	<Message Date="2004/8/19" Time="下午 04:30:45" DateTime="2004-08-19T08:30:45.010Z" SessionID="13">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="(8)komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">不過少了PlayBoy雜誌,...</Text>
+	</Message>
+	<Message Date="2004/8/19" Time="下午 04:31:49" DateTime="2004-08-19T08:31:49.203Z" SessionID="13">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="(8)komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">一定是被妳或威丞鏮走了...^o)</Text>
+	</Message>
+	<Message Date="2004/8/19" Time="下午 04:49:39" DateTime="2004-08-19T08:49:39.231Z" SessionID="13">
+		<From>
+			<User FriendlyName="(8)komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公"/>
+		</To>
+		<Text Style="font-family:Courier New; color:#800080; ">:P</Text>
+	</Message>
+	<Message Date="2004/8/19" Time="下午 04:50:01" DateTime="2004-08-19T08:50:01.704Z" SessionID="13">
+		<From>
+			<User FriendlyName="施公"/>
+		</From>
+		<To>
+			<User FriendlyName="(8)komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2005/1/20" Time="下午 02:05:46" DateTime="2005-01-20T06:05:46.156Z" SessionID="14">
+		<From>
+			<User FriendlyName="施公_重感冒..(請病假3年)"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">8-)發紅包了</Text>
+	</Message>
+	<Message Date="2005/1/20" Time="下午 02:06:33" DateTime="2005-01-20T06:06:33.234Z" SessionID="14">
+		<From>
+			<User FriendlyName="施公_重感冒..(請病假3年)"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">報帳下來了</Text>
+	</Message>
+	<Message Date="2005/1/20" Time="下午 02:07:46" DateTime="2005-01-20T06:07:46.890Z" SessionID="14">
+		<From>
+			<User FriendlyName="施公_重感冒..(請病假3年)"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">2004/7/10 計程車 1500
+</Text>
+	</Message>
+	<Message Date="2005/1/20" Time="下午 02:07:54" DateTime="2005-01-20T06:07:54.891Z" SessionID="14">
+		<From>
+			<User FriendlyName="施公_重感冒..(請病假3年)"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">2004/7/15 計程車 200
+</Text>
+	</Message>
+	<Message Date="2005/1/20" Time="下午 02:08:37" DateTime="2005-01-20T06:08:37.813Z" SessionID="14">
+		<From>
+			<User FriendlyName="施公_重感冒..(請病假3年)"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">共 1700</Text>
+	</Message>
+	<Message Date="2005/1/20" Time="下午 02:08:55" DateTime="2005-01-20T06:08:55.048Z" SessionID="14">
+		<From>
+			<User FriendlyName="施公_重感冒..(請病假3年)"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">扣掉手續費1800</Text>
+	</Message>
+	<Message Date="2005/1/20" Time="下午 02:09:08" DateTime="2005-01-20T06:09:08.477Z" SessionID="14">
+		<From>
+			<User FriendlyName="施公_重感冒..(請病假3年)"/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">你還欠我100元;)</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:43:32" DateTime="2005-01-28T09:43:32.583Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o)...</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:43:44" DateTime="2005-01-28T09:43:44.010Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">帳號給我</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:43:55" DateTime="2005-01-28T09:43:55.707Z" SessionID="15">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公...."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">什麼的帳號?</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:44:27" DateTime="2005-01-28T09:44:27.242Z" SessionID="15">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公...."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">Kuro 的嗎?</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:45:05" DateTime="2005-01-28T09:45:05.397Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我要將你的錢轉出來;)</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:45:29" DateTime="2005-01-28T09:45:29.241Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">2004/7/10 計程車 1500 </Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:45:35" DateTime="2005-01-28T09:45:35.320Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">2004/7/15 計程車 200 </Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:45:41" DateTime="2005-01-28T09:45:41.038Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">共 1700</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:45:46" DateTime="2005-01-28T09:45:46.836Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">扣掉手續費1800</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:45:52" DateTime="2005-01-28T09:45:52.705Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">你還欠我100元;)</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:46:29" DateTime="2005-01-28T09:46:29.608Z" SessionID="15">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公...."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">...........</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:46:30" DateTime="2005-01-28T09:46:30.579Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">別欠過年喔:D</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:46:49" DateTime="2005-01-28T09:46:49.006Z" SessionID="15">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公...."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">057-005-20896-5</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:48:25" DateTime="2005-01-28T09:48:25.855Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">土銀的嗎?;)</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:48:39" DateTime="2005-01-28T09:48:39.535Z" SessionID="15">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公...."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">恩</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:50:05" DateTime="2005-01-28T09:50:05.478Z" SessionID="15">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公...."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">剛剛還以為你是要 Kuro 的帳號...早就沒在用了...</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:55:28" DateTime="2005-01-28T09:55:28.823Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">剛剛電話中,..談完了..</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 05:55:45" DateTime="2005-01-28T09:55:45.677Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我馬上轉給你..;)</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 06:03:25" DateTime="2005-01-28T10:03:25.088Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">OK.. 收mail.</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 06:09:22" DateTime="2005-01-28T10:09:22.862Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">有空去查看看錢有沒有進去</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 06:09:32" DateTime="2005-01-28T10:09:32.046Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">多的藥環我</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 06:09:34" DateTime="2005-01-28T10:09:34.800Z" SessionID="15">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公...."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">OK</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 06:09:41" DateTime="2005-01-28T10:09:41.469Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我轉1,000,000</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 06:10:00" DateTime="2005-01-28T10:10:00.216Z" SessionID="15">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<To>
+			<User FriendlyName="施公...."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#800080; ">多的還你 1%</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 06:10:08" DateTime="2005-01-28T10:10:08.698Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)...</Text>
+	</Message>
+	<Message Date="2005/1/28" Time="下午 06:10:26" DateTime="2005-01-28T10:10:26.694Z" SessionID="15">
+		<From>
+			<User FriendlyName="施公...."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">有空下來看看尼女兒;)</Text>
+	</Message>
+	<Invitation Date="2005/4/18" Time="下午 01:22:39" DateTime="2005-04-18T05:22:39.557Z" SessionID="16">
+		<From>
+			<User FriendlyName="施公...剩14天"/>
+		</From>
+		<File>Bluebird_MLTCTest_1.rar</File>
+		<Text Style="color:#545454; ">施公...剩14天 傳送檔案 Bluebird_MLTCTest_1.rar</Text>
+	</Invitation>
+	<Invitation Date="2005/4/18" Time="下午 01:22:39" DateTime="2005-04-18T05:22:39.567Z" SessionID="16">
+		<From>
+			<User FriendlyName="施公...剩14天"/>
+		</From>
+		<File>Bluebird_MLTCTest_2.rar</File>
+		<Text Style="color:#545454; ">施公...剩14天 傳送檔案 Bluebird_MLTCTest_2.rar</Text>
+	</Invitation>
+	<Invitation Date="2005/4/18" Time="下午 01:22:39" DateTime="2005-04-18T05:22:39.657Z" SessionID="16">
+		<From>
+			<User FriendlyName="施公...剩14天"/>
+		</From>
+		<File>Bluebird_MLTCTest_3.rar</File>
+		<Text Style="color:#545454; ">施公...剩14天 傳送檔案 Bluebird_MLTCTest_3.rar</Text>
+	</Invitation>
+	<Invitation Date="2005/4/18" Time="下午 01:22:57" DateTime="2005-04-18T05:22:57.763Z" SessionID="16">
+		<From>
+			<User FriendlyName="施公...剩14天"/>
+		</From>
+		<File>Bluebird_MLTCTest_2.rar</File>
+		<Text Style="color:#545454; ">施公...剩14天 傳送檔案 Bluebird_MLTCTest_2.rar</Text>
+	</Invitation>
+	<InvitationResponse Date="2005/4/18" Time="下午 01:23:03" DateTime="2005-04-18T05:23:03.151Z" SessionID="16">
+		<From>
+			<User FriendlyName="施公...剩14天"/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest_1.rar</File>
+		<Text Style="color:#545454; ">您已經成功地從 施公...剩14天 收到 C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest_1.rar。</Text>
+	</InvitationResponse>
+	<InvitationResponse Date="2005/4/18" Time="下午 01:23:13" DateTime="2005-04-18T05:23:13.946Z" SessionID="16">
+		<From>
+			<User FriendlyName="施公...剩14天"/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest_2.rar</File>
+		<Text Style="color:#545454; ">您已經成功地從 施公...剩14天 收到 C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest_2.rar。</Text>
+	</InvitationResponse>
+	<InvitationResponse Date="2005/4/18" Time="下午 01:23:18" DateTime="2005-04-18T05:23:18.553Z" SessionID="16">
+		<From>
+			<User FriendlyName="施公...剩14天"/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest_3.rar</File>
+		<Text Style="color:#545454; ">您已經成功地從 施公...剩14天 收到 C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest_3.rar。</Text>
+	</InvitationResponse>
+	<Invitation Date="2005/4/18" Time="下午 01:52:07" DateTime="2005-04-18T05:52:07.008Z" SessionID="17">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_2.rar</File>
+		<Text Style="color:#545454; ">komo 傳送檔案 C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_2.rar</Text>
+	</Invitation>
+	<Invitation Date="2005/4/18" Time="下午 01:52:07" DateTime="2005-04-18T05:52:07.099Z" SessionID="17">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_3.rar</File>
+		<Text Style="color:#545454; ">komo 傳送檔案 C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_3.rar</Text>
+	</Invitation>
+	<Invitation Date="2005/4/18" Time="下午 01:52:07" DateTime="2005-04-18T05:52:07.169Z" SessionID="17">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_1.rar</File>
+		<Text Style="color:#545454; ">komo 傳送檔案 C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_1.rar</Text>
+	</Invitation>
+	<InvitationResponse Date="2005/4/18" Time="下午 01:52:30" DateTime="2005-04-18T05:52:30.182Z" SessionID="17">
+		<From>
+			<User FriendlyName="施公...剩14天"/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_1.rar</File>
+		<Text Style="color:#800000; ">傳送 "Bluebird_MLTCTest_1.rar" 至 施公...剩14天 失敗。</Text>
+	</InvitationResponse>
+	<Invitation Date="2005/4/18" Time="下午 01:52:38" DateTime="2005-04-18T05:52:38.604Z" SessionID="17">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_1.rar</File>
+		<Text Style="color:#545454; ">komo 傳送檔案 C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_1.rar</Text>
+	</Invitation>
+	<InvitationResponse Date="2005/4/18" Time="下午 01:53:10" DateTime="2005-04-18T05:53:10.840Z" SessionID="17">
+		<From>
+			<User FriendlyName="施公...剩14天"/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_1.rar</File>
+		<Text Style="color:#800000; ">傳送 "Bluebird_MLTCTest_1.rar" 至 施公...剩14天 失敗。</Text>
+	</InvitationResponse>
+	<Invitation Date="2005/4/18" Time="下午 01:53:40" DateTime="2005-04-18T05:53:40.453Z" SessionID="18">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_1.rar</File>
+		<Text Style="color:#545454; ">komo 傳送檔案 C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_1.rar</Text>
+	</Invitation>
+	<InvitationResponse Date="2005/4/18" Time="下午 01:54:12" DateTime="2005-04-18T05:54:12.829Z" SessionID="18">
+		<From>
+			<User FriendlyName="施公...剩14天"/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_1.rar</File>
+		<Text Style="color:#800000; ">傳送 "Bluebird_MLTCTest_1.rar" 至 施公...剩14天 失敗。</Text>
+	</InvitationResponse>
+	<Invitation Date="2005/4/18" Time="下午 01:58:05" DateTime="2005-04-18T05:58:05.123Z" SessionID="19">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_1.rar</File>
+		<Text Style="color:#545454; ">komo 傳送檔案 C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_1.rar</Text>
+	</Invitation>
+	<Invitation Date="2005/4/18" Time="下午 01:58:14" DateTime="2005-04-18T05:58:14.266Z" SessionID="19">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_2.rar</File>
+		<Text Style="color:#545454; ">komo 傳送檔案 C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_2.rar</Text>
+	</Invitation>
+	<Invitation Date="2005/4/18" Time="下午 01:58:16" DateTime="2005-04-18T05:58:16.550Z" SessionID="19">
+		<From>
+			<User FriendlyName="komo"/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_3.rar</File>
+		<Text Style="color:#545454; ">komo 傳送檔案 C:\Documents and Settings\Administrator\桌面\Bluebird_MLTCTest\Bluebird_MLTCTest_3.rar</Text>
+	</Invitation>
+	<Message Date="2006/1/23" Time="上午 10:49:54" DateTime="2006-01-23T02:49:54.853Z" SessionID="20">
+		<From>
+			<User FriendlyName="...開始忙了....."/>
+		</From>
+		<To>
+			<User FriendlyName="komo"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<InvitationResponse Date="2006/1/23" Time="上午 10:50:02" DateTime="2006-01-23T02:50:02.423Z" SessionID="20">
+		<From>
+			<User FriendlyName="...開始忙了....."/>
+		</From>
+		<Application>
+		</Application>
+		<Text>...開始忙了..... 傳送「財源滾滾」動畫快遞</Text>
+	</InvitationResponse>
+	<Message Date="2006/8/26" Time="上午 11:19:05" DateTime="2006-08-26T03:19:05.921Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o).......</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:19:17" DateTime="2006-08-26T03:19:17.687Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">？</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:20:13" DateTime="2006-08-26T03:20:13.250Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">你把洋大人fire</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:20:18" DateTime="2006-08-26T03:20:18.843Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我剛知道</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:20:28" DateTime="2006-08-26T03:20:28.515Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">喔</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:20:34" DateTime="2006-08-26T03:20:34.546Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">六月的事情了</Text>
+	</Message>
+	<InvitationResponse Date="2006/8/26" Time="上午 11:21:04" DateTime="2006-08-26T03:21:04.281Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<Application>
+		</Application>
+		<Text>人在花蓮..... 傳送「淘氣鬼臉」動畫快遞</Text>
+	</InvitationResponse>
+	<Message Date="2006/8/26" Time="上午 11:21:20" DateTime="2006-08-26T03:21:20.890Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我不知道</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:21:31" DateTime="2006-08-26T03:21:31.718Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">威成也沒跟我說</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:22:05" DateTime="2006-08-26T03:22:05.312Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">威成知道嗎</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:22:10" DateTime="2006-08-26T03:22:10.296Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">知道阿</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:22:41" DateTime="2006-08-26T03:22:41.625Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">應該說早就猜的到吧</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:23:08" DateTime="2006-08-26T03:23:08.671Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">真的想不到</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:23:21" DateTime="2006-08-26T03:23:21.390Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">那你現在在哪家公司</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:23:29" DateTime="2006-08-26T03:23:29.000Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">在汐止</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:23:36" DateTime="2006-08-26T03:23:36.406Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">是ｉｃ代理商</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:23:47" DateTime="2006-08-26T03:23:47.718Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">待遇如何</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:24:00" DateTime="2006-08-26T03:24:00.671Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">比原本少</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:24:11" DateTime="2006-08-26T03:24:11.531Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">怎會想離開</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:24:23" DateTime="2006-08-26T03:24:23.421Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我剛知道後很訝異</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:24:26" DateTime="2006-08-26T03:24:26.468Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">這個喔....</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:24:39" DateTime="2006-08-26T03:24:39.437Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">昭仁月底也要走了</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:24:41" DateTime="2006-08-26T03:24:41.656Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">個人志向問題啦</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:24:52" DateTime="2006-08-26T03:24:52.406Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我們南科的都走光了</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:25:07" DateTime="2006-08-26T03:25:07.562Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">當然教授的態度也是原因</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:25:18" DateTime="2006-08-26T03:25:18.968Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">昭仁也想辭職了</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:25:26" DateTime="2006-08-26T03:25:26.140Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">卓 輝哥 我 你 昭仁</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:25:33" DateTime="2006-08-26T03:25:33.031Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">都走光了</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:25:46" DateTime="2006-08-26T03:25:46.328Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">可見南科是離職的搖籃</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:25:57" DateTime="2006-08-26T03:25:57.781Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">應該不是吧</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:26:02" DateTime="2006-08-26T03:26:02.078Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">教授態度如何？</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:26:43" DateTime="2006-08-26T03:26:43.468Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">你還住永和嗎？</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:26:45" DateTime="2006-08-26T03:26:45.265Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">尊重, 有時他會注意到這點, 但有時又覺得被踐踏的很嚴重</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:26:51" DateTime="2006-08-26T03:26:51.812Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">我現在搬到汐止了</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:26:57" DateTime="2006-08-26T03:26:57.421Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">哦</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:27:08" DateTime="2006-08-26T03:27:08.234Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我真的一點都不知道</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:27:19" DateTime="2006-08-26T03:27:19.453Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">都已經幾個月了 剛知道</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:27:32" DateTime="2006-08-26T03:27:32.484Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">我以為喬老師會告訴你</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:27:43" DateTime="2006-08-26T03:27:43.265Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">他沒說</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:28:03" DateTime="2006-08-26T03:28:03.859Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">連昭仁的是也是洋大人前幾天無意中提的</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:28:09" DateTime="2006-08-26T03:28:09.640Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我才知道</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:28:20" DateTime="2006-08-26T03:28:20.265Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">所以也一並提到我了?</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:28:28" DateTime="2006-08-26T03:28:28.109Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">沒有</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:28:47" DateTime="2006-08-26T03:28:47.312Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">郭歌剛跟我提的 問我知道沒</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:29:02" DateTime="2006-08-26T03:29:02.812Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">楊教授絕口不提我的事情喔...</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:29:13" DateTime="2006-08-26T03:29:13.406Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">可見他應該對我很不滿了</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:29:28" DateTime="2006-08-26T03:29:28.562Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">恩</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:29:42" DateTime="2006-08-26T03:29:42.312Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">那威成的工作呢</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:30:08" DateTime="2006-08-26T03:30:08.125Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">只剩他一人了 不曉得可以撐多久</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:30:16" DateTime="2006-08-26T03:30:16.562Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">他現在有以前科榮的嘉聰在幫他</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:30:25" DateTime="2006-08-26T03:30:25.171Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">恩</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:30:41" DateTime="2006-08-26T03:30:41.593Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">世事多變 人事已非</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:30:51" DateTime="2006-08-26T03:30:51.015Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">恩...</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:30:57" DateTime="2006-08-26T03:30:57.937Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">沒有什麼事情是永遠的</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:31:04" DateTime="2006-08-26T03:31:04.828Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">你今天放假？</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:31:12" DateTime="2006-08-26T03:31:12.031Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">對阿</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:31:12" DateTime="2006-08-26T03:31:12.453Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">你薪水多少？</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:31:17" DateTime="2006-08-26T03:31:17.875Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">週休二日</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:31:26" DateTime="2006-08-26T03:31:26.546Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">我喔...</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:31:33" DateTime="2006-08-26T03:31:33.546Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">3.5, 不敢要求太高</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:31:47" DateTime="2006-08-26T03:31:47.328Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">恩</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:31:55" DateTime="2006-08-26T03:31:55.937Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">以前多少？</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:32:09" DateTime="2006-08-26T03:32:09.484Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">現在是寫 FIRMWARE, 很多東西都重新學, 所以沒要求太多</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:32:36" DateTime="2006-08-26T03:32:36.562Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">想換工作嗎</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:32:39" DateTime="2006-08-26T03:32:39.718Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">以前也是, 搬到台北之後多了5000, 三個月後就 BYE BYE 了</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:32:51" DateTime="2006-08-26T03:32:51.953Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">換工作? 換掉現在的嗎?</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:33:06" DateTime="2006-08-26T03:33:06.531Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">3.5 在台北不好混</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:33:09" DateTime="2006-08-26T03:33:09.578Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">恩</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:33:37" DateTime="2006-08-26T03:33:37.984Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">其實我有再找了, 嘗試過後才知道寫 firmware 興趣不是很大</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:34:13" DateTime="2006-08-26T03:34:13.843Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">想找哪方面工作</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:34:31" DateTime="2006-08-26T03:34:31.171Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">已 software 為主吧</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:34:58" DateTime="2006-08-26T03:34:58.781Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">來花蓮玩玩吧</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:35:22" DateTime="2006-08-26T03:35:22.734Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">笛吟也在花蓮</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:35:23" DateTime="2006-08-26T03:35:23.000Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">可以啊</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:35:32" DateTime="2006-08-26T03:35:32.812Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">改天找昭仁一起去</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:35:42" DateTime="2006-08-26T03:35:42.578Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">找他一起吃飯 出去玩</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:35:48" DateTime="2006-08-26T03:35:48.453Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">恩</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:35:54" DateTime="2006-08-26T03:35:54.828Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">他最近心情不太好, 要想辦法拖他出去散散心</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:36:01" DateTime="2006-08-26T03:36:01.750Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">都可以睡我家 跟狗狗完</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:36:25" DateTime="2006-08-26T03:36:25.781Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">恩</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:36:29" DateTime="2006-08-26T03:36:29.921Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">他比較麻煩 要帶家人來</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:36:38" DateTime="2006-08-26T03:36:38.515Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">你比較機動</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:36:55" DateTime="2006-08-26T03:36:55.109Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">孤家寡人一個 :D</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:36:56" DateTime="2006-08-26T03:36:56.484Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">也是...全家人就是我一個人</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:37:15" DateTime="2006-08-26T03:37:15.015Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">那下午來</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:37:20" DateTime="2006-08-26T03:37:20.437Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:37:30" DateTime="2006-08-26T03:37:30.125Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">火車很快</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:37:36" DateTime="2006-08-26T03:37:36.078Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">今天喔</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:37:45" DateTime="2006-08-26T03:37:45.250Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">:P</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:37:45" DateTime="2006-08-26T03:37:45.843Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">今天晚上要去漁人碼頭</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:37:51" DateTime="2006-08-26T03:37:51.421Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">看演唱會!</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:37:56" DateTime="2006-08-26T03:37:56.062Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">恩</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:38:01" DateTime="2006-08-26T03:38:01.328Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">自己嗎？</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:38:09" DateTime="2006-08-26T03:38:09.437Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">對阿</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:38:31" DateTime="2006-08-26T03:38:31.390Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">有根笛吟聯絡嗎</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:38:40" DateTime="2006-08-26T03:38:40.656Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">沒有</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:38:52" DateTime="2006-08-26T03:38:52.859Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">可以跟他聯絡</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:39:06" DateTime="2006-08-26T03:39:06.796Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">等你來時再找他來</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:39:07" DateTime="2006-08-26T03:39:07.265Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">聽說她要調到台北喔</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:39:16" DateTime="2006-08-26T03:39:16.812Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">他住的離我很近 </Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:39:25" DateTime="2006-08-26T03:39:25.437Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">調不走</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:39:25" DateTime="2006-08-26T03:39:25.656Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">喔</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:39:28" DateTime="2006-08-26T03:39:28.812Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">她生日剛過</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:39:39" DateTime="2006-08-26T03:39:39.265Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">只能留在花蓮</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:39:44" DateTime="2006-08-26T03:39:44.796Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">恩</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:40:07" DateTime="2006-08-26T03:40:07.046Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">我生日也剛過</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:40:22" DateTime="2006-08-26T03:40:22.875Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">你們同一天</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:40:29" DateTime="2006-08-26T03:40:29.406Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o)</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:40:30" DateTime="2006-08-26T03:40:30.625Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">對阿</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:40:34" DateTime="2006-08-26T03:40:34.890Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">呵呵</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:41:01" DateTime="2006-08-26T03:41:01.265Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">她最近應該還好吧</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:41:11" DateTime="2006-08-26T03:41:11.359Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">還是沒男友</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:41:26" DateTime="2006-08-26T03:41:26.656Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">不是聽說之前交了一個</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:41:58" DateTime="2006-08-26T03:41:58.296Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我沒聽說</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:42:21" DateTime="2006-08-26T03:42:21.578Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">那下星期五找昭仁一起來</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:42:26" DateTime="2006-08-26T03:42:26.875Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我還沒開學</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:42:42" DateTime="2006-08-26T03:42:42.890Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">好好聊聊</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:42:47" DateTime="2006-08-26T03:42:47.265Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">恩, 這樣就有幾天的時間可以說服他了</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:43:06" DateTime="2006-08-26T03:43:06.203Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">除了找他吃飯之外, 找他出去逛他都不大願意</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:43:14" DateTime="2006-08-26T03:43:14.578Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我等等跟他提</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:43:21" DateTime="2006-08-26T03:43:21.937Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">恩</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:43:22" DateTime="2006-08-26T03:43:22.546Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">他為何心情不好</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:43:34" DateTime="2006-08-26T03:43:34.343Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">跟工作有關係嗎？</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:43:37" DateTime="2006-08-26T03:43:37.578Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">應該是跟老婆吵架吧</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:43:44" DateTime="2006-08-26T03:43:44.671Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">吵什麼就是不肯提</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:43:58" DateTime="2006-08-26T03:43:58.984Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">恩</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:44:57" DateTime="2006-08-26T03:44:57.171Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">那我幫你約笛吟</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:45:19" DateTime="2006-08-26T03:45:19.343Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">幫我@@</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:45:48" DateTime="2006-08-26T03:45:48.671Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">就是老朋友而已啦, 幫我這一點就免了啦</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:46:00" DateTime="2006-08-26T03:46:00.937Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">以後我有些東西可以麻煩你跟昭仁</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:46:27" DateTime="2006-08-26T03:46:27.984Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">我OK阿, 昭仁就得問問他本人了</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:47:12" DateTime="2006-08-26T03:47:12.187Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">我現在工作對我沒什麼束縛, 下班之後都無所事事, 已經打算要去接案來賺外快了</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:47:44" DateTime="2006-08-26T03:47:44.984Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">那接我的case</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:47:48" DateTime="2006-08-26T03:47:48.625Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:48:15" DateTime="2006-08-26T03:48:15.359Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">可以啊</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:48:39" DateTime="2006-08-26T03:48:39.312Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">那下星期五來可以好好談</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:48:43" DateTime="2006-08-26T03:48:43.218Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">我自己的計劃是如果接案能夠順利, 以後乾脆就當 soho 好了</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:49:07" DateTime="2006-08-26T03:49:07.968Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">不用受上下班約束, 想去哪邊過日子也都很自由</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:49:13" DateTime="2006-08-26T03:49:13.343Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">恩</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:49:23" DateTime="2006-08-26T03:49:23.734Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">那就接我case好了</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:49:32" DateTime="2006-08-26T03:49:32.796Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:49:46" DateTime="2006-08-26T03:49:46.015Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">要看過內容之後才知道有沒有本事接</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:50:21" DateTime="2006-08-26T03:50:21.875Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">對你來說太簡單了</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:50:37" DateTime="2006-08-26T03:50:37.093Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">喔!</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:51:58" DateTime="2006-08-26T03:51:58.156Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">突然想到, 我現在住的地方離欣亞好像不遠</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:52:12" DateTime="2006-08-26T03:52:12.781Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">恩 都在汐止</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:53:13" DateTime="2006-08-26T03:53:13.953Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">他地址是77號, 我是228, 77號應該是遠東大樓吧</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:54:15" DateTime="2006-08-26T03:54:15.343Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:54:21" DateTime="2006-08-26T03:54:21.562Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我剛問昭仁</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:54:29" DateTime="2006-08-26T03:54:29.875Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">他要問太座</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:54:44" DateTime="2006-08-26T03:54:44.875Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">你再說服他</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:54:49" DateTime="2006-08-26T03:54:49.812Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">恩</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:55:05" DateTime="2006-08-26T03:55:05.984Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">不然直接去找他老婆說也行</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:55:09" DateTime="2006-08-26T03:55:09.125Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">如果順利 星期五一起來 星期天回去</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:57:23" DateTime="2006-08-26T03:57:23.265Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">恩</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:57:30" DateTime="2006-08-26T03:57:30.515Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">坐火車比較輕鬆</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:57:54" DateTime="2006-08-26T03:57:54.687Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">恩 火車很快</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:58:23" DateTime="2006-08-26T03:58:23.890Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">最近比較手頭比較緊, 不然我比較想坐飛機</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:58:33" DateTime="2006-08-26T03:58:33.453Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">哈哈, 玩過頭了</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:59:41" DateTime="2006-08-26T03:59:41.781Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o).......  .......  ....  </Text>
+	</Message>
+	<Message Date="2006/8/26" Time="上午 11:59:55" DateTime="2006-08-26T03:59:55.890Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">不過, 好久沒這麼自在了</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:00:27" DateTime="2006-08-26T04:00:27.343Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">恩 離開基金會後心情都不一樣</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:00:29" DateTime="2006-08-26T04:00:29.734Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">老實說, 離開南科之後一直都覺得不是很自在, 尤其最後在台北的那一段時間</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:00:51" DateTime="2006-08-26T04:00:51.406Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">你有skype嗎？</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:01:03" DateTime="2006-08-26T04:01:03.640Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">好像沒安裝</Text>
+	</Message>
+	<Invitation Date="2006/8/26" Time="下午 12:01:25" DateTime="2006-08-26T04:01:25.375Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<Application>電腦通話</Application>
+		<Text Style="color:#545454; ">人在花蓮..... 想要與您通話。
+回應 (Alt+C)	 拒絕 (Alt+D)</Text>
+	</Invitation>
+	<Message Date="2006/8/26" Time="下午 12:01:34" DateTime="2006-08-26T04:01:34.468Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">用語因</Text>
+	</Message>
+	<InvitationResponse Date="2006/8/26" Time="下午 12:01:38" DateTime="2006-08-26T04:01:38.343Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<Application>電腦通話</Application>
+		<Text Style="color:#800000; ">您已拒絕 人在花蓮..... 的通話要求。</Text>
+	</InvitationResponse>
+	<Message Date="2006/8/26" Time="下午 12:01:46" DateTime="2006-08-26T04:01:46.406Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">我這台電腦沒有mic</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:01:50" DateTime="2006-08-26T04:01:50.734Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">ok..</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:02:01" DateTime="2006-08-26T04:02:01.531Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">等等...開另一台</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:02:08" DateTime="2006-08-26T04:02:08.046Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我離開後 心情都不一樣</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:02:26" DateTime="2006-08-26T04:02:26.859Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">變的很開心 沒有心理負擔</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:02:45" DateTime="2006-08-26T04:02:45.468Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">早該如此了 工作並不是生活全部</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:02:55" DateTime="2006-08-26T04:02:55.000Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">我也差不多是這樣</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:03:17" DateTime="2006-08-26T04:03:17.718Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">等你換電腦 用語因</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:03:22" DateTime="2006-08-26T04:03:22.406Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">之前下班之後回到家就只想睡覺, 假日出去玩還隨時要擔心手機響</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:04:16" DateTime="2006-08-26T04:04:16.984Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">恩</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:05:01" DateTime="2006-08-26T04:05:01.843Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">雖然也是有壞處啦, 後來才發現以前被保護的很好</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:05:41" DateTime="2006-08-26T04:05:41.937Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">我的 skype : yushuhsiao</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:07:19" DateTime="2006-08-26T04:07:19.734Z" SessionID="21">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">已經加入了</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:07:28" DateTime="2006-08-26T04:07:28.890Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">嗯嗯</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:07:50" DateTime="2006-08-26T04:07:50.718Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">筆記型最近剛重灌, 系統幾乎都是空的</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:08:01" DateTime="2006-08-26T04:08:01.234Z" SessionID="21">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">反正上班也不用帶</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:18:23" DateTime="2006-08-26T04:18:23.046Z" SessionID="22">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">抱歉, 那台電腦的網路怪怪的, 一直斷線</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:19:36" DateTime="2006-08-26T04:19:36.406Z" SessionID="22">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o)</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:19:45" DateTime="2006-08-26T04:19:45.078Z" SessionID="22">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">那台電腦的網路怪怪的, 一直斷線</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:19:52" DateTime="2006-08-26T04:19:52.906Z" SessionID="22">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">skype 不通</Text>
+	</Message>
+	<Message Date="2006/8/26" Time="下午 12:20:07" DateTime="2006-08-26T04:20:07.718Z" SessionID="22">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">沒關係</Text>
+	</Message>
+	<Message Date="2006/8/28" Time="下午 12:57:36" DateTime="2006-08-28T04:57:36.156Z" SessionID="23">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">:-O</Text>
+	</Message>
+	<Message Date="2006/8/28" Time="下午 12:58:32" DateTime="2006-08-28T04:58:32.328Z" SessionID="23">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">?</Text>
+	</Message>
+	<Message Date="2006/8/28" Time="下午 12:59:11" DateTime="2006-08-28T04:59:11.203Z" SessionID="23">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">星期五我有客人要來 延到下星期五?</Text>
+	</Message>
+	<Message Date="2006/8/28" Time="下午 01:00:33" DateTime="2006-08-28T05:00:33.437Z" SessionID="23">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">那再敲時間好了</Text>
+	</Message>
+	<Message Date="2006/8/28" Time="下午 01:00:50" DateTime="2006-08-28T05:00:50.625Z" SessionID="23">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/9/7" Time="下午 09:06:05" DateTime="2006-09-07T13:06:05.671Z" SessionID="24">
+		<From>
+			<User FriendlyName="."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">HI</Text>
+	</Message>
+	<Message Date="2006/9/7" Time="下午 09:06:13" DateTime="2006-09-07T13:06:13.953Z" SessionID="24">
+		<From>
+			<User FriendlyName="."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">明天小弟不能去花蓮了</Text>
+	</Message>
+	<Message Date="2006/9/7" Time="下午 09:06:14" DateTime="2006-09-07T13:06:14.015Z" SessionID="24">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="."/>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">恩?</Text>
+	</Message>
+	<Message Date="2006/9/7" Time="下午 09:06:16" DateTime="2006-09-07T13:06:16.671Z" SessionID="24">
+		<From>
+			<User FriendlyName="."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">我要去高雄</Text>
+	</Message>
+	<Message Date="2006/9/7" Time="下午 09:06:28" DateTime="2006-09-07T13:06:28.703Z" SessionID="24">
+		<From>
+			<User FriendlyName="."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">為了我那生氣不爽的老婆</Text>
+	</Message>
+	<Message Date="2006/9/7" Time="下午 09:06:35" DateTime="2006-09-07T13:06:35.218Z" SessionID="24">
+		<From>
+			<User FriendlyName="."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">去高雄</Text>
+	</Message>
+	<Message Date="2006/9/7" Time="下午 09:06:36" DateTime="2006-09-07T13:06:36.937Z" SessionID="24">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="."/>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">喔</Text>
+	</Message>
+	<Message Date="2006/9/7" Time="下午 09:06:43" DateTime="2006-09-07T13:06:43.093Z" SessionID="24">
+		<From>
+			<User FriendlyName="."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">所以各位大哥</Text>
+	</Message>
+	<Message Date="2006/9/7" Time="下午 09:06:52" DateTime="2006-09-07T13:06:52.828Z" SessionID="24">
+		<From>
+			<User FriendlyName="."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">請盡量玩  連同我的份 好好的玩</Text>
+	</Message>
+	<Message Date="2006/9/7" Time="下午 09:06:57" DateTime="2006-09-07T13:06:57.703Z" SessionID="24">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="."/>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">明天禮拜五了喔</Text>
+	</Message>
+	<Message Date="2006/9/7" Time="下午 09:07:01" DateTime="2006-09-07T13:07:01.609Z" SessionID="24">
+		<From>
+			<User FriendlyName="."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">02//生氣的話打我吧</Text>
+	</Message>
+	<Message Date="2006/9/7" Time="下午 09:07:14" DateTime="2006-09-07T13:07:14.875Z" SessionID="24">
+		<From>
+			<User FriendlyName="."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">-阿男奏-或者是你想自己垂牆壁也行</Text>
+	</Message>
+	<Message Date="2006/9/7" Time="下午 09:08:58" DateTime="2006-09-07T13:08:58.953Z" SessionID="24">
+		<From>
+			<User FriendlyName="."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">有任何問題</Text>
+	</Message>
+	<Message Date="2006/9/7" Time="下午 09:09:09" DateTime="2006-09-07T13:09:09.312Z" SessionID="24">
+		<From>
+			<User FriendlyName="."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">24hr 掛在線上的msn歡迎你的流言</Text>
+	</Message>
+	<Message Date="2006/9/7" Time="下午 09:09:32" DateTime="2006-09-07T13:09:32.812Z" SessionID="24">
+		<From>
+			<User FriendlyName="."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">嗚嗚嗚88了可愛的花蓮</Text>
+	</Message>
+	<Leave Date="2006/9/7" Time="下午 09:09:35" DateTime="2006-09-07T13:09:35.328Z" SessionID="24">
+		<User FriendlyName="."/>
+		<Text Style="color:#800000; ">. 離開對話。</Text>
+	</Leave>
+	<Message Date="2006/9/8" Time="下午 07:33:38" DateTime="2006-09-08T11:33:38.197Z" SessionID="25">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/9/8" Time="下午 07:33:50" DateTime="2006-09-08T11:33:50.619Z" SessionID="25">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">笛吟現在在我家</Text>
+	</Message>
+	<Message Date="2006/9/8" Time="下午 07:34:00" DateTime="2006-09-08T11:34:00.869Z" SessionID="25">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">要來嗎？</Text>
+	</Message>
+	<Message Date="2006/9/8" Time="下午 07:35:11" DateTime="2006-09-08T11:35:11.134Z" SessionID="25">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">昭人不去了, 我等一下要睡衣下, 搭凌晨的火車</Text>
+	</Message>
+	<Message Date="2006/9/8" Time="下午 07:52:27" DateTime="2006-09-08T11:52:27.431Z" SessionID="26">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/9/8" Time="下午 07:53:17" DateTime="2006-09-08T11:53:17.916Z" SessionID="26">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">明晚跟笛吟一起吃飯</Text>
+	</Message>
+	<Message Date="2006/9/8" Time="下午 07:53:28" DateTime="2006-09-08T11:53:28.416Z" SessionID="26">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">:D 已經約好了</Text>
+	</Message>
+	<Message Date="2006/9/9" Time="上午 08:50:03" DateTime="2006-09-09T00:50:03.531Z" SessionID="27">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">8-)</Text>
+	</Message>
+	<Message Date="2006/9/9" Time="上午 10:54:39" DateTime="2006-09-09T02:54:39.203Z" SessionID="28">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o)</Text>
+	</Message>
+	<Message Date="2006/9/9" Time="下午 02:06:30" DateTime="2006-09-09T06:06:30.578Z" SessionID="29">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">8-)</Text>
+	</Message>
+	<Message Date="2006/9/27" Time="上午 12:02:06" DateTime="2006-09-26T16:02:06.796Z" SessionID="30">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o),..............</Text>
+	</Message>
+	<Message Date="2006/9/27" Time="上午 12:02:59" DateTime="2006-09-26T16:02:59.750Z" SessionID="30">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">嗯?</Text>
+	</Message>
+	<Message Date="2006/9/27" Time="上午 12:03:09" DateTime="2006-09-26T16:03:09.156Z" SessionID="30">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">8-)</Text>
+	</Message>
+	<Message Date="2006/9/27" Time="上午 12:03:29" DateTime="2006-09-26T16:03:29.046Z" SessionID="30">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">可以開工了嗎？   :D</Text>
+	</Message>
+	<Message Date="2006/9/27" Time="上午 12:03:50" DateTime="2006-09-26T16:03:50.109Z" SessionID="30">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">嗯...要做什麼都還不知道呢~</Text>
+	</Message>
+	<Message Date="2006/9/27" Time="上午 12:04:06" DateTime="2006-09-26T16:04:06.515Z" SessionID="30">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)....</Text>
+	</Message>
+	<Message Date="2006/9/27" Time="上午 12:04:34" DateTime="2006-09-26T16:04:34.484Z" SessionID="30">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我畫好規格 再跟你討論</Text>
+	</Message>
+	<Message Date="2006/9/27" Time="上午 12:04:40" DateTime="2006-09-26T16:04:40.968Z" SessionID="30">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">嗯</Text>
+	</Message>
+	<Message Date="2006/9/27" Time="上午 12:04:47" DateTime="2006-09-26T16:04:47.140Z" SessionID="30">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/9/27" Time="上午 12:05:12" DateTime="2006-09-26T16:05:12.312Z" SessionID="30">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">有必要的時候我在過去花蓮當面討論</Text>
+	</Message>
+	<Message Date="2006/9/27" Time="上午 12:05:25" DateTime="2006-09-26T16:05:25.765Z" SessionID="30">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">:)ok..</Text>
+	</Message>
+	<Message Date="2006/9/28" Time="下午 03:53:47" DateTime="2006-09-28T07:53:47.921Z" SessionID="31">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">^o)...........</Text>
+	</Message>
+	<Message Date="2006/9/28" Time="下午 03:55:50" DateTime="2006-09-28T07:55:50.015Z" SessionID="31">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#0000ff; ">我再找新工作, 104 的履歷上面, 推薦人的欄位上可以填你嗎?</Text>
+	</Message>
+	<Message Date="2006/11/8" Time="下午 01:47:05" DateTime="2006-11-08T05:47:05.331Z" SessionID="32">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/11/17" Time="下午 01:59:52" DateTime="2006-11-17T05:59:52.845Z" SessionID="33">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/11/17" Time="下午 06:25:45" DateTime="2006-11-17T10:25:45.267Z" SessionID="33">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o)</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:42:12" DateTime="2006-11-17T22:42:12.204Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o)</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:42:17" DateTime="2006-11-17T22:42:17.532Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o)^o)^o)^o)^o)^o)^o)^o)^o)^o)^o)^o)^o)^o)^o)^o)^o)</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:45:05" DateTime="2006-11-17T22:45:05.423Z" SessionID="34">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">早</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:45:20" DateTime="2006-11-17T22:45:20.610Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:45:34" DateTime="2006-11-17T22:45:34.516Z" SessionID="34">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">昨天找我有事？</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:45:47" DateTime="2006-11-17T22:45:47.438Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:45:55" DateTime="2006-11-17T22:45:55.063Z" SessionID="34">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">怎麼了?</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:46:10" DateTime="2006-11-17T22:46:10.282Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">工作換了沒</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:46:25" DateTime="2006-11-17T22:46:25.751Z" SessionID="34">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">換了</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:46:32" DateTime="2006-11-17T22:46:32.969Z" SessionID="34">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">舊工作離職了</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:46:43" DateTime="2006-11-17T22:46:43.141Z" SessionID="34">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">新工作下禮拜一到任</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:46:50" DateTime="2006-11-17T22:46:50.969Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">哦</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:46:59" DateTime="2006-11-17T22:46:59.798Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">哪方面工作</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:47:28" DateTime="2006-11-17T22:47:28.329Z" SessionID="34">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">純軟體的</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:47:36" DateTime="2006-11-17T22:47:36.798Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">哪家</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:47:44" DateTime="2006-11-17T22:47:44.173Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">用skype聊</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:47:45" DateTime="2006-11-17T22:47:45.173Z" SessionID="34">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">www.octon.net</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:48:37" DateTime="2006-11-17T22:48:37.391Z" SessionID="34">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">正在開機中...</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:48:44" DateTime="2006-11-17T22:48:44.735Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Invitation Date="2006/11/18" Time="上午 06:54:11" DateTime="2006-11-17T22:54:11.423Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<Application>語音對話</Application>
+		<Text Style="color:#545454; ">人在花蓮..... 邀請您啟動語音對話，您要接受 (Alt+C) 或拒絕 (Alt+D) 邀請嗎?</Text>
+	</Invitation>
+	<InvitationResponse Date="2006/11/18" Time="上午 06:54:11" DateTime="2006-11-17T22:54:11.751Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<Application>語音對話</Application>
+		<Text Style="color:#800000; ">人在花蓮..... 已經取消啟動語音對話的邀請。</Text>
+	</InvitationResponse>
+	<Invitation Date="2006/11/18" Time="上午 06:54:11" DateTime="2006-11-17T22:54:11.782Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<Application>語音對話</Application>
+		<Text Style="color:#545454; ">人在花蓮..... 邀請您啟動語音對話，您要接受 (Alt+C) 或拒絕 (Alt+D) 邀請嗎?</Text>
+	</Invitation>
+	<Message Date="2006/11/18" Time="上午 06:54:51" DateTime="2006-11-17T22:54:51.751Z" SessionID="34">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">這台電腦沒麥克風</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:54:56" DateTime="2006-11-17T22:54:56.891Z" SessionID="34">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">筆記型的才有</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 06:56:54" DateTime="2006-11-17T22:56:54.813Z" SessionID="34">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">C#</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 07:24:31" DateTime="2006-11-17T23:24:31.954Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">http://www.nhlue.edu.tw/~spef/ch/teachers/sch/</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 09:28:11" DateTime="2006-11-18T01:28:11.313Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">8-)</Text>
+	</Message>
+	<InvitationResponse Date="2006/11/18" Time="上午 09:39:04" DateTime="2006-11-18T01:39:04.657Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<Application>
+		</Application>
+		<Text>人在花蓮..... 傳送「淘氣鬼臉」動畫快遞</Text>
+	</InvitationResponse>
+	<Message Date="2006/11/18" Time="上午 09:57:07" DateTime="2006-11-18T01:57:07.391Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o)^o)^o)^o)^o)^o)^o)^o)^o)^o)^o)^o)^o)^o)^o)^o)</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 11:02:24" DateTime="2006-11-18T03:02:24.813Z" SessionID="34">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="上午 11:51:46" DateTime="2006-11-18T03:51:46.907Z" SessionID="34">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">剛剛不在...</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="下午 05:18:51" DateTime="2006-11-18T09:18:51.063Z" SessionID="35">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/11/18" Time="下午 05:19:24" DateTime="2006-11-18T09:19:24.641Z" SessionID="35">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o)</Text>
+	</Message>
+	<Message Date="2006/11/19" Time="下午 06:22:41" DateTime="2006-11-19T10:22:41.860Z" SessionID="36">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o)</Text>
+	</Message>
+	<Message Date="2006/11/19" Time="下午 06:22:57" DateTime="2006-11-19T10:22:57.454Z" SessionID="36">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">嗯?</Text>
+	</Message>
+	<Invitation Date="2006/11/19" Time="下午 06:23:19" DateTime="2006-11-19T10:23:19.219Z" SessionID="36">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<Application>語音對話</Application>
+		<Text Style="color:#545454; ">人在花蓮..... 邀請您啟動語音對話，您要接受 (Alt+C) 或拒絕 (Alt+D) 邀請嗎?</Text>
+	</Invitation>
+	<Message Date="2006/11/19" Time="下午 06:23:48" DateTime="2006-11-19T10:23:48.219Z" SessionID="36">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">桌上型的沒mic</Text>
+	</Message>
+	<InvitationResponse Date="2006/11/19" Time="下午 06:24:13" DateTime="2006-11-19T10:24:13.673Z" SessionID="36">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<Application>語音對話</Application>
+		<Text Style="color:#800000; ">人在花蓮..... 已經取消啟動語音對話的邀請。</Text>
+	</InvitationResponse>
+	<Message Date="2006/11/19" Time="下午 06:27:05" DateTime="2006-11-19T10:27:05.001Z" SessionID="36">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">那台網路斷掉...</Text>
+	</Message>
+	<Message Date="2006/11/19" Time="下午 06:27:43" DateTime="2006-11-19T10:27:43.821Z" SessionID="36">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text>^o)</Text>
+	</Message>
+	<Message Date="2006/11/23" Time="下午 06:14:46" DateTime="2006-11-23T10:14:46.298Z" SessionID="37">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o)</Text>
+	</Message>
+	<Message Date="2006/11/23" Time="下午 07:07:17" DateTime="2006-11-23T11:07:17.688Z" SessionID="37">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">嗯？</Text>
+	</Message>
+	<Message Date="2006/11/23" Time="下午 07:07:36" DateTime="2006-11-23T11:07:36.360Z" SessionID="37">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o)</Text>
+	</Message>
+	<Message Date="2006/11/23" Time="下午 07:07:49" DateTime="2006-11-23T11:07:49.079Z" SessionID="37">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">明天要過去簽約</Text>
+	</Message>
+	<Message Date="2006/11/23" Time="下午 07:08:05" DateTime="2006-11-23T11:08:05.048Z" SessionID="37">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">用skype</Text>
+	</Message>
+	<Message Date="2006/11/23" Time="下午 07:08:36" DateTime="2006-11-23T11:08:36.391Z" SessionID="37">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">開電腦...</Text>
+	</Message>
+	<Invitation Date="2006/11/29" Time="下午 02:00:37" DateTime="2006-11-29T06:00:37.921Z" SessionID="38">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<File>4.預期完成之工作項目及成果.doc</File>
+		<Text Style="color:#545454; ">人在花蓮..... 傳送檔案 4.預期完成之工作項目及成果.doc</Text>
+	</Invitation>
+	<Invitation Date="2006/11/29" Time="下午 02:00:37" DateTime="2006-11-29T06:00:37.941Z" SessionID="38">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<File>2.研究計畫之背景及目的.doc</File>
+		<Text Style="color:#545454; ">人在花蓮..... 傳送檔案 2.研究計畫之背景及目的.doc</Text>
+	</Invitation>
+	<Invitation Date="2006/11/29" Time="下午 02:00:37" DateTime="2006-11-29T06:00:37.951Z" SessionID="38">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<File>3.研究方法、進行步驟及執行進度.doc</File>
+		<Text Style="color:#545454; ">人在花蓮..... 傳送檔案 3.研究方法、進行步驟及執行進度.doc</Text>
+	</Invitation>
+	<InvitationResponse Date="2006/11/29" Time="下午 02:01:16" DateTime="2006-11-29T06:01:16.827Z" SessionID="38">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\4.預期完成之工作項目及成果.doc</File>
+		<Text Style="color:#545454; ">您已經成功地從 人在花蓮..... 收到 C:\Documents and Settings\Administrator\桌面\4.預期完成之工作項目及成果.doc。</Text>
+	</InvitationResponse>
+	<InvitationResponse Date="2006/11/29" Time="下午 02:01:18" DateTime="2006-11-29T06:01:18.509Z" SessionID="38">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\2.研究計畫之背景及目的.doc</File>
+		<Text Style="color:#545454; ">您已經成功地從 人在花蓮..... 收到 C:\Documents and Settings\Administrator\桌面\2.研究計畫之背景及目的.doc。</Text>
+	</InvitationResponse>
+	<InvitationResponse Date="2006/11/29" Time="下午 02:01:20" DateTime="2006-11-29T06:01:20.642Z" SessionID="38">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\3.研究方法、進行步驟及執行進度.doc</File>
+		<Text Style="color:#545454; ">您已經成功地從 人在花蓮..... 收到 C:\Documents and Settings\Administrator\桌面\3.研究方法、進行步驟及執行進度.doc。</Text>
+	</InvitationResponse>
+	<Invitation Date="2006/11/29" Time="下午 02:03:24" DateTime="2006-11-29T06:03:24.891Z" SessionID="38">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<File>HMZ95-C012-1主要研究成果.pdf</File>
+		<Text Style="color:#545454; ">人在花蓮..... 傳送檔案 HMZ95-C012-1主要研究成果.pdf</Text>
+	</Invitation>
+	<Invitation Date="2006/11/29" Time="下午 02:03:24" DateTime="2006-11-29T06:03:24.921Z" SessionID="38">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<File>HMZ95-C012-2主要研究成果.pdf</File>
+		<Text Style="color:#545454; ">人在花蓮..... 傳送檔案 HMZ95-C012-2主要研究成果.pdf</Text>
+	</Invitation>
+	<InvitationResponse Date="2006/11/29" Time="下午 02:03:29" DateTime="2006-11-29T06:03:29.998Z" SessionID="38">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\HMZ95-C012-1主要研究成果.pdf</File>
+		<Text Style="color:#545454; ">您已經成功地從 人在花蓮..... 收到 C:\Documents and Settings\Administrator\桌面\HMZ95-C012-1主要研究成果.pdf。</Text>
+	</InvitationResponse>
+	<InvitationResponse Date="2006/11/29" Time="下午 02:03:33" DateTime="2006-11-29T06:03:33.964Z" SessionID="38">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\HMZ95-C012-2主要研究成果.pdf</File>
+		<Text Style="color:#545454; ">您已經成功地從 人在花蓮..... 收到 C:\Documents and Settings\Administrator\桌面\HMZ95-C012-2主要研究成果.pdf。</Text>
+	</InvitationResponse>
+	<Invitation Date="2006/11/29" Time="下午 02:41:02" DateTime="2006-11-29T06:41:02.437Z" SessionID="38">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<File>國科會.rar</File>
+		<Text Style="color:#545454; ">人在花蓮..... 傳送檔案 國科會.rar</Text>
+	</Invitation>
+	<InvitationResponse Date="2006/11/29" Time="下午 02:41:34" DateTime="2006-11-29T06:41:34.043Z" SessionID="38">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<File>C:\Documents and Settings\Administrator\桌面\國科會.rar</File>
+		<Text Style="color:#545454; ">您已經成功地從 人在花蓮..... 收到 C:\Documents and Settings\Administrator\桌面\國科會.rar。</Text>
+	</InvitationResponse>
+	<Message Date="2006/11/30" Time="上午 09:36:59" DateTime="2006-11-30T01:36:59.912Z" SessionID="39">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/11/30" Time="上午 09:37:14" DateTime="2006-11-30T01:37:14.643Z" SessionID="39">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">早 你又少一天了 哈</Text>
+	</Message>
+	<Message Date="2006/11/30" Time="上午 09:37:20" DateTime="2006-11-30T01:37:20.061Z" SessionID="39">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">= =</Text>
+	</Message>
+	<Message Date="2006/11/30" Time="上午 09:38:42" DateTime="2006-11-30T01:38:42.209Z" SessionID="39">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">好好加油</Text>
+	</Message>
+	<Message Date="2006/11/30" Time="上午 09:38:50" DateTime="2006-11-30T01:38:50.291Z" SessionID="39">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">恩</Text>
+	</Message>
+	<Message Date="2006/11/30" Time="上午 09:38:55" DateTime="2006-11-30T01:38:55.518Z" SessionID="39">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">我下午有課才去學校</Text>
+	</Message>
+	<Message Date="2006/11/30" Time="上午 09:39:02" DateTime="2006-11-30T01:39:02.488Z" SessionID="39">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">了解</Text>
+	</Message>
+	<Message Date="2006/11/30" Time="上午 09:39:11" DateTime="2006-11-30T01:39:11.962Z" SessionID="39">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">&lt;:o)</Text>
+	</Message>
+	<Message Date="2006/11/30" Time="上午 09:39:15" DateTime="2006-11-30T01:39:15.868Z" SessionID="39">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">等等要回家一下, 網路要來裝機</Text>
+	</Message>
+	<Message Date="2006/12/1" Time="上午 12:41:41" DateTime="2006-11-30T16:41:41.470Z" SessionID="40">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">8o| 還不睡？</Text>
+	</Message>
+	<Message Date="2006/12/1" Time="上午 12:41:57" DateTime="2006-11-30T16:41:57.954Z" SessionID="40">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">明天上班別遲到</Text>
+	</Message>
+	<Message Date="2006/12/1" Time="上午 12:42:03" DateTime="2006-11-30T16:42:03.302Z" SessionID="40">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">恩</Text>
+	</Message>
+	<Message Date="2006/12/1" Time="上午 12:42:04" DateTime="2006-11-30T16:42:04.884Z" SessionID="40">
+		<From>
+			<User FriendlyName="人在花蓮....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/12/1" Time="下午 04:57:15" DateTime="2006-12-01T08:57:15.968Z" SessionID="41">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">https://etds.ncl.edu.tw</Text>
+	</Message>
+	<Message Date="2006/12/1" Time="下午 04:57:33" DateTime="2006-12-01T08:57:33.023Z" SessionID="41">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">yushuhsiao</Text>
+	</Message>
+	<Message Date="2006/12/1" Time="下午 04:57:34" DateTime="2006-12-01T08:57:34.625Z" SessionID="41">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="人在花蓮....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">19780806</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:04:35" DateTime="2006-12-02T03:04:35.078Z" SessionID="42">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="威成在我家....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">你今天會過來學校嗎?</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:40:54" DateTime="2006-12-02T03:40:54.872Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">不會</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:41:07" DateTime="2006-12-02T03:41:07.360Z" SessionID="43">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="威成在我家....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">喔</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:41:28" DateTime="2006-12-02T03:41:28.110Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">今天休息</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:41:33" DateTime="2006-12-02T03:41:33.948Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">一起吃飯</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:41:37" DateTime="2006-12-02T03:41:37.653Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">別忘了</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:41:44" DateTime="2006-12-02T03:41:44.193Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">等楊老師</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:41:45" DateTime="2006-12-02T03:41:45.214Z" SessionID="43">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="威成在我家....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">喔...</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:41:49" DateTime="2006-12-02T03:41:49.701Z" SessionID="43">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="威成在我家....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">我現在在學校...</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:41:58" DateTime="2006-12-02T03:41:58.073Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:42:05" DateTime="2006-12-02T03:42:05.634Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">加油喔</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:42:25" DateTime="2006-12-02T03:42:25.983Z" SessionID="43">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="威成在我家....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">恩....現在要弄什麼東西?</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:42:52" DateTime="2006-12-02T03:42:52.611Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">滑鼠 鍵盤</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:43:02" DateTime="2006-12-02T03:43:02.886Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">昨天提的</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:43:07" DateTime="2006-12-02T03:43:07.733Z" SessionID="43">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="威成在我家....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">恩</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:43:15" DateTime="2006-12-02T03:43:15.354Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">還有51的掃瞄</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:43:19" DateTime="2006-12-02T03:43:19.740Z" SessionID="43">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="威成在我家....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">但是沒硬體</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:43:57" DateTime="2006-12-02T03:43:57.545Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">先設計 規劃</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:44:06" DateTime="2006-12-02T03:44:06.918Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">硬體我會安排</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:44:55" DateTime="2006-12-02T03:44:55.107Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">先來我家</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:44:56" DateTime="2006-12-02T03:44:56.820Z" SessionID="43">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="威成在我家....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">知道了</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:45:08" DateTime="2006-12-02T03:45:08.787Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">等等吃飯</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:45:14" DateTime="2006-12-02T03:45:14.385Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">等你</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:45:27" DateTime="2006-12-02T03:45:27.925Z" SessionID="43">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="威成在我家....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">現在去你家?</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:45:35" DateTime="2006-12-02T03:45:35.596Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:45:36" DateTime="2006-12-02T03:45:36.657Z" SessionID="43">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="威成在我家....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">那我先把電腦拿回家放</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:45:45" DateTime="2006-12-02T03:45:45.310Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">不用</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:45:50" DateTime="2006-12-02T03:45:50.607Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">拿來我家</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:45:54" DateTime="2006-12-02T03:45:54.212Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">直接</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:46:34" DateTime="2006-12-02T03:46:34.340Z" SessionID="43">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="威成在我家....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">恩</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:46:44" DateTime="2006-12-02T03:46:44.084Z" SessionID="43">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="威成在我家....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">那我現在收一下]</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:46:51" DateTime="2006-12-02T03:46:51.925Z" SessionID="43">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="威成在我家....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">下線...</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:46:52" DateTime="2006-12-02T03:46:52.306Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">等你</Text>
+	</Message>
+	<Message Date="2006/12/2" Time="上午 11:46:56" DateTime="2006-12-02T03:46:56.933Z" SessionID="43">
+		<From>
+			<User FriendlyName="威成在我家....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/12/4" Time="下午 04:14:23" DateTime="2006-12-04T08:14:23.331Z" SessionID="44">
+		<From>
+			<User FriendlyName="客人走了....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)加油</Text>
+	</Message>
+	<Message Date="2006/12/10" Time="下午 02:55:55" DateTime="2006-12-10T06:55:55.255Z" SessionID="45">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">:D</Text>
+	</Message>
+	<Message Date="2006/12/10" Time="下午 02:56:24" DateTime="2006-12-10T06:56:24.167Z" SessionID="45">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">嗯？</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:34:58" DateTime="2006-12-12T03:34:58.421Z" SessionID="46">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">電腦送修大約要花7~14天</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:35:19" DateTime="2006-12-12T03:35:19.453Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">:|</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:35:38" DateTime="2006-12-12T03:35:38.593Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">今天一定要完成還空</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:35:48" DateTime="2006-12-12T03:35:48.296Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">明天就要安裝了</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:36:36" DateTime="2006-12-12T03:36:36.843Z" SessionID="46">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">嗯</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:36:48" DateTime="2006-12-12T03:36:48.765Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">:D</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:36:53" DateTime="2006-12-12T03:36:53.390Z" SessionID="46">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">我用家裡的電腦做</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:37:05" DateTime="2006-12-12T03:37:05.484Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:37:25" DateTime="2006-12-12T03:37:25.031Z" SessionID="46">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">之後呢? 用學校那台電腦嗎?</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:37:58" DateTime="2006-12-12T03:37:58.500Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">用你notebook</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:38:15" DateTime="2006-12-12T03:38:15.515Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">等我計畫過 買一台給你用</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:38:18" DateTime="2006-12-12T03:38:18.078Z" SessionID="46">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">我是說 notebook 回來之前...</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:38:35" DateTime="2006-12-12T03:38:35.687Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">用家裡的電腦做
+</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:38:37" DateTime="2006-12-12T03:38:37.531Z" SessionID="46">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">那台可真合作, 今天給我搞罷工= =</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:38:47" DateTime="2006-12-12T03:38:47.015Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o)......</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:38:58" DateTime="2006-12-12T03:38:58.375Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">等忙完後把他拆了</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:39:14" DateTime="2006-12-12T03:39:14.875Z" SessionID="46">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">我是說評鑑完之後, 我還是暫時沒有 NOTEBOOK, 去學校就會閒置</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:39:29" DateTime="2006-12-12T03:39:29.968Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">你先在家忙</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:39:53" DateTime="2006-12-12T03:39:53.593Z" SessionID="46">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">我的想法之一是帶個硬碟裝在學校的電腦, 暫時用學校那台</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:40:05" DateTime="2006-12-12T03:40:05.937Z" SessionID="46">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">另一個想法是當soho</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:40:28" DateTime="2006-12-12T03:40:28.671Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">可以用學校的</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:40:37" DateTime="2006-12-12T03:40:37.437Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">先別想了</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:40:41" DateTime="2006-12-12T03:40:41.093Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">先完成</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:40:54" DateTime="2006-12-12T03:40:54.046Z" SessionID="46">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">剛剛在找可以轉接硬碟的東西, 發現以前男哥給我的一片 U3 還有兩個特殊開關</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:41:05" DateTime="2006-12-12T03:41:05.187Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">:D</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:41:10" DateTime="2006-12-12T03:41:10.687Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">別聊了</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:41:14" DateTime="2006-12-12T03:41:14.375Z" SessionID="46">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">你快忙</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="上午 11:41:15" DateTime="2006-12-12T03:41:15.312Z" SessionID="46">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">嗯</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:27:51" DateTime="2006-12-12T13:27:51.078Z" SessionID="47">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">^o)</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:28:18" DateTime="2006-12-12T13:28:18.328Z" SessionID="47">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">嗯?</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:28:31" DateTime="2006-12-12T13:28:31.156Z" SessionID="47">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">好了沒？</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:28:39" DateTime="2006-12-12T13:28:39.187Z" SessionID="47">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">還沒</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:28:55" DateTime="2006-12-12T13:28:55.359Z" SessionID="47">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">加油</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:29:02" DateTime="2006-12-12T13:29:02.046Z" SessionID="47">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">寫好了控制部份的</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:29:08" DateTime="2006-12-12T13:29:08.781Z" SessionID="47">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:29:25" DateTime="2006-12-12T13:29:25.875Z" SessionID="47">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">但是畫面才想好而已, 正再做這一部分</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:30:00" DateTime="2006-12-12T13:30:00.328Z" SessionID="47">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">我想討論一下看看我的想法有沒有偏了</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:30:46" DateTime="2006-12-12T13:30:46.328Z" SessionID="47">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:30:48" DateTime="2006-12-12T13:30:48.187Z" SessionID="47">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">預計做四個程式, 兩個是掃描的, 另外兩個就對應特疏開關</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:30:55" DateTime="2006-12-12T13:30:55.546Z" SessionID="47">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:32:16" DateTime="2006-12-12T13:32:16.640Z" SessionID="47">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">搖控開關, 搖控開關( 掃描 ), TV/VCR 遙控, TV/VCR 遙控 ( 掃描 )</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:32:29" DateTime="2006-12-12T13:32:29.796Z" SessionID="47">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:33:24" DateTime="2006-12-12T13:33:24.781Z" SessionID="47">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">網頁上面有兩個跟紅外線相關的 title , 應該是屬於硬體部份了</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:34:13" DateTime="2006-12-12T13:34:13.828Z" SessionID="47">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">先只要能電器on/off即可</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:34:20" DateTime="2006-12-12T13:34:20.375Z" SessionID="47">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">別管紅外線了</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:34:26" DateTime="2006-12-12T13:34:26.828Z" SessionID="47">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">喔</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:34:30" DateTime="2006-12-12T13:34:30.890Z" SessionID="47">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">嗯</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:34:50" DateTime="2006-12-12T13:34:50.093Z" SessionID="47">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">那就是前面的那兩項了
+搖控開關, 搖控開關( 掃描 )</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:35:10" DateTime="2006-12-12T13:35:10.703Z" SessionID="47">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:35:47" DateTime="2006-12-12T13:35:47.312Z" SessionID="47">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">明天什麼時候到?</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:36:05" DateTime="2006-12-12T13:36:05.281Z" SessionID="47">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">8:00</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:36:23" DateTime="2006-12-12T13:36:23.125Z" SessionID="47">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">我暫時沒有NB, 送修了</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:37:34" DateTime="2006-12-12T13:37:34.171Z" SessionID="47">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">那你別去</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:37:44" DateTime="2006-12-12T13:37:44.218Z" SessionID="47">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">成是傳給我</Text>
+	</Message>
+	<Message Date="2006/12/12" Time="下午 09:37:57" DateTime="2006-12-12T13:37:57.796Z" SessionID="47">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">嗯</Text>
+	</Message>
+	<Message Date="2006/12/13" Time="上午 12:48:55" DateTime="2006-12-12T16:48:55.031Z" SessionID="47">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">8-)</Text>
+	</Message>
+	<Message Date="2006/12/13" Time="上午 12:49:01" DateTime="2006-12-12T16:49:01.984Z" SessionID="47">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">好了沒？</Text>
+	</Message>
+	<Message Date="2006/12/13" Time="上午 12:49:19" DateTime="2006-12-12T16:49:19.484Z" SessionID="47">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">還沒</Text>
+	</Message>
+	<Message Date="2006/12/13" Time="上午 12:49:25" DateTime="2006-12-12T16:49:25.140Z" SessionID="47">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">今天大概不用睡了</Text>
+	</Message>
+	<Message Date="2006/12/13" Time="上午 12:50:00" DateTime="2006-12-12T16:50:00.968Z" SessionID="47">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">:P</Text>
+	</Message>
+	<Invitation Date="2006/12/13" Time="上午 07:26:22" DateTime="2006-12-12T23:26:22.562Z" SessionID="48">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<File>E:\Visual Studio 2005\C#\AACUSB\AACUSB_emuInput\bin\Release\aacusb_Release.rar</File>
+		<Text Style="color:#545454; ">Yushu Hsiao 傳送檔案 E:\Visual Studio 2005\C#\AACUSB\AACUSB_emuInput\bin\Release\aacusb_Release.rar</Text>
+	</Invitation>
+	<Message Date="2006/12/13" Time="上午 07:26:36" DateTime="2006-12-12T23:26:36.453Z" SessionID="48">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">還缺兩個...</Text>
+	</Message>
+	<InvitationResponse Date="2006/12/13" Time="上午 07:27:25" DateTime="2006-12-12T23:27:25.859Z" SessionID="48">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<File>E:\Visual Studio 2005\C#\AACUSB\AACUSB_emuInput\bin\Release\aacusb_Release.rar</File>
+		<Text Style="color:#545454; ">"aacusb_Release.rar" 的傳輸已完成。</Text>
+	</InvitationResponse>
+	<Message Date="2006/12/13" Time="上午 07:27:39" DateTime="2006-12-12T23:27:39.171Z" SessionID="48">
+		<From>
+			<User FriendlyName="....."/>
+		</From>
+		<To>
+			<User FriendlyName="Yushu Hsiao"/>
+		</To>
+		<Text Style="font-family:新細明體; color:#000000; ">;)</Text>
+	</Message>
+	<Message Date="2006/12/13" Time="上午 07:28:36" DateTime="2006-12-12T23:28:36.375Z" SessionID="48">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">電器on/off弄好了, TV/VCR的那個還沒</Text>
+	</Message>
+	<Message Date="2006/12/13" Time="上午 07:28:43" DateTime="2006-12-12T23:28:43.109Z" SessionID="48">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">有要裝到其他電腦嗎?</Text>
+	</Message>
+	<Message Date="2006/12/13" Time="上午 07:30:23" DateTime="2006-12-12T23:30:23.843Z" SessionID="48">
+		<From>
+			<User FriendlyName="Yushu Hsiao"/>
+		</From>
+		<To>
+			<User FriendlyName="....."/>
+		</To>
+		<Text Style="font-family:新細明體; color:#008000; ">有的話就必須要有 .net framework 2.0</Text>
+	</Message>
+	<Message Date="2006/12/13" Time="下午 11:31:14" DateTime="2006-12-13T15:31:14.468Z" SessionID="49"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">;)</Text></Message><Message Date="2006/12/13" Time="下午 11:31:37" DateTime="2006-12-13T15:31:37.843Z" SessionID="49"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">把檔案全部傳給我</Text></Message><Message Date="2006/12/13" Time="下午 11:31:43" DateTime="2006-12-13T15:31:43.984Z" SessionID="49"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">改好了沒？</Text></Message><Invitation Date="2006/12/14" Time="上午 07:06:51" DateTime="2006-12-13T23:06:51.718Z" SessionID="49"><From><User FriendlyName="Yushu Hsiao"/></From><File>C:\Documents and Settings\Administrator\桌面\aacusb.rar</File><Text Style="color:#545454; ">Yushu Hsiao 傳送檔案 C:\Documents and Settings\Administrator\桌面\aacusb.rar</Text></Invitation><InvitationResponse Date="2006/12/14" Time="上午 07:49:24" DateTime="2006-12-13T23:49:24.296Z" SessionID="49"><From><User FriendlyName="....."/></From><File>C:\Documents and Settings\Administrator\桌面\aacusb.rar</File><Text Style="color:#545454; ">"aacusb.rar" 的傳輸已完成。</Text></InvitationResponse><Invitation Date="2006/12/14" Time="上午 07:49:31" DateTime="2006-12-13T23:49:31.312Z" SessionID="49"><From><User FriendlyName="Yushu Hsiao"/></From><File>E:\Download\Driver\USB  Serial Adapter\PL2303 - USB  Serial Adapter.rar</File><Text Style="color:#545454; ">Yushu Hsiao 傳送檔案 E:\Download\Driver\USB  Serial Adapter\PL2303 - USB  Serial Adapter.rar</Text></Invitation><InvitationResponse Date="2006/12/14" Time="上午 07:49:43" DateTime="2006-12-13T23:49:43.406Z" SessionID="49"><From><User FriendlyName="....."/></From><File>E:\Download\Driver\USB  Serial Adapter\PL2303 - USB  Serial Adapter.rar</File><Text Style="color:#545454; ">"PL2303 - USB  Serial Adapter.rar" 的傳輸已完成。</Text></InvitationResponse><Message Date="2006/12/14" Time="上午 07:49:49" DateTime="2006-12-13T23:49:49.515Z" SessionID="49"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">;)</Text></Message><Message Date="2006/12/14" Time="上午 07:50:01" DateTime="2006-12-13T23:50:01.718Z" SessionID="49"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">你在家忙吧</Text></Message><Message Date="2006/12/14" Time="上午 07:50:06" DateTime="2006-12-13T23:50:06.421Z" SessionID="49"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">好好加油</Text></Message><Message Date="2006/12/14" Time="上午 07:50:12" DateTime="2006-12-13T23:50:12.531Z" SessionID="49"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">昨晚躺著躺著就睡著了....</Text></Message><Message Date="2006/12/14" Time="上午 07:50:22" DateTime="2006-12-13T23:50:22.375Z" SessionID="49"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">:-O</Text></Message><Message Date="2006/12/14" Time="上午 07:50:26" DateTime="2006-12-13T23:50:26.156Z" SessionID="49"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">;)</Text></Message><Message Date="2006/12/14" Time="上午 07:51:25" DateTime="2006-12-13T23:51:25.828Z" SessionID="49"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">難得10點之前睡著, 一覺到天亮</Text></Message><Message Date="2006/12/15" Time="上午 09:09:36" DateTime="2006-12-15T01:09:36.859Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">^o)...</Text></Message><Message Date="2006/12/15" Time="上午 09:10:07" DateTime="2006-12-15T01:10:07.281Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">城市加入可以選ID的功能</Text></Message><Message Date="2006/12/15" Time="上午 09:10:21" DateTime="2006-12-15T01:10:21.484Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">;)</Text></Message><Message Date="2006/12/15" Time="上午 09:39:49" DateTime="2006-12-15T01:39:49.890Z" SessionID="50"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">選ID? 掃描的那一個嗎?</Text></Message><Message Date="2006/12/15" Time="上午 09:40:02" DateTime="2006-12-15T01:40:02.750Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">全部都要</Text></Message><Message Date="2006/12/15" Time="上午 09:40:21" DateTime="2006-12-15T01:40:21.718Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">可以自行輸入product ID</Text></Message><Message Date="2006/12/15" Time="上午 09:40:42" DateTime="2006-12-15T01:40:42.750Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">以後會自己設計USB ID</Text></Message><Message Date="2006/12/15" Time="上午 09:41:22" DateTime="2006-12-15T01:41:22.250Z" SessionID="50"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">嘹解</Text></Message><Message Date="2006/12/15" Time="上午 09:41:33" DateTime="2006-12-15T01:41:33.312Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">;)加油</Text></Message><Message Date="2006/12/15" Time="上午 09:41:46" DateTime="2006-12-15T01:41:46.656Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">還有執行時會佔資源</Text></Message><Message Date="2006/12/15" Time="上午 09:41:54" DateTime="2006-12-15T01:41:54.109Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">想辦法解決</Text></Message><Message Date="2006/12/15" Time="上午 09:42:11" DateTime="2006-12-15T01:42:11.968Z" SessionID="50"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">那麼...程式有個部份我也覺得該增加的, 就是設定檔</Text></Message><Message Date="2006/12/15" Time="上午 09:42:21" DateTime="2006-12-15T01:42:21.640Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">恩</Text></Message><Message Date="2006/12/15" Time="上午 09:42:37" DateTime="2006-12-15T01:42:37.609Z" SessionID="50"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">依舊保持這麼多的數量嗎?</Text></Message><Message Date="2006/12/15" Time="上午 09:42:47" DateTime="2006-12-15T01:42:47.437Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">:-O</Text></Message><Message Date="2006/12/15" Time="上午 09:42:56" DateTime="2006-12-15T01:42:56.609Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">不懂</Text></Message><Message Date="2006/12/15" Time="上午 09:43:17" DateTime="2006-12-15T01:43:17.609Z" SessionID="50"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">這幾隻小程式是可以寫成一個的</Text></Message><Message Date="2006/12/15" Time="上午 09:43:26" DateTime="2006-12-15T01:43:26.390Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">分開</Text></Message><Message Date="2006/12/15" Time="上午 09:43:33" DateTime="2006-12-15T01:43:33.546Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">不能合一</Text></Message><Message Date="2006/12/15" Time="上午 09:43:38" DateTime="2006-12-15T01:43:38.187Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">切記</Text></Message><Message Date="2006/12/15" Time="上午 09:43:52" DateTime="2006-12-15T01:43:52.281Z" SessionID="50"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">嗯</Text></Message><Message Date="2006/12/15" Time="上午 09:44:06" DateTime="2006-12-15T01:44:06.750Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">別亂改了</Text></Message><Message Date="2006/12/15" Time="上午 09:44:12" DateTime="2006-12-15T01:44:12.828Z" SessionID="50"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">會佔資源指的是消耗CPU TIME嗎?</Text></Message><Message Date="2006/12/15" Time="上午 09:44:22" DateTime="2006-12-15T01:44:22.390Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">1...加入自行輸入ID的功能</Text></Message><Message Date="2006/12/15" Time="上午 09:44:34" DateTime="2006-12-15T01:44:34.140Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">2. 每個城市獨立</Text></Message><Message Date="2006/12/15" Time="上午 09:44:41" DateTime="2006-12-15T01:44:41.421Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">3. 改進效率</Text></Message><Message Date="2006/12/15" Time="上午 09:44:54" DateTime="2006-12-15T01:44:54.671Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">4.... 我在想想  :P</Text></Message><Message Date="2006/12/15" Time="上午 09:45:31" DateTime="2006-12-15T01:45:31.718Z" SessionID="50"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">改進效率這一點...</Text></Message><Message Date="2006/12/15" Time="上午 09:45:54" DateTime="2006-12-15T01:45:54.156Z" SessionID="50"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">原本在設計的時候很多因素都沒有考慮進去</Text></Message><Message Date="2006/12/15" Time="上午 09:46:27" DateTime="2006-12-15T01:46:27.437Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">先加入ID</Text></Message><Message Date="2006/12/15" Time="上午 09:46:29" DateTime="2006-12-15T01:46:29.328Z" SessionID="50"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">所以很有可能因此架構大翻盤</Text></Message><Message Date="2006/12/15" Time="上午 09:46:38" DateTime="2006-12-15T01:46:38.046Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">效率部分我跟妳討論</Text></Message><Message Date="2006/12/15" Time="上午 09:46:49" DateTime="2006-12-15T01:46:49.468Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">哪有那麼嚴重</Text></Message><Message Date="2006/12/15" Time="上午 09:47:03" DateTime="2006-12-15T01:47:03.390Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">很簡單的成是而已</Text></Message><Message Date="2006/12/15" Time="上午 09:47:11" DateTime="2006-12-15T01:47:11.687Z" SessionID="50"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">可能而已啦...</Text></Message><Message Date="2006/12/15" Time="上午 09:47:13" DateTime="2006-12-15T01:47:13.453Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">不會太嚴重的</Text></Message><Message Date="2006/12/15" Time="上午 09:47:23" DateTime="2006-12-15T01:47:23.250Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">加油</Text></Message><Message Date="2006/12/15" Time="上午 09:47:59" DateTime="2006-12-15T01:47:59.843Z" SessionID="50"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">效率部分的問題...控制項一多就會很明顯對吧</Text></Message><Message Date="2006/12/15" Time="上午 09:48:10" DateTime="2006-12-15T01:48:10.984Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">;)</Text></Message><Message Date="2006/12/15" Time="上午 09:48:28" DateTime="2006-12-15T01:48:28.359Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">我用vb不會有這些問題</Text></Message><Message Date="2006/12/15" Time="上午 09:48:37" DateTime="2006-12-15T01:48:37.796Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">效率很好 又快</Text></Message><Message Date="2006/12/15" Time="上午 09:49:09" DateTime="2006-12-15T01:49:09.906Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">不聊了 妳先忙</Text></Message><Message Date="2006/12/15" Time="上午 09:49:31" DateTime="2006-12-15T01:49:31.312Z" SessionID="50"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">滑鼠相關的那幾個應該就沒這個問題了吧?</Text></Message><Message Date="2006/12/15" Time="上午 09:49:45" DateTime="2006-12-15T01:49:45.484Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">還不確定</Text></Message><Message Date="2006/12/15" Time="上午 09:49:50" DateTime="2006-12-15T01:49:50.500Z" SessionID="50"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">妳先忙吧</Text></Message><Message Date="2006/12/15" Time="上午 09:51:40" DateTime="2006-12-15T01:51:40.921Z" SessionID="50"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">嗯</Text></Message><Message Date="2006/12/15" Time="下午 06:17:18" DateTime="2006-12-15T10:17:18.359Z" SessionID="51"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">:|</Text></Message><Message Date="2006/12/15" Time="下午 06:17:23" DateTime="2006-12-15T10:17:23.718Z" SessionID="51"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">?</Text></Message><Message Date="2006/12/15" Time="下午 06:17:32" DateTime="2006-12-15T10:17:32.046Z" SessionID="51"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">:D</Text></Message><Message Date="2006/12/15" Time="下午 06:18:03" DateTime="2006-12-15T10:18:03.812Z" SessionID="51"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">程式執行後 電腦變頓頓的</Text></Message><Message Date="2006/12/15" Time="下午 06:18:09" DateTime="2006-12-15T10:18:09.281Z" SessionID="51"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">:D</Text></Message><Message Date="2006/12/15" Time="下午 06:19:10" DateTime="2006-12-15T10:19:10.515Z" SessionID="51"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">這個我正在嘗試...</Text></Message><Message Date="2006/12/15" Time="下午 06:19:23" DateTime="2006-12-15T10:19:23.562Z" SessionID="51"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">;)</Text></Message><Message Date="2006/12/15" Time="下午 06:19:46" DateTime="2006-12-15T10:19:46.968Z" SessionID="51"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">每一隻小程式都會有一樣的現象嗎?</Text></Message><Message Date="2006/12/15" Time="下午 06:19:57" DateTime="2006-12-15T10:19:57.937Z" SessionID="51"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">恩</Text></Message><Message Date="2006/12/16" Time="下午 01:06:38" DateTime="2006-12-16T05:06:38.484Z" SessionID="52"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">怎不出去玩？</Text></Message><Message Date="2006/12/16" Time="下午 01:06:59" DateTime="2006-12-16T05:06:59.640Z" SessionID="52"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">不知道去哪好</Text></Message><Message Date="2006/12/16" Time="下午 01:07:23" DateTime="2006-12-16T05:07:23.343Z" SessionID="52"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">^o)</Text></Message><Message Date="2006/12/16" Time="下午 01:07:32" DateTime="2006-12-16T05:07:32.078Z" SessionID="52"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">可以來我家玩 哈</Text></Message><Message Date="2006/12/16" Time="下午 01:07:37" DateTime="2006-12-16T05:07:37.406Z" SessionID="52"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">出去走走</Text></Message><Message Date="2006/12/16" Time="下午 01:07:40" DateTime="2006-12-16T05:07:40.875Z" SessionID="52"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">看電影</Text></Message><Message Date="2006/12/16" Time="下午 01:07:50" DateTime="2006-12-16T05:07:50.328Z" SessionID="52"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">假日別工作了</Text></Message><Message Date="2006/12/16" Time="下午 01:08:53" DateTime="2006-12-16T05:08:53.718Z" SessionID="52"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">嗯...</Text></Message><Message Date="2006/12/18" Time="下午 04:03:01" DateTime="2006-12-18T08:03:01.984Z" SessionID="53"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">8-)</Text></Message><Message Date="2006/12/18" Time="下午 04:03:21" DateTime="2006-12-18T08:03:21.734Z" SessionID="53"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">有件重要事想跟你討論</Text></Message><Message Date="2006/12/18" Time="下午 04:03:21" DateTime="2006-12-18T08:03:21.812Z" SessionID="53"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">?</Text></Message><Message Date="2006/12/18" Time="下午 04:03:25" DateTime="2006-12-18T08:03:25.468Z" SessionID="53"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">嗯</Text></Message><Message Date="2006/12/18" Time="下午 04:03:30" DateTime="2006-12-18T08:03:30.625Z" SessionID="53"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">8-)</Text></Message><Message Date="2006/12/18" Time="下午 04:03:50" DateTime="2006-12-18T08:03:50.937Z" SessionID="53"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">可能對你很難交代</Text></Message><Message Date="2006/12/18" Time="下午 04:03:50" DateTime="2006-12-18T08:03:50.953Z" SessionID="53"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">我想離職</Text></Message><Message Date="2006/12/18" Time="下午 04:04:01" DateTime="2006-12-18T08:04:01.109Z" SessionID="53"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">不想教書了</Text></Message><Message Date="2006/12/18" Time="下午 04:04:01" DateTime="2006-12-18T08:04:01.109Z" SessionID="53"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">:P</Text></Message><Message Date="2006/12/18" Time="下午 04:04:04" DateTime="2006-12-18T08:04:04.250Z" SessionID="53"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">阿...</Text></Message><Message Date="2006/12/18" Time="下午 04:04:19" DateTime="2006-12-18T08:04:19.406Z" SessionID="53"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">:P</Text></Message><Message Date="2006/12/18" Time="下午 04:04:29" DateTime="2006-12-18T08:04:29.609Z" SessionID="53"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">這幾天想清楚的</Text></Message><Message Date="2006/12/18" Time="下午 04:04:49" DateTime="2006-12-18T08:04:49.781Z" SessionID="53"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">晚點跟你討論</Text></Message><Message Date="2006/12/18" Time="下午 04:04:49" DateTime="2006-12-18T08:04:49.781Z" SessionID="53"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">有電話</Text></Message><Message Date="2006/12/18" Time="下午 04:04:53" DateTime="2006-12-18T08:04:53.312Z" SessionID="53"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">;)</Text></Message><Message Date="2006/12/18" Time="下午 04:04:55" DateTime="2006-12-18T08:04:55.828Z" SessionID="53"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">嗯...</Text></Message><Message Date="2006/12/18" Time="下午 04:47:20" DateTime="2006-12-18T08:47:20.515Z" SessionID="54"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">2006/12/18  下午 04:03:01  .....  Yushu Hsiao  8-) 
+2006/12/18  下午 04:03:21  .....  Yushu Hsiao  有件重要事想跟你討論 
+2006/12/18  下午 04:03:21  Yushu Hsiao  .....  ? 
+2006/12/18  下午 04:03:25  Yushu Hsiao  .....  嗯 
+2006/12/18  下午 04:03:30  .....  Yushu Hsiao  8-) 
+2006/12/18  下午 04:03:50  .....  Yushu Hsiao  可能對你很難交代 
+2006/12/18  下午 04:03:50  .....  Yushu Hsiao  我想離職 
+</Text></Message><Message Date="2006/12/18" Time="下午 04:48:01" DateTime="2006-12-18T08:48:01.890Z" SessionID="54"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">光看到這裡都快發瘋了= =</Text></Message><Message Date="2006/12/18" Time="下午 04:50:00" DateTime="2006-12-18T08:50:00.734Z" SessionID="54"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">情況我已經清楚了, 後天我回台北吧</Text></Message><Message Date="2006/12/18" Time="下午 04:51:14" DateTime="2006-12-18T08:51:14.718Z" SessionID="54"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">我該想的是怎麼處理自己目前的困境了...我出門散散心好好想一想</Text></Message><Message Date="2006/12/18" Time="下午 04:51:24" DateTime="2006-12-18T08:51:24.312Z" SessionID="54"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="....."/></To><Text Style="font-family:新細明體; color:#008000; ">有事再打電話給我吧</Text></Message><Message Date="2006/12/18" Time="下午 04:58:54" DateTime="2006-12-18T08:58:54.875Z" SessionID="55"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">:-O</Text></Message><Message Date="2006/12/18" Time="下午 04:59:05" DateTime="2006-12-18T08:59:05.062Z" SessionID="55"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">我還沒談完</Text></Message><Message Date="2006/12/18" Time="下午 04:59:15" DateTime="2006-12-18T08:59:15.234Z" SessionID="55"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">別擔心</Text></Message><Message Date="2006/12/18" Time="下午 04:59:35" DateTime="2006-12-18T08:59:35.593Z" SessionID="55"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">我會協助你處理的</Text></Message><Message Date="2006/12/18" Time="下午 04:59:45" DateTime="2006-12-18T08:59:45.781Z" SessionID="55"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">我也是臨時決定</Text></Message><Message Date="2006/12/18" Time="下午 04:59:45" DateTime="2006-12-18T08:59:45.781Z" SessionID="55"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">:P</Text></Message><Message Date="2006/12/18" Time="下午 05:12:55" DateTime="2006-12-18T09:12:55.890Z" SessionID="55"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">晚上找你</Text></Message><Message Date="2006/12/18" Time="下午 05:12:55" DateTime="2006-12-18T09:12:55.921Z" SessionID="55"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">9:30以後</Text></Message><Message Date="2006/12/18" Time="下午 05:13:06" DateTime="2006-12-18T09:13:06.093Z" SessionID="55"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">晚上有個案輔導</Text></Message><Message Date="2006/12/19" Time="上午 09:07:31" DateTime="2006-12-19T01:07:31.671Z" SessionID="56"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">:D</Text></Message><Message Date="2006/12/19" Time="上午 09:07:42" DateTime="2006-12-19T01:07:42.046Z" SessionID="56"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">中午吃飯</Text></Message><Message Date="2006/12/19" Time="上午 09:07:52" DateTime="2006-12-19T01:07:52.218Z" SessionID="56"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">美崙飯店</Text></Message><Message Date="2006/12/19" Time="上午 09:07:52" DateTime="2006-12-19T01:07:52.234Z" SessionID="56"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">跟我學生</Text></Message><Message Date="2006/12/19" Time="上午 09:07:52" DateTime="2006-12-19T01:07:52.234Z" SessionID="56"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">ok?</Text></Message><Message Date="2006/12/22" Time="上午 07:09:10" DateTime="2006-12-21T23:09:10.765Z" SessionID="57"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">;)</Text></Message><Message Date="2006/12/22" Time="上午 07:09:17" DateTime="2006-12-21T23:09:17.687Z" SessionID="57"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">好好面試</Text></Message><Message Date="2006/12/22" Time="上午 07:09:22" DateTime="2006-12-21T23:09:22.390Z" SessionID="57"><From><User FriendlyName="....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">加油</Text></Message><Message Date="2007/1/3" Time="上午 09:57:25" DateTime="2007-01-03T01:57:25.671Z" SessionID="58"><From><User FriendlyName="快自由了....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">回來了拉</Text></Message><Message Date="2007/1/3" Time="上午 09:57:33" DateTime="2007-01-03T01:57:33.687Z" SessionID="58"><From><User FriendlyName="快自由了....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">完的如何？</Text></Message><Message Date="2007/1/3" Time="下午 01:01:15" DateTime="2007-01-03T05:01:15.562Z" SessionID="58"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="快自由了....."/></To><Text Style="font-family:新細明體; color:#008000; ">就突然想到阿</Text></Message><Message Date="2007/1/3" Time="下午 06:32:31" DateTime="2007-01-03T10:32:31.375Z" SessionID="59"><From><User FriendlyName="自由好遙遠....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">:'(</Text></Message><Message Date="2007/1/3" Time="下午 06:32:43" DateTime="2007-01-03T10:32:43.093Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠....."/></To><Text Style="font-family:新細明體; color:#008000; ">?</Text></Message><Message Date="2007/1/3" Time="下午 06:33:10" DateTime="2007-01-03T10:33:10.203Z" SessionID="59"><From><User FriendlyName="自由好遙遠....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">玩得如何？</Text></Message><Message Date="2007/1/3" Time="下午 06:33:20" DateTime="2007-01-03T10:33:20.140Z" SessionID="59"><From><User FriendlyName="自由好遙遠....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">校長不批准我的辭呈</Text></Message><Message Date="2007/1/3" Time="下午 06:33:35" DateTime="2007-01-03T10:33:35.062Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠....."/></To><Text Style="font-family:新細明體; color:#008000; ">已經回來了, 其實也沒什麼玩到</Text></Message><Message Date="2007/1/3" Time="下午 06:34:21" DateTime="2007-01-03T10:34:21.515Z" SessionID="59"><From><User FriendlyName="自由好遙遠....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">8-)</Text></Message><Message Date="2007/1/3" Time="下午 06:34:42" DateTime="2007-01-03T10:34:42.312Z" SessionID="59"><From><User FriendlyName="自由好遙遠....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">花不少錢喔...............哈 </Text></Message><Message Date="2007/1/3" Time="下午 06:34:59" DateTime="2007-01-03T10:34:59.953Z" SessionID="59"><From><User FriendlyName="自由好遙遠....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">你很不夠意思</Text></Message><Message Date="2007/1/3" Time="下午 06:34:59" DateTime="2007-01-03T10:34:59.953Z" SessionID="59"><From><User FriendlyName="自由好遙遠....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">沒帶我去</Text></Message><Message Date="2007/1/3" Time="下午 06:35:01" DateTime="2007-01-03T10:35:01.562Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠....."/></To><Text Style="font-family:新細明體; color:#008000; ">嗯...也還好...</Text></Message><Message Date="2007/1/3" Time="下午 06:35:31" DateTime="2007-01-03T10:35:31.906Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠....."/></To><Text Style="font-family:新細明體; color:#008000; ">去的太突然, 訂不到飯店, 只剩下那種沒有星的</Text></Message><Message Date="2007/1/3" Time="下午 06:36:13" DateTime="2007-01-03T10:36:13.640Z" SessionID="59"><From><User FriendlyName="自由好遙遠....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">:|</Text></Message><Message Date="2007/1/3" Time="下午 06:36:58" DateTime="2007-01-03T10:36:58.218Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠....."/></To><Text Style="font-family:新細明體; color:#008000; ">跨年要去沒事先訂根本就沒好一點的飯店, 所以住的很差, 地點也不好, 那一帶出入的人比較複雜</Text></Message><Message Date="2007/1/3" Time="下午 06:37:25" DateTime="2007-01-03T10:37:25.453Z" SessionID="59"><From><User FriendlyName="自由好遙遠....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">:-O</Text></Message><Message Date="2007/1/3" Time="下午 06:37:26" DateTime="2007-01-03T10:37:26.015Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠....."/></To><Text Style="font-family:新細明體; color:#008000; ">因為隔條街就是砵蘭街</Text></Message><Message Date="2007/1/3" Time="下午 06:37:51" DateTime="2007-01-03T10:37:51.609Z" SessionID="59"><From><User FriendlyName="自由好遙遠....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">明天就要上班了吧</Text></Message><Message Date="2007/1/3" Time="下午 06:37:55" DateTime="2007-01-03T10:37:55.062Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠....."/></To><Text Style="font-family:新細明體; color:#008000; ">嗯</Text></Message><Message Date="2007/1/3" Time="下午 06:38:00" DateTime="2007-01-03T10:38:00.750Z" SessionID="59"><From><User FriendlyName="自由好遙遠....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">;)</Text></Message><Message Date="2007/1/3" Time="下午 06:38:06" DateTime="2007-01-03T10:38:06.375Z" SessionID="59"><From><User FriendlyName="自由好遙遠....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">好好為之</Text></Message><Message Date="2007/1/3" Time="下午 06:38:31" DateTime="2007-01-03T10:38:31.812Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠....."/></To><Text Style="font-family:新細明體; color:#008000; ">嗯</Text></Message><Message Date="2007/1/3" Time="下午 06:38:47" DateTime="2007-01-03T10:38:47.109Z" SessionID="59"><From><User FriendlyName="自由好遙遠....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">我必須要再呆半年</Text></Message><Message Date="2007/1/3" Time="下午 06:39:19" DateTime="2007-01-03T10:39:19.609Z" SessionID="59"><From><User FriendlyName="自由好遙遠....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">這中間有case交給你</Text></Message><Message Date="2007/1/3" Time="下午 06:39:33" DateTime="2007-01-03T10:39:33.671Z" SessionID="59"><From><User FriendlyName="自由好遙遠....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">讓妳增加收入</Text></Message><Message Date="2007/1/3" Time="下午 06:39:45" DateTime="2007-01-03T10:39:45.296Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠....."/></To><Text Style="font-family:新細明體; color:#008000; ">這也還好啦, 至少...帶完你班上的學生這一年</Text></Message><Message Date="2007/1/3" Time="下午 06:41:01" DateTime="2007-01-03T10:41:01.781Z" SessionID="59"><From><User FriendlyName="自由好遙遠，還要呆到7/31....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">8-)</Text></Message><Message Date="2007/1/3" Time="下午 06:41:46" DateTime="2007-01-03T10:41:46.578Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠，還要呆到7/31....."/></To><Text Style="font-family:新細明體; color:#008000; ">也許說不定到時候你就會改變心意了
+畢竟事情有負面的部份, 也會有正面的部份</Text></Message><Message Date="2007/1/3" Time="下午 06:43:54" DateTime="2007-01-03T10:43:54.265Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠，還要呆到7/31....."/></To><Text Style="font-family:新細明體; color:#008000; ">校長大概也是這麼想吧, 所以使出"拖"自訣</Text></Message><Message Date="2007/1/3" Time="下午 06:46:58" DateTime="2007-01-03T10:46:58.781Z" SessionID="59"><From><User FriendlyName="自由好遙遠，還要呆到7/31....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">^o)..................................</Text></Message><Message Date="2007/1/3" Time="下午 06:47:41" DateTime="2007-01-03T10:47:41.218Z" SessionID="59"><From><User FriendlyName="自由好遙遠，還要呆到7/31....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">你忙吧 今天跟校長談很久，就是不批我的辭呈</Text></Message><Message Date="2007/1/3" Time="下午 06:47:51" DateTime="2007-01-03T10:47:51.531Z" SessionID="59"><From><User FriendlyName="自由好遙遠，還要呆到7/31....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">你 明天要早起</Text></Message><Message Date="2007/1/3" Time="下午 06:48:01" DateTime="2007-01-03T10:48:01.828Z" SessionID="59"><From><User FriendlyName="自由好遙遠，還要呆到7/31....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">;)</Text></Message><Message Date="2007/1/3" Time="下午 06:48:06" DateTime="2007-01-03T10:48:06.359Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠，還要呆到7/31....."/></To><Text Style="font-family:新細明體; color:#008000; ">嗯</Text></Message><Message Date="2007/1/3" Time="下午 06:48:18" DateTime="2007-01-03T10:48:18.296Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠，還要呆到7/31....."/></To><Text Style="font-family:新細明體; color:#008000; ">九點半上班</Text></Message><Message Date="2007/1/3" Time="下午 06:48:43" DateTime="2007-01-03T10:48:43.890Z" SessionID="59"><From><User FriendlyName="自由好遙遠，還要呆到7/31....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">^o).......... 也太混了</Text></Message><Message Date="2007/1/3" Time="下午 06:49:16" DateTime="2007-01-03T10:49:16.546Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠，還要呆到7/31....."/></To><Text Style="font-family:新細明體; color:#008000; ">下班時間視情況而定, 責任制</Text></Message><Message Date="2007/1/3" Time="下午 06:49:43" DateTime="2007-01-03T10:49:43.687Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠，還要呆到7/31....."/></To><Text Style="font-family:新細明體; color:#008000; ">有需要的時候會派駐外地, 但也尊重個人的意願</Text></Message><Message Date="2007/1/3" Time="下午 06:50:08" DateTime="2007-01-03T10:50:08.984Z" SessionID="59"><From><User FriendlyName="自由好遙遠，還要呆到7/31....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">:D</Text></Message><Message Date="2007/1/3" Time="下午 06:50:27" DateTime="2007-01-03T10:50:27.046Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠，還要呆到7/31....."/></To><Text Style="font-family:新細明體; color:#008000; ">所以...大概不會比在基金會輕鬆吧</Text></Message><Message Date="2007/1/3" Time="下午 06:51:22" DateTime="2007-01-03T10:51:22.531Z" SessionID="59"><From><User FriendlyName="自由好遙遠，還要呆到7/31....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">8-)</Text></Message><Message Date="2007/1/3" Time="下午 06:51:33" DateTime="2007-01-03T10:51:33.625Z" SessionID="59"><From><User FriendlyName="自由好遙遠，還要呆到7/31....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">你先去看看</Text></Message><Message Date="2007/1/3" Time="下午 06:51:44" DateTime="2007-01-03T10:51:44.781Z" SessionID="59"><From><User FriendlyName="自由好遙遠，還要呆到7/31....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">如果不適應再安排</Text></Message><Message Date="2007/1/3" Time="下午 06:51:44" DateTime="2007-01-03T10:51:44.781Z" SessionID="59"><From><User FriendlyName="自由好遙遠，還要呆到7/31....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">;)</Text></Message><Message Date="2007/1/3" Time="下午 06:52:04" DateTime="2007-01-03T10:52:04.421Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠，還要呆到7/31....."/></To><Text Style="font-family:新細明體; color:#008000; ">不適應的話...撐看看了</Text></Message><Message Date="2007/1/3" Time="下午 06:52:17" DateTime="2007-01-03T10:52:17.750Z" SessionID="59"><From><User FriendlyName="自由好遙遠，還要呆到7/31....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">^o)</Text></Message><Message Date="2007/1/3" Time="下午 06:52:48" DateTime="2007-01-03T10:52:48.984Z" SessionID="59"><From><User FriendlyName="自由好遙遠，還要呆到7/31....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">你忙吧</Text></Message><Message Date="2007/1/3" Time="下午 06:52:52" DateTime="2007-01-03T10:52:52.750Z" SessionID="59"><From><User FriendlyName="自由好遙遠，還要呆到7/31....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">等等要出去了</Text></Message><Message Date="2007/1/3" Time="下午 06:52:56" DateTime="2007-01-03T10:52:56.062Z" SessionID="59"><From><User FriendlyName="Yushu Hsiao"/></From><To><User FriendlyName="自由好遙遠，還要呆到7/31....."/></To><Text Style="font-family:新細明體; color:#008000; ">嗯</Text></Message><Message Date="2007/1/3" Time="下午 06:52:56" DateTime="2007-01-03T10:52:56.375Z" SessionID="59"><From><User FriendlyName="自由好遙遠，還要呆到7/31....."/></From><To><User FriendlyName="Yushu Hsiao"/></To><Text Style="font-family:新細明體; color:#000000; ">:D</Text></Message><Message Date="2007/10/8" Time="上午 08:24:54" DateTime="2007-10-08T00:24:54.647Z" SessionID="60"><From><User FriendlyName="人在花蓮"/></From><To><User FriendlyName="YushuHsiao - +639186068691"/></To><Text Style="font-family:新細明體; color:#000000; ">你跑去菲律賓？</Text></Message><Message Date="2007/10/8" Time="下午 10:59:36" DateTime="2007-10-08T14:59:36.623Z" SessionID="60"><From><User FriendlyName="YushuHsiao - +639186068691"/></From><To><User FriendlyName="人在花蓮"/></To><Text Style="font-family:新細明體; color:#008000; ">你怎麼知道?</Text></Message><Message Date="2007/10/8" Time="下午 11:00:47" DateTime="2007-10-08T15:00:47.685Z" SessionID="60"><From><User FriendlyName="YushuHsiao - +639186068691"/></From><To><User FriendlyName="人在花蓮"/></To><Text Style="font-family:新細明體; color:#008000; ">你早上敲我的時候我剛出門, 訊息留在家裡的電腦, 所以我沒看到</Text></Message><Message Date="2007/10/9" Time="上午 07:12:56" DateTime="2007-10-08T23:12:56.956Z" SessionID="61"><From><User FriendlyName="人在花蓮"/></From><To><User FriendlyName="YushuHsiao - +639186068691"/></To><Text Style="font-family:新細明體; color:#000000; ">+63是菲律賓的區碼</Text></Message></Log>

@@ -1,4 +1,5 @@
 using MSN.Components;
+using System.Xml;
 
 namespace MSN
 {
@@ -27,7 +28,26 @@ namespace MSN
             app.MapRazorComponents<App>()
                 .AddInteractiveServerRenderMode();
 
+            var dir = Path.Combine(app.Environment.ContentRootPath, "msn");
+
+            var xml = Directory.GetFiles(dir, "*.*", SearchOption.AllDirectories);
+
+            for(var i=0; i< xml.Length; i++)
+            {
+                string file = xml[i];
+                try
+                {
+                    var doc = new XmlDocument();
+                    doc.LoadXml(File.ReadAllText(file));
+                }
+                catch
+                {
+                    ;
+                }
+            }
+
             app.Run();
         }
+
     }
 }
