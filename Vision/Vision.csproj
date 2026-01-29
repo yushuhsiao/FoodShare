@@ -9,8 +9,8 @@
 	<ItemGroup>
 		<ProjectReference Include="..\Common.Razor\Common.Razor.csproj" />
 		<ProjectReference Include="..\Vision.Client\Vision.Client.csproj" />
-		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="10.0.0" />
-		<PackageReference Include="Avalonia.Desktop" Version="11.3.8" />
+		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="10.0.2" />
+		<PackageReference Include="Avalonia.Desktop" Version="11.3.11" />
 		<PackageReference Include="SkiaSharp" Version="3.119.1" />
 		<PackageReference Include="SkiaSharp.NativeAssets.macOS" Version="3.119.1" />
 		<PackageReference Include="SkiaSharp.NativeAssets.Win32" Version="3.119.1" />
