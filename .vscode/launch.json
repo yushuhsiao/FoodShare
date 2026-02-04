@@ -1,0 +1,198 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Manager",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build Manager",
+            "program": "${workspaceFolder}/Manager/bin/Debug/net10.0/Manager.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/Manager",
+            "stopAtEntry": false,
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "http://localhost:6101"
+            }
+        },
+        {
+            "name": "Manager - Blazor",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build Manager",
+            "program": "${workspaceFolder}/Manager/bin/Debug/net10.0/Manager.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/Manager",
+            "stopAtEntry": false,
+            "serverReadyAction": {
+                "action": "openExternally",
+                "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+            },
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "http://localhost:6101"
+            }
+        },
+        {
+            "name": "Manager - Blazor (Antigravity)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build Manager",
+            "program": "${workspaceFolder}/Manager/bin/Debug/net10.0/Manager.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/Manager",
+            "stopAtEntry": false,
+            "serverReadyAction": {
+                "action": "debugWithChrome",
+                "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+            },
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "http://localhost:6101"
+            }
+        },
+        {
+            "name": "Member",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build Member",
+            "program": "${workspaceFolder}/Member/bin/Debug/net10.0/Member.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/Member",
+            "stopAtEntry": false,
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "http://localhost:6100"
+            }
+        },
+        {
+            "name": "Member - Blazor",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build Member",
+            "program": "${workspaceFolder}/Member/bin/Debug/net10.0/Member.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/Member",
+            "stopAtEntry": false,
+            "serverReadyAction": {
+                "action": "openExternally",
+                "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+            },
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "http://localhost:6100"
+            }
+        },
+        {
+            "name": "Member - Blazor (Antigravity)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build Member",
+            "program": "${workspaceFolder}/Member/bin/Debug/net10.0/Member.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/Member",
+            "stopAtEntry": false,
+            "serverReadyAction": {
+                "action": "debugWithChrome",
+                "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+            },
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "http://localhost:6100"
+            }
+        },
+        {
+            "name": "Vision",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build Vision",
+            "program": "${workspaceFolder}/Vision/bin/Debug/net10.0/Vision.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/Vision",
+            "stopAtEntry": false,
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "http://localhost:6102",
+                "Avalonia_Hide": "true"
+            }
+        },
+        {
+            "name": "Vision - Blazor",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build Vision",
+            "program": "${workspaceFolder}/Vision/bin/Debug/net10.0/Vision.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/Vision",
+            "stopAtEntry": false,
+            "serverReadyAction": {
+                "action": "openExternally",
+                "pattern": "\\bNow listening on:\\s+https?://\\S+:(\\d+)",
+                "uriFormat": "http://localhost:%s"
+            },
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "http://localhost:6102",
+                "Avalonia_Hide": "true"
+            }
+        },
+        {
+            "name": "Vision - Blazor (Antigravity)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build Vision",
+            "program": "${workspaceFolder}/Vision/bin/Debug/net10.0/Vision.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/Vision",
+            "stopAtEntry": false,
+            "serverReadyAction": {
+                "action": "debugWithChrome",
+                "pattern": "\\bNow listening on:\\s+https?://\\S+:(\\d+)",
+                "uriFormat": "http://localhost:%s"
+            },
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "http://localhost:6102",
+                "Avalonia_Hide": "true"
+            }
+        },
+        {
+            "name": "Vision - Blazor (yushu-nb.taile410e3.ts.net)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build Vision",
+            "program": "${workspaceFolder}/Vision/bin/Debug/net10.0/Vision.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/Vision",
+            "stopAtEntry": false,
+            "serverReadyAction": {
+                "action": "openExternally",
+                "pattern": "\\bNow listening on:\\s+https?://\\S+:\\d+",
+                "uriFormat": "https://yushu-nb.taile410e3.ts.net:6112"
+            },
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "http://localhost:6102",
+                "Avalonia_Hide": "true"
+            }
+        },
+        {
+            "name": "Launch MSN",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build MSN",
+            "program": "${workspaceFolder}/MSN/bin/Debug/net10.0/MSN.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/MSN",
+            "stopAtEntry": false,
+            "serverReadyAction": {
+                "action": "debugWithChrome",
+                "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+            },
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "http://localhost:5119"
+            }
+        }
+    ]
+}

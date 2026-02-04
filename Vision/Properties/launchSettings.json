@@ -29,6 +29,17 @@
         "ASPNETCORE_ENVIRONMENT": "Development",
         "Avalonia_Hide": "true"
       }
+    },
+    "Vision - Blazor (yushu-nb.taile410e3.ts.net)": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "applicationUrl": "http://localhost:6102",
+      "launchUrl": "https://yushu-nb.taile410e3.ts.net:6112",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "Avalonia_Hide": "true"
+      }
     }
   }
 }

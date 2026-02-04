@@ -3,6 +3,7 @@
     <File Path=".git/config" />
     <File Path=".gitignore" />
     <File Path="NuGet.config" />
+    <File Path="README.md" />
   </Folder>
   <Folder Name="/lib/">
     <Project Path="Common.Razor/Common.Razor.csproj" />
