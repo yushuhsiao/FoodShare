@@ -75,7 +75,6 @@ namespace FoodShare
             finally
             {
                 rows_bak.Clear();
-                delete_button.Clear();
             }
         }
 
@@ -129,22 +128,9 @@ namespace FoodShare
             catch (Exception ex) { msg_err(ex); }
         }
 
-        private Radzen.Blazor.Rendering.Popup delete_popup;
-        private Dictionary<ConfigRow, RadzenButton> delete_button = new Dictionary<ConfigRow, RadzenButton>();
-        private ConfigRow delete_row;
-        private Task DeleteRow(ConfigRow row)
+        private DeletePopup delete_popup;
+        private async Task DeleteRow(ConfigRow row)
         {
-            delete_row = row;
-            var button = delete_button.GetValue(row);
-            if (button == null)
-                return Task.CompletedTask;
-            return delete_popup.ToggleAsync(button.Element);
-        }
-        private async Task DeleteRow()
-        {
-            var row = delete_row;
-            delete_row = null;
-            await delete_popup.CloseAsync();
             try
             {
                 if (row != null)
@@ -158,11 +144,6 @@ namespace FoodShare
                 }
             }
             catch (Exception ex) { msg_err(ex); }
-        }
-
-        private void DeleteRow_Close()
-        {
-            delete_row = null;
         }
     }
 }

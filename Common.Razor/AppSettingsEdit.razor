@@ -24,7 +24,7 @@
             </HeaderTemplate>
             <Template>
                 <RadzenButton Icon="edit  " Variant="Variant.Text" Click="e => EditRow(context)"></RadzenButton>
-                <RadzenButton Icon="delete" Variant="Variant.Text" Click="e => DeleteRow(context)" @ref=delete_button[context]></RadzenButton>
+                <DeleteButton Popup="delete_popup" Confirm="e => DeleteRow(context)"></DeleteButton>
             </Template>
             <EditTemplate>
                 <RadzenButton Icon="cancel" Variant="Variant.Text" Click="e => CancelEditRow(context)"></RadzenButton>
@@ -50,11 +50,11 @@
     </Columns>
 </RadzenDataGrid>
 
-<Radzen.Blazor.Rendering.Popup @ref=delete_popup Lazy=true Style="position: absolute" Close="DeleteRow_Close">
+<DeletePopup @ref=delete_popup>
     <RadzenCard class="p-1">
-        <RadzenButton Icon="delete" Text="Delete" Variant="Variant.Outlined" ButtonStyle="ButtonStyle.Danger" Click="e => DeleteRow()"></RadzenButton>
-        <RadzenButton Icon="close " Text="Close " Variant="Variant.Outlined" Click="e => delete_popup.CloseAsync()"></RadzenButton>
+        <RadzenButton Icon="delete" Text="Delete" Variant="Variant.Outlined" Click="delete_popup.Confirm" ButtonStyle="ButtonStyle.Danger"></RadzenButton>
+        <RadzenButton Icon="close " Text="Close " Variant="Variant.Outlined" Click="delete_popup.CloseAsync"></RadzenButton>
     </RadzenCard>
-</Radzen.Blazor.Rendering.Popup>
+</DeletePopup>
 
 <BlazorBootstrap.Toasts Messages="messages" Placement="BlazorBootstrap.ToastsPlacement.BottomRight" AutoHide="true"></BlazorBootstrap.Toasts>
